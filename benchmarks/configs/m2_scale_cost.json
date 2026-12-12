@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "seed": 5000,
+  "workload": {
+    "dataset": "kermany",
+    "features_path": "features/kermany_resnet18.pt"
+  },
+  "federation": {
+    "num_clients": 80,
+    "rounds": 3,
+    "partition": {
+      "type": "iid"
+    }
+  },
+  "client": {
+    "local_epochs": 5,
+    "lr": 0.5
+  },
+  "server": {
+    "clip_norm": 0.4,
+    "rule_params": {
+      "trim_ratio": 0.2,
+      "byzantine_fraction": 0.2
+    }
+  },
+  "name": "m2_scale_cost",
+  "matrix": {
+    "federation.num_clients": [
+      80,
+      250,
+      1000
+    ],
+    "server.rule": [
+      "mean",
+      "trimmed_mean",
+      "median",
+      "krum",
+      "centered_clip"
+    ],
+    "repeats": 3
+  }
+}

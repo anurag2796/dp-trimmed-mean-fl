@@ -1,0 +1,51 @@
+{
+  "name": "c22_pgd_frac0.2_n320_q0.5_eps1",
+  "role": "confirmatory",
+  "seed_base": 320000,
+  "reps": 80,
+  "workload": {
+    "dataset": "kermany",
+    "features_path": "features/kermany_resnet18.pt",
+    "balance": true
+  },
+  "federation": {
+    "num_clients": 320,
+    "rounds": 8,
+    "partition": {
+      "type": "iid",
+      "alpha": 0.5
+    }
+  },
+  "participation": {
+    "q": 0.5,
+    "adjacency": "add_remove"
+  },
+  "client": {
+    "algorithm": "fedavg",
+    "local_epochs": 5,
+    "lr": 0.5
+  },
+  "server": {
+    "clip_norm": 0.4,
+    "rule_params": {
+      "trim_ratio": 0.2
+    }
+  },
+  "privacy": {
+    "epsilon": 1.0,
+    "delta": 1e-05,
+    "adjacency": "add_remove"
+  },
+  "attack": {
+    "type": "owned_pgd",
+    "fraction": 0.2,
+    "params": {
+      "steps": 20,
+      "restarts": 3,
+      "step_ratio": 0.25
+    }
+  },
+  "attack_seed_base": 321000,
+  "noise_seed_base": 322000,
+  "sampling_seed_base": 323000
+}

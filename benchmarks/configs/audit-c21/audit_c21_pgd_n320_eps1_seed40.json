@@ -1,0 +1,47 @@
+{
+  "name": "audit_c21_pgd_n320_eps1_seed40",
+  "role": "confirmatory",
+  "seed_base": 360000,
+  "reps": 10,
+  "workload": {
+    "dataset": "kermany",
+    "features_path": "features/kermany_resnet18.pt",
+    "balance": true
+  },
+  "federation": {
+    "num_clients": 320,
+    "rounds": 8,
+    "partition": {
+      "type": "iid",
+      "alpha": 0.5
+    }
+  },
+  "client": {
+    "algorithm": "fedavg",
+    "local_epochs": 5,
+    "lr": 0.5
+  },
+  "server": {
+    "clip_norm": 0.4,
+    "rule_params": {
+      "trim_ratio": 0.2
+    }
+  },
+  "privacy": {
+    "epsilon": 1.0,
+    "delta": 1e-05,
+    "adjacency": "replace_one"
+  },
+  "attack": {
+    "type": "owned_pgd",
+    "fraction": 0.2,
+    "params": {
+      "steps": 20,
+      "restarts": 3,
+      "step_ratio": 0.25
+    }
+  },
+  "attack_seed_base": 361000,
+  "noise_seed_base": 362000,
+  "first_rep": 40
+}

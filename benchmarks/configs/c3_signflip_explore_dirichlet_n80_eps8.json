@@ -1,0 +1,40 @@
+{
+  "name": "signflip_explore_dirichlet_n80_eps8",
+  "role": "exploratory",
+  "seed_base": 8000,
+  "reps": 20,
+  "workload": {
+    "dataset": "kermany",
+    "features_path": "features/kermany_resnet18.pt",
+    "balance": true
+  },
+  "federation": {
+    "num_clients": 80,
+    "rounds": 8,
+    "partition": {
+      "type": "dirichlet",
+      "alpha": 0.5
+    }
+  },
+  "client": {
+    "algorithm": "fedavg",
+    "local_epochs": 5,
+    "lr": 0.5
+  },
+  "server": {
+    "clip_norm": 0.4,
+    "rule_params": {
+      "trim_ratio": 0.2
+    }
+  },
+  "privacy": {
+    "epsilon": 8.0,
+    "delta": 1e-05,
+    "adjacency": "replace_one"
+  },
+  "attack": {
+    "type": "sign_flip_scale",
+    "fraction": 0.2,
+    "scale": -4.0
+  }
+}

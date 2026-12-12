@@ -1,0 +1,42 @@
+{
+  "name": "c13a_n320_eps4_C0p8_lr0p125",
+  "role": "tuning",
+  "seed_base": 206000,
+  "reps": 20,
+  "workload": {
+    "dataset": "kermany",
+    "features_path": "features/kermany_resnet18_val200_tune.pt",
+    "balance": true
+  },
+  "federation": {
+    "num_clients": 320,
+    "rounds": 8,
+    "partition": {
+      "type": "iid",
+      "alpha": 0.5
+    }
+  },
+  "client": {
+    "algorithm": "fedavg",
+    "local_epochs": 5,
+    "lr": 0.125
+  },
+  "server": {
+    "clip_norm": 0.8,
+    "rule_params": {
+      "trim_ratio": 0.2
+    }
+  },
+  "privacy": {
+    "epsilon": 4.0,
+    "delta": 1e-05,
+    "adjacency": "replace_one"
+  },
+  "attack": {
+    "type": "ipm",
+    "fraction": 0.2,
+    "scale": 4.0
+  },
+  "attack_seed_base": 207000,
+  "noise_seed_base": 208000
+}

@@ -1,0 +1,42 @@
+{
+  "name": "c19_signflip_n320_eps1",
+  "role": "confirmatory",
+  "seed_base": 270000,
+  "reps": 40,
+  "workload": {
+    "dataset": "kermany",
+    "features_path": "features/kermany_resnet18.pt",
+    "balance": true
+  },
+  "federation": {
+    "num_clients": 320,
+    "rounds": 8,
+    "partition": {
+      "type": "iid",
+      "alpha": 0.5
+    }
+  },
+  "client": {
+    "algorithm": "fedavg",
+    "local_epochs": 5,
+    "lr": 0.5
+  },
+  "server": {
+    "clip_norm": 0.4,
+    "rule_params": {
+      "trim_ratio": 0.2
+    }
+  },
+  "privacy": {
+    "epsilon": 1.0,
+    "delta": 1e-05,
+    "adjacency": "replace_one"
+  },
+  "attack": {
+    "type": "sign_flip_scale",
+    "fraction": 0.2,
+    "scale": -4.0
+  },
+  "attack_seed_base": 271000,
+  "noise_seed_base": 272000
+}
