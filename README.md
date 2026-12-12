@@ -3,6 +3,7 @@
 The frozen benchmark records, analysis scripts, and LaTeX sources reproduce the paper's numerical claims and figures. The bundle also includes evaluation code and study protocols.
 
 To report a reproducibility problem or propose a change, see the [contribution guide](CONTRIBUTING.md).
+See [Licensing](LICENSING.md) for the Apache 2.0 research code and its scope.
 
 ## 1. System Requirements & Environment Setup
 

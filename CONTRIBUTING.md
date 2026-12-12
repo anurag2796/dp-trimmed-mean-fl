@@ -37,4 +37,4 @@ Use the [artifact map](ARTIFACT.md) to locate the records, study protocols, gene
 
 ## Licensing
 
-The repository has no repository-wide license declaration. Vendored code retains its own terms, including the [FedML license](third_party/fedml_03e11dfe/LICENSE).
+See [Licensing](LICENSING.md) for the Apache 2.0 research code and the separate terms for bundled code.
