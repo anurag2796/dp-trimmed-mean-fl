@@ -1,0 +1,15 @@
+\subsection{Study C22: Poisson Participation}\label{app:limits:c22}
+
+\input{sections/audit_c22_table.tex}
+
+\textbf{Design.}
+On balanced Kermany, Study~C22 used $N_{\mathrm{pop}}=320$, IID fixed shards, $T=8$, $C=0.4$, $\beta=0.2$, five local epochs and client learning rate $0.5$. Each rate used 80 matched seeds across the eight clean and attacked cells. The configurations were recorded in version control at \texttt{rev07} before execution. The reference count is $N_{\mathrm{pub}}=qN_{\mathrm{pop}}$. At $q=0.25$ and $0.50$ the trim counts are \AuditCxxiiQuarterK{} and \AuditCxxiiHalfK{}, and the fixed denominators are \AuditCxxiiQuarterD{} and \AuditCxxiiHalfD{}.
+
+\textbf{Accounting.}
+The harness composes sampled Gaussian RDP for the eight rounds and minimizes $\mathrm{RDP}(\alpha)+\log(1/\delta)/(\alpha-1)$ over its order grid. At target $(\epsilon,\delta)=(1,10^{-5})$, recorded multipliers are $z=\AuditCxxiiQuarterNoise$ and $z=\AuditCxxiiHalfNoise$, respectively, for both rules. At each rate the trim-to-mean noise ratio is $\sqrt{2}qN_{\mathrm{pop}}/(qN_{\mathrm{pop}}-2k)\approx\AuditCxxiiNoiseRatio$. Accounting covers only the noised model transcript for inclusion or exclusion of one honest contribution, conditional on fixed existing shards, coalition and public parameters.
+
+\textbf{Attacker.}
+The fixed 64-client coalition uses its own examples and local updates, the current public head, and the prior released noised delta. Mean-surrogate PGD (Appendix~\ref{app:limits:attack-objectives}) maximizes owned-data cross-entropy under the clip bound. It uses the same surrogate in both arms. Every coalition member is sampled independently with probability $q$, just like honest clients. Only sampled coalition clients transmit. Computing the coalition forecast uses all owned clients and requires neither current honest uploads nor honest participation indicators.
+
+\textbf{Results.}
+Tables~\ref{tab:c22-cells} and~\ref{tab:c22-contrasts} give all eight cell means per rate and decompose $D$ into private damage avoided less the clean cost. The mean accuracy gains resolve in the two-test study family. Attacked accuracy is close to chance in both rules, with frequent collapses. Appendix~\ref{app:limits:robust-inference} reports the paired sensitivity analysis. The comparison with C18 remains descriptive because the participation protocol, adjacency, calibration and seeds differ. Individual participation traces and internal diagnostics are retained.

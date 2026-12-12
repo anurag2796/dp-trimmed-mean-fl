@@ -1,0 +1,36 @@
+\begin{table*}[t]
+\centering\small
+\caption{Lower trim fractions with 10\% attackers, 40 paired seeds per setting and classic target $\epsilon=1$. Top: nominal two-sided 95\% intervals in percentage points and Holm decisions across eight comparisons. Bottom: final accuracy means (\%) and the private clean cost $Q_{10}^{\mathrm{cln}}-Q_{11}^{\mathrm{cln}}$ (points).}
+\label{tab:audit-beta}
+\begin{tabular}{rrlrrrrl}
+\toprule
+$N$ & $\beta$ & Attack & $D$ & SD & 95\% CI & Holm $p$ & Verdict \\
+\midrule
+80 & 0.05 & Fang & -1.19 & 1.33 & $[-1.62, -0.77]$ & 1.08e-05 & Cost \\
+80 & 0.05 & IPM & -0.51 & 0.69 & $[-0.73, -0.29]$ & 0.000203 & Cost \\
+80 & 0.10 & Fang & -2.17 & 1.99 & $[-2.80, -1.53]$ & 2.38e-07 & Cost \\
+80 & 0.10 & IPM & -0.85 & 1.37 & $[-1.29, -0.42]$ & 0.00165 & Cost \\
+320 & 0.05 & Fang & -0.22 & 0.81 & $[-0.48, +0.04]$ & 0.286 & Unresolved \\
+320 & 0.05 & IPM & +0.14 & 0.93 & $[-0.16, +0.44]$ & 0.704 & Unresolved \\
+320 & 0.10 & Fang & -0.71 & 1.31 & $[-1.12, -0.29]$ & 0.00608 & Cost \\
+320 & 0.10 & IPM & -0.12 & 1.11 & $[-0.48, +0.23]$ & 0.704 & Unresolved \\
+\bottomrule
+\end{tabular}
+\par\medskip
+\begin{tabular}{rrlrrrrrrrrr}
+\toprule
+& & & \multicolumn{4}{c}{Attacked} & \multicolumn{4}{c}{Clean} & \\
+\cmidrule(lr){4-7}\cmidrule(lr){8-11}
+$N$ & $\beta$ & Attack & $Q_{00}$ & $Q_{01}$ & $Q_{10}$ & $Q_{11}$ & $Q_{00}$ & $Q_{01}$ & $Q_{10}$ & $Q_{11}$ & Clean cost \\
+\midrule
+80 & 0.05 & Fang & 80.80 & 80.59 & 72.87 & 71.68 & 79.93 & 79.88 & 75.04 & 74.29 & +0.75 \\
+80 & 0.05 & IPM & 79.57 & 79.74 & 71.63 & 71.12 & 79.93 & 79.88 & 75.04 & 74.29 & +0.75 \\
+80 & 0.10 & Fang & 80.80 & 80.34 & 72.87 & 70.70 & 79.93 & 79.89 & 75.04 & 73.09 & +1.96 \\
+80 & 0.10 & IPM & 79.57 & 79.83 & 71.63 & 70.77 & 79.93 & 79.89 & 75.04 & 73.09 & +1.96 \\
+320 & 0.05 & Fang & 80.01 & 80.23 & 79.71 & 79.49 & 79.31 & 79.40 & 79.43 & 79.49 & -0.06 \\
+320 & 0.05 & IPM & 79.29 & 79.40 & 78.91 & 79.05 & 79.31 & 79.40 & 79.43 & 79.49 & -0.06 \\
+320 & 0.10 & Fang & 80.01 & 80.17 & 79.71 & 79.01 & 79.31 & 79.24 & 79.43 & 79.36 & +0.07 \\
+320 & 0.10 & IPM & 79.29 & 79.68 & 78.91 & 78.79 & 79.31 & 79.24 & 79.43 & 79.36 & +0.07 \\
+\bottomrule
+\end{tabular}
+\end{table*}

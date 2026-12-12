@@ -1,0 +1,51 @@
+% Run verification/reanalyze_outcomes.py to regenerate.
+\begin{table}[t]
+\centering
+\small
+\caption{C22 final test accuracy (\%) and collapsed runs at each rate. Collapse means accuracy $\le55\%$. The count in parentheses is out of 80 matched seeds per cell.}
+\label{tab:c22-cells}
+\begin{tabular}{llrr}
+\toprule
+Cell & Condition & $q=0.25$ & $q=0.50$ \\
+\midrule
+$Q_{00}$ & clean & 79.00 (0) & 78.83 (0) \\
+$Q_{00}$ & attacked & 53.96 (56) & 54.95 (47) \\
+$Q_{01}$ & clean & 78.90 (0) & 78.92 (0) \\
+$Q_{01}$ & attacked & 55.04 (49) & 56.12 (35) \\
+$Q_{10}$ & clean & 78.49 (0) & 78.86 (0) \\
+$Q_{10}$ & attacked & 53.96 (54) & 54.23 (52) \\
+$Q_{11}$ & clean & 77.20 (0) & 77.86 (0) \\
+$Q_{11}$ & attacked & 56.15 (51) & 56.17 (41) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table*}[t]
+\centering
+\small
+\caption{C22 mean paired contrasts in percentage points, with sample SD and nominal 95\% Student-$t$ intervals. The two $D$ contrasts form the Holm family. Positive clean cost is the accuracy sacrificed by trimming without attack.}
+\label{tab:c22-contrasts}
+\begin{tabular}{clrrrrr}
+\toprule
+$q$ & Contrast & Mean & SD & Nominal 95\% CI & $p$ & Holm $p$ \\
+\midrule
+0.25 & $D=Q_{11}^{\rm att}-Q_{10}^{\rm att}$ & +2.19 & 5.74 & [+0.91, +3.47] & 0.00102 & 0.00102 \\
+ & $Q_{01}^{\rm att}-Q_{00}^{\rm att}$ & +1.08 & 2.31 & [+0.56, +1.59] & $8.03\times10^{-5}$ & -- \\
+ & $Q_{10}^{\rm clean}-Q_{11}^{\rm clean}$ & +1.28 & 3.40 & [+0.53, +2.04] & 0.00116 & -- \\
+ & Private damage avoided & +3.47 & 7.05 & [+1.90, +5.04] & $3.29\times10^{-5}$ & -- \\
+\midrule
+0.50 & $D=Q_{11}^{\rm att}-Q_{10}^{\rm att}$ & +1.94 & 4.15 & [+1.02, +2.86] & $7.5\times10^{-5}$ & 0.00015 \\
+ & $Q_{01}^{\rm att}-Q_{00}^{\rm att}$ & +1.17 & 1.30 & [+0.88, +1.46] & $5.68\times10^{-12}$ & -- \\
+ & $Q_{10}^{\rm clean}-Q_{11}^{\rm clean}$ & +1.01 & 2.38 & [+0.48, +1.54] & 0.000295 & -- \\
+ & Private damage avoided & +2.95 & 4.99 & [+1.84, +4.06] & $1.09\times10^{-6}$ & -- \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\newcommand{\AuditCxxiiQuarterNoise}{4.078144}
+\newcommand{\AuditCxxiiQuarterK}{16}
+\newcommand{\AuditCxxiiQuarterD}{48}
+\newcommand{\AuditCxxiiHalfNoise}{7.337769}
+\newcommand{\AuditCxxiiHalfK}{32}
+\newcommand{\AuditCxxiiHalfD}{96}
+\newcommand{\AuditCxxiiNoiseRatio}{2.36}

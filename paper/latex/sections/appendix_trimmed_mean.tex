@@ -1,0 +1,306 @@
+\section{Derivations of trimmed mean and coordinate median replace-one sensitivity}\label{app:trim:main}
+
+This section provides the derivations of the $\ell_2$ global sensitivity bounds for the coordinate-wise trimmed mean and coordinate-wise median under replace-one client adjacency, matching Theorem~\ref{thm:trim} and Section~\ref{sec:atlas} in the main text.
+
+\subsection{Setting and Notation}\label{app:trim:notation}
+
+Let $\mathcal{D} = \{\mathbf{x}_1, \dots, \mathbf{x}_N\} \subset \mathbb{R}^d$ be a cohort of $N$ client model update vectors, where each update is $\ell_2$-clipped to a maximum radius $C$:
+\[
+\|\mathbf{x}_i\|_2 \le C, \quad \forall i \in \{1, \dots, N\}.
+\]
+Given a trimming fraction $\beta \in [0, 0.5)$, the number of trimmed extreme updates on each tail is the integer trim count instantiated by the platform implementation:
+\[
+k = \operatorname{int}(\text{trim\_ratio} \times N),
+\]
+which satisfies $0 \le k < N/2$. In real arithmetic, $k = \lfloor \beta N \rfloor$. The retained cohort cardinality is therefore strictly positive:
+\[
+N - 2k > 0.
+\]
+For each coordinate $j \in \{1, \dots, d\}$, let $x_{(1), j} \le x_{(2), j} \le \dots \le x_{(N), j}$ denote the order statistics of the scalar entries $\{x_{i, j}\}_{i=1}^N$ across the $N$ participating clients. The coordinate-wise trimmed mean $f(\mathcal{D}) \in \mathbb{R}^d$ is defined component-wise by averaging over the retained window:
+\[
+[f(\mathcal{D})]_j = \frac{1}{N - 2k} \sum_{i=k+1}^{N - k} x_{(i), j}.
+\]
+
+Under replace-one client adjacency, two cohorts $\mathcal{D} \sim \mathcal{D}'$ have identical public cardinality $N$ and differ in the update of at most one client $m \in \{1, \dots, N\}$:
+\[
+\mathcal{D} = \{\mathbf{x}_1, \dots, \mathbf{x}_m, \dots, \mathbf{x}_N\}, \quad \mathcal{D}' = \{\mathbf{x}_1, \dots, \mathbf{x}'_m, \dots, \mathbf{x}_N\},
+\]
+with clipping constraints $\|\mathbf{x}_m\|_2 \le C$ and $\|\mathbf{x}'_m\|_2 \le C$.
+
+\subsection{Rank-Sum Monotonicity under Single-Element Perturbation}\label{app:trim:lemma}
+
+The sensitivity bounds rest on a one-dimensional monotonicity lemma for the order statistics of a vector undergoing a single-element perturbation.
+
+\begin{lemma}[Rank-Sum Monotonicity under Single-Element Perturbation]\label{app:trim:lem:ranks}
+Let $\mathbf{u}, \mathbf{u}' \in \mathbb{R}^N$ differ in at most one entry $m \in \{1, \dots, N\}$, such that $u'_m = u_m + \delta$. Let $u_{(1)} \le \dots \le u_{(N)}$ and $u'_{(1)} \le \dots \le u'_{(N)}$ denote their respective order statistics. If $\delta \ge 0$, then:
+\begin{enumerate}
+\item \textbf{Pointwise monotonicity}: For every rank $i \in \{1, \dots, N\}$,
+\[
+\delta_i := u'_{(i)} - u_{(i)} \ge 0.
+\]
+\item \textbf{Conservation of total displacement}:
+\[
+\sum_{i=1}^N \delta_i = \sum_{i=1}^N (u'_{(i)} - u_{(i)}) = \delta.
+\]
+\item \textbf{Subset rank displacement}: For any index subset of ranks $I \subseteq \{1, \dots, N\}$,
+\[
+0 \le \sum_{i \in I} (u'_{(i)} - u_{(i)}) \le \delta.
+\]
+\end{enumerate}
+More generally, for any displacement $\delta \in \mathbb{R}$ of arbitrary sign:
+\[
+\left| \sum_{i \in I} u_{(i)} - \sum_{i \in I} u'_{(i)} \right| \le |u_m - u'_m|.
+\]
+\end{lemma}
+
+\begin{proof}
+We establish each property in sequence:
+\begin{enumerate}
+\item \textbf{Pointwise monotonicity}: Each order statistic $u_{(i)}$ admits the variational min-max characterization
+\[
+u_{(i)} = \min_{\substack{S \subseteq \{1, \dots, N\} \\ |S| = i}} \max_{j \in S} u_j.
+\]
+Because each coordinate projection $\mathbf{u} \mapsto u_j$ is non-decreasing and both pointwise minimum and maximum operations preserve coordinate-wise monotonicity, the mapping $\mathbf{u} \mapsto u_{(i)}$ is non-decreasing in every entry. For $\delta \ge 0$, the vector inequality $\mathbf{u} \le \mathbf{u}'$ holds entrywise, with $u'_j = u_j$ for all $j \ne m$ and $u'_m = u_m + \delta \ge u_m$. Consequently, $u_{(i)} \le u'_{(i)}$ for every rank $i \in \{1, \dots, N\}$. Moreover, the sorted multiset of scalar values is uniquely determined by $\mathbf{u}$ and $\mathbf{u}'$, so this order-statistic shift is invariant to any tie-breaking permutation:
+\[
+u'_{(i)} \ge u_{(i)} \implies \delta_i = u'_{(i)} - u_{(i)} \ge 0, \quad \forall i \in \{1, \dots, N\}.
+\]
+\item \textbf{Conservation of total displacement}: Because finite summation over a multiset is permutation-invariant, the sum of all order statistics of a finite vector equals the sum of its unsorted entries:
+\[
+\sum_{i=1}^N u'_{(i)} = \sum_{i=1}^N u'_i = \Biggl( \sum_{i \ne m} u_i \Biggr) + (u_m + \delta) = \sum_{i=1}^N u_i + \delta = \sum_{i=1}^N u_{(i)} + \delta.
+\]
+Subtracting $\sum_{i=1}^N u_{(i)}$ from both sides yields
+\[
+\sum_{i=1}^N \delta_i = \sum_{i=1}^N (u'_{(i)} - u_{(i)}) = \delta.
+\]
+\item \textbf{Subset rank displacement}: For any subset $I \subseteq \{1, \dots, N\}$, non-negativity of rank shifts $\delta_i \ge 0$ implies that the partial sum is bounded between zero and the total displacement:
+\[
+0 \le \sum_{i \in I} \delta_i \le \sum_{i=1}^N \delta_i = \delta = |u'_m - u_m|.
+\]
+\item \textbf{Arbitrary sign}: If $\delta < 0$, define reversed vectors $\mathbf{v} = \mathbf{u}'$ and $\mathbf{v}' = \mathbf{u}$. Then $\mathbf{v}'$ differs from $\mathbf{v}$ at entry $m$ by an increment $v'_m - v_m = u_m - u'_m = -\delta > 0$. Applying the subset displacement bound to $\mathbf{v}$ and $\mathbf{v}'$ yields
+\[
+0 \le \sum_{i \in I} (u_{(i)} - u'_{(i)}) \le -\delta = |u_m - u'_m|.
+\]
+Combining the cases $\delta \ge 0$ and $\delta < 0$ completes the proof of the absolute difference bound.
+\end{enumerate}
+\end{proof}
+
+\subsection{Global Sensitivity Bound under Replace-One Adjacency}\label{app:trim:theorem}
+
+\begin{theorem}[Replace-One $\ell_2$ Sensitivity of the Trimmed Mean]\label{app:trim:thm:trim}
+Consider replace-one client adjacency with fixed cohort size $N$, trimming parameter $\beta \in [0, 0.5)$, and $\ell_2$ clipping bound $C$. Assume only that the two vectors of the differing client are clipped to radius $C$. With public integer tail trimming count $0\le k<N/2$, the global $\ell_2$ sensitivity of the coordinate-wise trimmed mean satisfies
+\[
+\Delta_2(\operatorname{Trim}_\beta) \le \frac{2C}{N - 2k}.
+\]
+When $\operatorname{int}(\beta N) = \lfloor \beta N \rfloor$, this bound coincides with $\frac{2C}{N - 2\lfloor \beta N \rfloor}$.
+\end{theorem}
+
+\begin{proof}
+Let $\mathcal{D} \sim \mathcal{D}'$ be neighboring cohorts differing at client $m$, with clipping bounds $\|\mathbf{x}_m\|_2 \le C$ and $\|\mathbf{x}'_m\|_2 \le C$. Because the cohort size $N$ is identical for both datasets under replace-one adjacency, the tail trimming count $k = \operatorname{int}(\beta N)$ is identical, and the retained trimmed window corresponds to the fixed rank index set
+\[
+I = \{k+1, \dots, N - k\}.
+\]
+For each coordinate $j \in \{1, \dots, d\}$, let $S_j$ and $S'_j$ denote the coordinate sums over the retained trimmed window:
+\[
+S_j = \sum_{i=k+1}^{N - k} x_{(i), j}, \quad S'_j = \sum_{i=k+1}^{N - k} x'_{(i), j}.
+\]
+Applying Lemma~\ref{app:trim:lem:ranks} along coordinate $j$ with rank subset $I = \{k+1, \dots, N - k\}$ yields
+\[
+|S_j - S'_j| \le |x_{m, j} - x'_{m, j}|.
+\]
+Squaring both sides and summing across all $d$ coordinates gives
+\[
+\sum_{j=1}^d (S_j - S'_j)^2 \le \sum_{j=1}^d (x_{m, j} - x'_{m, j})^2 = \|\mathbf{x}_m - \mathbf{x}'_m\|_2^2.
+\]
+The $\ell_2$ distance between the trimmed mean outputs is
+\[
+\|f(\mathcal{D}) - f(\mathcal{D}')\|_2 = \frac{1}{N - 2k} \sqrt{\sum_{j=1}^d (S_j - S'_j)^2} \le \frac{\|\mathbf{x}_m - \mathbf{x}'_m\|_2}{N - 2k}.
+\]
+Applying the triangle inequality to the client vectors with clipping bound $\|\mathbf{x}_i\|_2 \le C$,
+\[
+\|\mathbf{x}_m - \mathbf{x}'_m\|_2 \le \|\mathbf{x}_m\|_2 + \|\mathbf{x}'_m\|_2 \le C + C = 2C.
+\]
+Substituting this bound into the output distance inequality yields
+\[
+\|f(\mathcal{D}) - f(\mathcal{D}')\|_2 \le \frac{2C}{N - 2k}.
+\]
+Taking the supremum over all neighboring cohort pairs $\mathcal{D} \sim \mathcal{D}'$ establishes the claimed upper bound.
+\end{proof}
+
+\subsection{Tightness Witness and Arithmetic for Trimmed Mean}\label{app:trim:tightness}
+
+\begin{proposition}[Tightness Witness for Trimmed Mean]\label{app:trim:prop:tightness}
+For every cohort size $N$, trimming parameter $\beta \in [0, 0.5)$, and clipping bound $C$, the sensitivity bound $2C / (N - 2k)$ with $k = \operatorname{int}(\beta N)$ is tight and attained by a one-dimensional configuration.
+\end{proposition}
+
+\begin{proof}
+Let $\mathbf{e}_1 = (1, 0, \dots, 0)^T \in \mathbb{R}^d$ denote the canonical basis vector. We construct a neighboring pair $\mathcal{D} \sim \mathcal{D}'$ of size $N$ with trimming count $k = \operatorname{int}(\beta N) < N/2$.
+
+In cohort $\mathcal{D}$, assign the $N$ client update vectors as follows:
+\begin{itemize}
+\item $k$ clients located at $-C \mathbf{e}_1$.
+\item $N - 2k - 1$ clients located at $\mathbf{0}$ (evaluating to zero clients when $N = 2k + 1$).
+\item $k + 1$ clients located at $+C \mathbf{e}_1$, including client $m$: $\mathbf{x}_m = +C \mathbf{e}_1$.
+\end{itemize}
+Because all coordinates from the second to the $d$-th are identically zero for every client, the clipping bound $\|\mathbf{x}_i\|_2 \le C$ holds for all $i \in \{1, \dots, N\}$.
+
+Along coordinate $j=1$, the scalar values in dataset $\mathcal{D}$ consist of $k$ copies of $-C$, $N - 2k - 1$ copies of $0$, and $k + 1$ copies of $+C$. Sorting these values yields the order statistics (where index intervals with upper limit strictly less than lower limit are understood to be empty, covering the boundary regimes $k = 0$ and $N = 2k + 1$):
+\[
+x_{(i), 1} =
+\begin{cases}
+-C, & 1 \le i \le k, \\
+0, & k + 1 \le i \le N - k - 1, \\
++C, & N - k \le i \le N.
+\end{cases}
+\]
+The coordinate-wise trimmed mean trims the lowest $k$ entries (all equal to $-C$) and the highest $k$ entries (all equal to $+C$). The retained window of $N - 2k$ elements contains $N - 2k - 1$ zeros (zero when $N = 2k + 1$) and a single $+C$ (at rank $N - k$). The coordinate-wise trimmed mean of $\mathcal{D}$ is therefore:
+\[
+f(\mathcal{D}) = \frac{+C}{N - 2k} \mathbf{e}_1.
+\]
+
+In neighboring cohort $\mathcal{D}'$, client $m$ is replaced with $\mathbf{x}'_m = -C \mathbf{e}_1$, while all other $N - 1$ client updates remain unchanged. Along coordinate $j=1$, the values in $\mathcal{D}'$ consist of $k + 1$ copies of $-C$, $N - 2k - 1$ copies of $0$, and $k$ copies of $+C$. Sorting these values yields the order statistics (where empty intervals occur whenever the upper limit is strictly less than the lower limit):
+\[
+x'_{(i), 1} =
+\begin{cases}
+-C, & 1 \le i \le k + 1, \\
+0, & k + 2 \le i \le N - k, \\
++C, & N - k + 1 \le i \le N.
+\end{cases}
+.
+\]
+Trimming the lowest $k$ entries (all equal to $-C$) and the highest $k$ entries (all equal to $+C$) leaves a retained window of $N - 2k$ elements containing a single $-C$ (at rank $k + 1$) and $N - 2k - 1$ zeros. The coordinate-wise trimmed mean of $\mathcal{D}'$ is therefore:
+\[
+f(\mathcal{D}') = \frac{-C}{N - 2k} \mathbf{e}_1.
+\]
+
+Evaluating the $\ell_2$ distance between $f(\mathcal{D})$ and $f(\mathcal{D}')$ yields:
+\begin{align*}
+\|f(\mathcal{D}) - f(\mathcal{D}')\|_2 &= \left\| \frac{+C}{N - 2k} \mathbf{e}_1 - \frac{-C}{N - 2k} \mathbf{e}_1 \right\|_2 \\
+&= \frac{2C}{N - 2k}.
+\end{align*}
+In the boundary case $k = 0$ (no trimming), this recovers the sensitivity of the arithmetic mean, $2C/N$. In the boundary case $N = 2k + 1$ (maximal trimming), $N - 2k = 1$, the retained window retains a single element, and the distance is $2C$. Because the distance attains the upper bound of Theorem~\ref{app:trim:thm:trim}, the bound is tight for all $k \ge 0$.
+\end{proof}
+
+\subsection{Replace-One Sensitivity of the Coordinate Median}\label{app:trim:median}
+
+Lemma~\ref{app:trim:lem:ranks} also yields an exact characterization of the replace-one $\ell_2$ sensitivity of the coordinate-wise median for all dimensions $d \ge 1$.
+
+\begin{proposition}[Replace-one sensitivity of the coordinate median]\label{prop:median}
+Let $N\ge2$ and $d\ge1$. Under replace-one adjacency, assume only that the two versions of the differing client's vector have $\ell_2$ norm at most $C$. The other $N-1$ vectors are arbitrary and fixed. Under these hypotheses the exact sensitivities are
+\begin{enumerate}
+\item For odd cohort size $N = 2m + 1$ ($m \ge 1$), and for even cohort size $N = 2m$ ($m \ge 1$) under the lower median convention $[f(\mathcal{D})]_j = x_{(m), j}$, $\Delta_2(\operatorname{Med}) = 2C$.
+\item For even cohort size $N = 2m$ ($m \ge 1$) under the interpolated median convention $[f(\mathcal{D})]_j = \frac{1}{2}(x_{(m), j} + x_{(m+1), j})$, $\Delta_2(\operatorname{Med}) = C$.
+\end{enumerate}
+In all cases, the sensitivity does not decrease with the cohort size $N$.
+\end{proposition}
+
+\begin{proof}
+Let $\mathcal{D} \sim \mathcal{D}'$ be neighboring cohorts differing at client $u$, with clipping bounds $\|\mathbf{x}_u\|_2 \le C$ and $\|\mathbf{x}'_u\|_2 \le C$. On each coordinate $j \in \{1, \dots, d\}$, the scalar client inputs differ only at entry $u$, with coordinate displacement $\delta_j = x'_{u, j} - x_{u, j}$.
+
+We first establish the upper bounds:
+\begin{enumerate}
+\item \textbf{Odd cohort size $N = 2m + 1$}: Along each coordinate $j$, the median is the unique central order statistic $[f(\mathcal{D})]_j = x_{(m+1), j}$. Applying Lemma~\ref{app:trim:lem:ranks} with the singleton rank index set $I = \{m + 1\}$ yields
+\[
+|[f(\mathcal{D})]_j - [f(\mathcal{D}')]_j| = |x_{(m+1), j} - x'_{(m+1), j}| \le |x_{u, j} - x'_{u, j}| = |\delta_j|.
+\]
+Summing squared differences across all $d$ coordinates,
+\begin{align*}
+\|f(\mathcal{D}) - f(\mathcal{D}')\|_2^2
+  &= \sum_{j=1}^d ([f(\mathcal{D})]_j - [f(\mathcal{D}')]_j)^2 \\
+  &\le \sum_{j=1}^d \delta_j^2
+   = \|\mathbf{x}_u - \mathbf{x}'_u\|_2^2.
+\end{align*}
+By the triangle inequality on the clipped vectors, $\|\mathbf{x}_u - \mathbf{x}'_u\|_2 \le \|\mathbf{x}_u\|_2 + \|\mathbf{x}'_u\|_2 \le 2C$. Therefore,
+\[
+\|f(\mathcal{D}) - f(\mathcal{D}')\|_2 \le 2C,
+\]
+which proves $\Delta_2(\operatorname{Med}) \le 2C$ for odd $N$.
+
+\item \textbf{Even cohort size $N = 2m$ with lower median}: Along each coordinate $j$, the lower median is $[f(\mathcal{D})]_j = x_{(m), j} = x_{(N/2), j}$. Applying Lemma~\ref{app:trim:lem:ranks} with the singleton rank index set $I = \{N/2\}$ yields
+\[
+|[f(\mathcal{D})]_j - [f(\mathcal{D}')]_j| = |x_{(N/2), j} - x'_{(N/2), j}| \le |x_{u, j} - x'_{u, j}| = |\delta_j|.
+\]
+Summing squared differences across coordinates as above yields
+\[
+\|f(\mathcal{D}) - f(\mathcal{D}')\|_2 \le \|\mathbf{x}_u - \mathbf{x}'_u\|_2 \le 2C,
+\]
+establishing $\Delta_2(\operatorname{Med}) \le 2C$ for even $N$ under the lower median convention.
+
+\item \textbf{Even cohort size $N = 2m$ with interpolated median}: Along each coordinate $j$, the interpolated median is $[f(\mathcal{D})]_j = \frac{1}{2}(x_{(N/2), j} + x_{(N/2+1), j})$. Applying Lemma~\ref{app:trim:lem:ranks} with the two-element rank index set $I = \{N/2, N/2 + 1\}$ bounds the shift of the sum of the two central ranks by $|\delta_j|$:
+\[
+\bigl|(x_{(N/2), j} + x_{(N/2+1), j}) - (x'_{(N/2), j} + x'_{(N/2+1), j})\bigr| \le |x_{u, j} - x'_{u, j}| = |\delta_j|.
+\]
+Dividing by $2$, the coordinate shift of the interpolated median is at most half of the rank-sum displacement:
+\[
+|[f(\mathcal{D})]_j - [f(\mathcal{D}')]_j| \le \frac{1}{2}|\delta_j|.
+\]
+Squaring both sides and summing across all $d$ coordinates yields
+\begin{align*}
+\|f(\mathcal{D}) - f(\mathcal{D}')\|_2^2 &= \sum_{j=1}^d ([f(\mathcal{D})]_j - [f(\mathcal{D}')]_j)^2 \\
+&\le \sum_{j=1}^d \left(\frac{1}{2}|\delta_j|\right)^2 = \frac{1}{4} \sum_{j=1}^d \delta_j^2 = \frac{1}{4}\|\mathbf{x}_u - \mathbf{x}'_u\|_2^2.
+\end{align*}
+Taking square roots and applying the triangle inequality:
+\[
+\|f(\mathcal{D}) - f(\mathcal{D}')\|_2 \le \frac{1}{2}\|\mathbf{x}_u - \mathbf{x}'_u\|_2 \le \frac{1}{2}(2C) = C,
+\]
+establishing $\Delta_2(\operatorname{Med}) \le C$ for even $N$ under linear interpolation.
+\end{enumerate}
+
+We now show that each upper bound is attained by a witness configuration supported on the first canonical basis vector $\mathbf{e}_1 \in \mathbb{R}^d$, where coordinates $2, \dots, d$ vanish for all clients and $\|\mathbf{x}_i\|_2 = |x_{i, 1}| \le C$.
+\begin{itemize}
+\item \textbf{Odd $N = 2m + 1$}: In cohort $\mathcal{D}$, place $m + 1$ clients at $-C \mathbf{e}_1$ (including client $u$) and $m$ clients at $+C \mathbf{e}_1$. The central rank along coordinate $1$ is $x_{(m+1), 1} = -C$, so $f(\mathcal{D}) = -C \mathbf{e}_1$. In cohort $\mathcal{D}'$, replace client $u$ with $\mathbf{x}'_u = +C \mathbf{e}_1$. Then $\mathcal{D}'$ contains $m$ clients at $-C \mathbf{e}_1$ and $m + 1$ clients at $+C \mathbf{e}_1$. The central rank is $x'_{(m+1), 1} = +C$, so $f(\mathcal{D}') = +C \mathbf{e}_1$. The displacement is
+\[
+\|f(\mathcal{D}') - f(\mathcal{D})\|_2 = \|(+C \mathbf{e}_1) - (-C \mathbf{e}_1)\|_2 = 2C.
+\]
+\item \textbf{Even $N = 2m$ with lower median}: In cohort $\mathcal{D}$, place $N/2 = m$ clients at $-C \mathbf{e}_1$ (including client $u$) and $N/2 = m$ clients at $+C \mathbf{e}_1$. The lower median is rank $N/2$: $x_{(m), 1} = -C$, so $f(\mathcal{D}) = -C \mathbf{e}_1$. In cohort $\mathcal{D}'$, replace client $u$ with $\mathbf{x}'_u = +C \mathbf{e}_1$, leaving $m - 1$ clients at $-C \mathbf{e}_1$ and $m + 1$ clients at $+C \mathbf{e}_1$. The rank $N/2$ entry is now $x'_{(m), 1} = +C$, so $f(\mathcal{D}') = +C \mathbf{e}_1$. The displacement is
+\[
+\|f(\mathcal{D}') - f(\mathcal{D})\|_2 = \|(+C \mathbf{e}_1) - (-C \mathbf{e}_1)\|_2 = 2C.
+\]
+\item \textbf{Even $N = 2m$ with interpolated median}: In cohort $\mathcal{D}$, place $N/2 + 1 = m + 1$ clients at $-C \mathbf{e}_1$ (including client $u$) and $N/2 - 1 = m - 1$ clients at $+C \mathbf{e}_1$. Both central order statistics equal $-C$, so $f(\mathcal{D}) = \frac{1}{2}(-C + (-C))\mathbf{e}_1 = -C \mathbf{e}_1$. In cohort $\mathcal{D}'$, replace client $u$ with $\mathbf{x}'_u = +C \mathbf{e}_1$, leaving $m$ clients at $-C \mathbf{e}_1$ and $m$ clients at $+C \mathbf{e}_1$. The two central order statistics are $x'_{(m), 1} = -C$ and $x'_{(m+1), 1} = +C$, yielding $f(\mathcal{D}') = \frac{1}{2}(-C + (+C))\mathbf{e}_1 = \mathbf{0}$. The displacement is
+\[
+\|f(\mathcal{D}') - f(\mathcal{D})\|_2 = \|\mathbf{0} - (-C \mathbf{e}_1)\|_2 = C.
+\]
+\end{itemize}
+Because every witness satisfies the clipping bound, the upper bounds are exact and tight.
+\end{proof}
+
+None of these sensitivities decreases with cohort size $N$: whether $2C$ or $C$, the sensitivity is constant across all $N$, confirming that noise calibration for the coordinate median cannot scale down with the client population. The platform's robust aggregation module executes \texttt{torch.quantile} at $q=0.5$ (the interpolated median); its replace-one sensitivity is therefore exactly $C$ for even cohort sizes and $2C$ for odd ones.
+
+\subsection{Floating-Point Truncation in Implementation}\label{app:trim:fp}
+
+In the platform implementation (across modules \path{robust_aggregation}, \path{sensitivity}, and \path{composed_strategy}), the integer trimming count on each tail is computed as:
+\[
+k = \operatorname{int}(\text{trim\_ratio} \times N).
+\]
+In idealized arithmetic, this expression corresponds to the mathematical floor $k = \lfloor \beta N \rfloor$. Under binary floating-point arithmetic (IEEE-754), however, representation error in the floating-point product can cause $\beta \times N$ to evaluate strictly below the mathematical integer product. When binary representation evaluates infinitesimally below an integer, integer truncation yields $k = \lfloor \beta N \rfloor - 1$ rather than $k = \lfloor \beta N \rfloor$.
+
+Because the runtime aggregation function, the sensitivity calculator, and the strategy noise calibration pipeline compute $k$ using identical floating-point expressions over the public cohort size $N$, the aggregation operator and the differential privacy noise multiplier instantiate the identical integer $k$. Consequently, Theorem~\ref{app:trim:thm:trim} holds with $k$ as computed in floating-point arithmetic by the implementation. The sampled audit follow-up implements exact arithmetic in revision \texttt{rev45}. In that revision, \path{public_trim_count} in \path{benchmarks/run_v2.py} computes $\lfloor\beta qN_{\mathrm{pop}}\rfloor$ by rational multiplication of the public decimal parameters and integer division. Aggregation and sensitivity calibration share that count. For both recorded C22 settings this gives the same trim counts as the executed harness.
+
+The sampled research harness now calculates $k=\lfloor \beta qN_{\mathrm{pop}}\rfloor$ from the integer numerators and denominators of the public decimal parameters. The harness uses the same integer and denominator for aggregation and the sensitivity that sizes noise. The change leaves both C22 configurations' trim counts unchanged. Historical full-participation records used the platform's shared floating-point convention.
+
+\subsection{Add/remove proof and tightness}\label{app:trim:add_remove}
+
+Let $a_{(i)j}$ denote the old order statistics on coordinate $j$, and let $v=S(\mathcal D\cup\{x\})-S(\mathcal D)$. When $n<2k$, both windows are empty. When $n\ge2k$ and $k\ge1$, both boundary ranks exist and satisfy $k<n-k+1$. Sort $x_j$ together with the old values.
+\begin{itemize}
+\item If $x_j\le a_{(k)j}$, insert it among the lowest $k$ (breaking ties there). The lower tail loses $a_{(k)j}$, which enters the retained window; the upper tail is unchanged.
+\item If $x_j\ge a_{(n-k+1)j}$, insert it among the highest $k$. The upper tail loses $a_{(n-k+1)j}$, which enters the retained window; the lower tail is unchanged.
+\item If $a_{(k)j}<x_j<a_{(n-k+1)j}$, both trimmed tails stay fixed and the new coordinate itself enters the window.
+\end{itemize}
+At equality the competing terms have the same value. This includes $n=2k$, when the old window is empty. Thus
+\[
+v_j=\operatorname{clamp}(x_j,a_{(k)j},a_{(n-k+1)j}).
+\]
+For $k=0$, insertion simply adds $x$ and the bound is $C/D$.
+
+If $|v_j|>|x_j|$ and $v_j>0$, the clamp has moved $x_j$ up to $a_{(k)j}$. The ranks $k$ through $n$ therefore have magnitude at least $|v_j|$. If $|v_j|>|x_j|$ and $v_j<0$, the clamp has moved $x_j$ down to $a_{(n-k+1)j}$, and ranks $1$ through $n-k+1$ have magnitude at least $|v_j|$. Either way the old sum of squares covers $(n-k+1)v_j^2$. If $|v_j|\le |x_j|$, then at least $k$ old entries have magnitude at least $|v_j|$: the highest $k$ when $v_j\ge0$ and the lowest $k$ when $v_j<0$, because $v_j$ lies between the two boundaries. The remaining $n-2k+1$ terms are covered by copies of $x_j^2$. Both cases imply
+\[
+(n-k+1)v_j^2\le\sum_{i=1}^n a_{(i)j}^2+(n-2k+1)x_j^2.
+\]
+Summing over coordinates preserves the old clients' sum of squared norms, since each coordinate sort is a permutation. Applying $\|x\|_2\le C$ and the $n$ old norm bounds gives $(n-k+1)\|v\|_2^2\le(2n-2k+1)C^2$. Divide by $n-k+1$, take square roots, and divide by $D$. Removal reads the same pair in reverse, so its displacement has the same norm.
+
+For tightness, use $2n$ coordinates with indices cyclic modulo $n$. In coordinate $j\le n$, set $x_j=C/\sqrt{n}$ and give $k$ consecutive old clients starting at $j$ the same entry. In coordinate $n+j$, set $x_{n+j}=0$ and give $n-k+1$ consecutive old clients starting at $j$ the entry
+\[
+b=C\sqrt{\frac{n-k}{n(n-k+1)}}.
+\]
+Set all remaining entries to zero. Each old vector has squared norm $kC^2/n+(n-k+1)b^2=C^2$ and $\|x\|_2=C$. The insertion contributes $C/\sqrt n$ on each of the first $n$ coordinates and $b$ on each of the last $n$. Hence $\|v\|_2^2=C^2+nb^2$, attaining the claimed value. In one dimension the clamp gives $|v_1|\le C$, attained when all entries equal $C$.
+
+The original mixed-owner and zero-newcomer witnesses both use $N_{\text{pub}}=50$, $n=20$ and $k=5$. With $x=0$, the same inequality improves to $\|v\|_2^2\le nC^2/(n-k+1)$, which the zero-newcomer witness attains.

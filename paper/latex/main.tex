@@ -1,0 +1,322 @@
+\documentclass[sigconf,anonymous,review]{acmart}
+\usepackage{popets}
+
+% Copyright
+\setcopyright{popets}
+\copyrightyear{YYYY}
+
+% Issue info
+\acmYear{YYYY}
+\acmVolume{YYYY}
+\acmNumber{X}
+\acmDOI{XXXXXXX.XXXXXXX}
+\acmISBN{}
+\acmConference{Proceedings on Privacy Enhancing Technologies}
+\settopmatter{printacmref=false,printccs=false,printfolios=true}
+\usepackage{url}
+\usepackage[htt]{hyphenat}
+\makeatletter
+\g@addto@macro\UrlBreaks{\do\/\do\a\do\b\do\c\do\d\do\e\do\f\do\g\do\h\do\i\do\j\do\k\do\l\do\m\do\n\do\o\do\p\do\q\do\r\do\s\do\t\do\u\do\v\do\w\do\x\do\y\do\z\do\_}
+\makeatother
+\emergencystretch=1.5em
+\input{macros.tex}
+\input{macros_capstone.tex}
+\input{macros_exploratory.tex}
+\input{macros_c4.tex}
+\input{macros_c5.tex}
+\input{macros_limits.tex}
+\input{macros_c22.tex}
+\input{macros_accounting.tex}
+\input{macros_robust.tex}
+\input{sections/figures_defs.tex}
+
+\theoremstyle{acmdefinition}
+\newtheorem{remark}{Remark}
+\newtheorem{assumption}{Assumption}
+\newtheorem{privacytheorem}{Privacy Theorem}
+
+% Source line references in section 6 are citations, not measurements.
+\newcommand{\srcline}[1]{line~#1}
+\newcommand{\srclines}[1]{lines~#1}
+
+% Helper to promote single-column capstone table to table*
+\newcommand{\CapWrapSecondaryTable}[1]{{%
+  \renewenvironment{table}[1][]{\begin{table*}[##1]}{\end{table*}}%
+  #1%
+}}
+
+\renewcommand{\CFourCaption}{Price map for coordinate-wise trimmed mean with Gaussian noise calibrated for replace-one adjacency across cohort sizes $N \in \{\CFourNList\}$ and classic target budgets $\epsilon \in \{\CFourEpsList\}$ (Gaussian $\epsilon$ shown under each target) (\CFourConfigs{} configurations, \CFourSeeds{} seeds each, \CFourRuns{} total runs). (a)~Factorial paired difference $D = Q_{11}^{\text{att}} - Q_{10}^{\text{att}}$ (percentage points, final round) under \CapAttackerFracPrimary{} IPM attack, with configuration means and \CapConfidenceLevel{} confidence intervals; bold borders denote Holm-adjusted significance (\CFourPaysCount{} pays, \CFourCostsCount{} costs, \CFourUnresolvedCount{} unresolved). (b)~Mechanism breakdown: clean cost of trimming ($Q_{10}^{\text{cln}} - Q_{11}^{\text{cln}}$) versus attack damage avoided with calibrated Gaussian noise ($(Q_{10}^{\text{cln}} - Q_{10}^{\text{att}}) - (Q_{11}^{\text{cln}} - Q_{11}^{\text{att}})$) with \CapConfidenceLevel{} confidence intervals; dashed diagonal marks break-even ($D = 0$). Clean noise cost shrinks as $N$ and $\epsilon$ grow; attack damage avoided is resolved in some configurations and unresolved in others.}
+
+\begin{document}
+
+\title{Accounted Central Differential Privacy\\ for the Coordinate-Wise Trimmed Mean}
+
+\author{Anonymous Author(s)}
+\affiliation{\institution{Anonymous Institution}\country{}}
+
+\begin{abstract}
+In seven federated learning frameworks we inspected, we found no documented client-level central differential privacy (DP) guarantee for robust aggregation. We prove a tight finite-cohort add/remove sensitivity bound for the fixed-public-denominator coordinate-wise trimmed sum and give counterexamples to the naive bound $C/(N_{\mathrm{pub}}-2k)$. The uniform bound $\sqrt{2}C/(N_{\mathrm{pub}}-2k)$ for clipping radius $C$ and $k$ trims per tail supports Poisson sampling under non-interference. Full participation uses the known exact replace-one sensitivity $2C/(N-2k)$. In full-participation stress tests at classic RDP target $\epsilon=1$ (Gaussian accounting $\epsilon\approx\AuditGaussianPrimaryEpsilon$ at the recorded noise), trimming gave no statistically resolved accuracy gain against five standard attacks up to $640$ clients at trim fraction $0.2$ with matched attacker counts. On balanced Kermany chest radiographs at sampled RDP target $\epsilon=1$, trimming raised mean attacked accuracy from about $54\%$ to $56\%$ at sampling rates \CxxiiQuarterRate{} and \CxxiiHalfRate{} against mean-surrogate projected gradient descent (PGD), which models the clipped mean. Chance accuracy was $50\%$ and clean accuracy was $77$--$79\%$. The paired median gain was near zero at both rates. The privacy theorems cover the noised model transcript when one honest client's dataset changes under the specified protocols.
+\end{abstract}
+
+\maketitle
+
+\section{Introduction}\label{sec:intro}
+
+Federated learning in adversarial environments faces both model poisoning~\cite{bagdasaryan2020backdoor,blanchard2017machine} and leakage from released models. Client-level central DP clips individual updates, aggregates them, and adds calibrated Gaussian noise~\cite{mcmahan2018learning,mironov2017renyi,dong2022gaussian}. Byzantine-robust aggregation replaces the FedAvg mean~\cite{mcmahan2017communication} with a rule such as the coordinate-wise trimmed mean or Krum~\cite{blanchard2017machine,yin2018byzantine,pillutla2022robust}. Noise calibrated to the FedAvg sensitivity can be insufficient after changing the aggregator.
+
+The seven open-source frameworks we inspected document accounting for mean-based aggregation or leave sensitivity calibration to users. We reconstruct a one-round FedML example assuming \path{args.sensitivity}~$=2C/N$, clipping to $C$ supplied by us, equal public sample counts, and whole-client trimming (Section~\ref{sec:practice}). With calibration input $\epsilon=\FedMLAccountantTargetEps{}$, cohort shrinkage increases the improved RDP-to-DP bound from $\FedMLImprovedNominalEps{}$ to $\FedMLImprovedTrimEps{}$. At the specified $\delta$, the attained one-round Gaussian witness requires $\epsilon=\FedMLGaussianTrimEps{}$, above the nominal exact Gaussian value $\FedMLGaussianNominalEps{}$ and the calibration input $\FedMLAccountantTargetEps{}$.
+
+We make three contributions.
+\begin{itemize}
+\item \textbf{Sensitivity atlas.} We prove a tight dimension-independent add/remove bound for fixed-denominator trimming and exhibit a counterexample to the naive $C/D$ bound (Section~\ref{sec:atlas}). For reference, we record the known replace-one result and give exact bounds for coordinate medians.
+\item \textbf{Implementation and framework audit.} A sensitivity registry sizes noise, a witness checker tests claimed bounds, and a release ledger withholds un-noised telemetry. We audit seven frameworks and reconstruct FedML's calibration (Sections~\ref{sec:checker} and~\ref{sec:practice}).
+\item \textbf{Empirical trade-offs.} The \CompletedStudyRuns{} original runs comprise C1--C19 (\AllRegisteredRuns{}), C21 (\CxxiRuns{}), and C22 (\CxxiiRuns{}). The lower-trim sweep adds \LowerTrimRuns{} runs and the matched C21 follow-up adds \CxxiFollowupRuns{}, for \AllEvaluatedRuns{} recorded runs. The full-participation studies include stress tests at calibrated noise. C22 evaluates the sampled mechanism with a causal attacker (Section~\ref{sec:c22}).
+\end{itemize}
+
+The platform admits coordinate-wise trimming under replace-one adjacency at full participation with a public cohort size. The Poisson theorem and C22 evaluation concern a fixed-denominator mechanism in a separate harness. Appendix~\ref{app:population} gives a mean-only baseline for how sampling and population size affect accuracy, and Appendix~\ref{app:audit} reports an empirical audit of sampled DP-FedAvg.
+
+\section{Model}\label{sec:model}
+
+A trusted server receives client uploads, clips each to $\ell_2$ radius $C$, aggregates, adds Gaussian noise, and releases the noised model. The observer sees every published model. A causal attacker uses only coalition-owned data, data-independent randomness and public releases available before its submission. In a sampled round, the coalition can also use its own current sampling indicators. The server clips honest and Byzantine uploads alike. We study up to $n_{\mathrm{byz}}<N/2$ Byzantine clients. The intended trimming regime has $n_{\mathrm{byz}}\le k$ in the cohort. This caps the number of arbitrary extremes on either tail.
+
+The public parameters are $N$ (full cohort size), $N_{\mathrm{pub}}$ (sampled mechanism's reference count), $k$ (trims per tail), $\beta$ (trim fraction), $C$ (clip radius), $z$ (noise multiplier), $T$ (rounds), and $q$ (Poisson inclusion probability). We write $N_{\mathrm{pop}}$ for the reference population size when $N_{\mathrm{pub}}=qN_{\mathrm{pop}}$ and $D=N_{\mathrm{pub}}-2k>0$ for the fixed denominator. Sensitivity uses the supplied public integer $k$.
+
+\begin{definition}[Client-level adjacency]
+Under replace-one adjacency, one honest client's entire dataset changes at fixed public cohort size $N$. Under add/remove adjacency, one honest client's entire dataset is added or removed with public parameters held fixed. Both relations fix all other client datasets and coalition membership and data. An added client enters each Poisson sample independently with probability $q$. The corresponding upload relations replace one vector or insert a vector into the cohort.
+\end{definition}
+
+\begin{assumption}[Non-interference]\label{ass:noninterference}
+For each fixed history of public releases, the unchanged clients' uploads can be coupled to agree under the two neighboring datasets. In a sampled round this coupling uses the same selection indicators for unchanged clients and holds whether the changed honest client is sampled or absent. One implementation uses only each client's own data, the prior public releases, and fresh independent randomness. The fixed coalition can also use its collective data and its own selection indicators. Cohort formation, initialization and scheduling use public parameters and data-independent randomness.
+\end{assumption}
+
+\noindent\fbox{\begin{minipage}{0.95\columnwidth}
+\textbf{Algorithm 1. Full-participation trimmed mean.}
+In every round, collect the public $N$ uploads and clip each to radius $C$. Sort each coordinate, discard $k$ per tail and divide the retained sum by $N-2k$. Add independent Gaussian noise of coordinate standard deviation $z\,2C/(N-2k)$. Publish the resulting model update or its post-processing.
+\end{minipage}}
+
+\smallskip
+\noindent\fbox{\begin{minipage}{0.95\columnwidth}
+\textbf{Algorithm 2. Poisson-sampled trimmed sum.}
+Independently sample each client with probability $q$, clip uploads and trim $k$ entries per coordinate tail. Use a zero sum when the realized size is at most $2k$. Divide by $D$ and add independent Gaussian noise of coordinate standard deviation $z\sqrt{2}C/D$ in every round. Publish only the noised update or its post-processing.
+\end{minipage}}
+
+\begin{privacytheorem}[Full participation]\label{thm:full-transcript}
+Under Assumption~\ref{ass:noninterference}, Algorithm~1's $T$-round transcript has $(\alpha,\alpha T/(2z^2))$ RDP at every order $\alpha>1$ under client-level replace-one adjacency.
+\end{privacytheorem}
+\begin{proof}
+Fix a history of prior releases and couple other clients' randomness across neighbours. Only one clipped upload can differ. Theorem~\ref{thm:trim} bounds the conditional sensitivity by $2C/(N-2k)$. Each Gaussian release satisfies $(\alpha,\alpha/(2z^2))$ RDP, and adaptive composition gives the transcript bound~\cite{mironov2017renyi}.
+\end{proof}
+
+The mechanisms assume the stated participation protocols. Observable dropout, refusal, timing or publication decisions need separate treatment. Attacks using current honest uploads can change several uploads at once. Table~\ref{tab:attack-privacy} identifies which budget labels give a transcript guarantee and which describe stress tests at calibrated noise.
+
+\section{The sensitivity atlas}\label{sec:atlas}
+
+Calibrating the Gaussian mechanism requires bounding the global $\ell_2$ sensitivity of the aggregation rule. For an aggregate $f$, the global $\ell_2$ sensitivity is defined as
+\[
+\Delta_2(f)=\sup_{\mathcal{D}\sim\mathcal{D}'}\|f(\mathcal{D})-f(\mathcal{D}')\|_2
+\]
+over all neighbouring upload cohorts $\mathcal{D} \sim \mathcal{D}'$, where all client updates satisfy $\|x_i\|_2\le C$.
+
+\subsection{Clipping around the current model is the clipped mean}
+
+One centered-clipping step with radius $\tau$ around the current model clips deltas at $\min(C,\tau)$ and averages them. Its sensitivity is $2\min(C,\tau)/N$ under replace-one and $\min(C,\tau)/N_{\mathrm{pub}}$ for an add/remove sum with fixed denominator. For a centre fixed by a prior noised release, each clipped residual has radius $\tau$ conditional on that release, giving $2\tau/N$ for one replace-one step~\cite{gu2023dpbrem,xiang2026optimal}.
+
+Carrying an un-noised centre across rounds can breach the per-round bound. For the adaptive FedAdam variant \texttt{ad\_fedadam}, the witness measures the persistent clipping centre used before the Adam moment update. At $T=\MovingCentreRounds$, $N=\MovingCentreCohort$, and $\tau=\MovingCentreTau$, the ratio peaks at $\MovingCentreMaxRatioClipped\times$ with pre-clipped uploads. The unclipped trajectory reaches $\MovingCentreMaxRatio\times$. Table~\ref{tab:planted} uses a separate ten-round unclipped structured witness for the same state-carryover defect (Figure~\ref{fig:moving} shows the longer trajectory).
+
+\FigMovingCentre
+
+\subsection{The trimmed mean}
+
+With a fixed denominator, inserting a client changes the retained rank window. The resulting add/remove bound is dimension independent. We first record the known replace-one result for comparison. Xiang et al.~\cite{xiang2026optimal} give the upper bound $2C/(N-2k)$. The implementation uses the same computed integer $k$ for trimming and noise sizing. Bun and Steinke's local sensitivity formula~\cite[Proposition~40]{bun2019average} yields the same lower bound on $[-C,C]^N$. Embedding the scalar witness in one coordinate gives attainment in any dimension.
+
+\begin{lemma}\label{lem:ranks}
+Let $u,u'\in\mathbb{R}^N$ differ only in entry $m$. For any set $I$ of ranks,
+$\bigl|\sum_{i\in I}u_{(i)}-\sum_{i\in I}u'_{(i)}\bigr|\le|u_m-u'_m|$.
+\end{lemma}
+\begin{proof}[Proof sketch]
+Assume $u'_m=u_m+\delta$ with $\delta\ge0$. Each order statistic is non-decreasing in each input, so every $u'_{(i)}-u_{(i)}\ge0$, and these differences sum to $\delta$ because the order statistics sum to the inputs. Any subset of ranks therefore moves by between $0$ and $\delta$. Swap roles if $\delta<0$.
+\end{proof}
+
+\begin{theorem}[Replace-one sensitivity, recorded for completeness]\label{thm:trim}
+Under replace-one adjacency with fixed $N$ and integer trim count $0\le k<N/2$, assuming only the replaced client's two vectors are clipped to radius $C$,
+\[
+\Delta_2(\operatorname{Trim}_\beta)\le \frac{2C}{N-2k},
+\]
+and the bound is attained (Proposition~\ref{app:trim:prop:tightness}).
+\end{theorem}
+\begin{proof}[Proof sketch]
+Because $N$ is fixed, the retained window is the fixed rank set $\{k+1,\dots,N-k\}$. By Lemma~\ref{lem:ranks}, on each coordinate $j$ the window sum moves by at most $|x_{mj}-x'_{mj}|$. Summing squares over $j$ gives $\|f(\mathcal{D})-f(\mathcal{D}')\|_2\le\|x_m-x'_m\|_2/(N-2k)\le 2C/(N-2k)$. For tightness, place $k$ clients at $-Ce_1$, $N-2k-1$ at $0$ and $k+1$ at $+Ce_1$, and move one client from $+Ce_1$ to $-Ce_1$: the window sum moves from $+C$ to $-C$.
+\end{proof}
+
+Appendix~\ref{app:trim:main} gives the derivation and the exact witness. A numerical check across \TrimBoundCases{} configurations recorded in \path{results/atlas/trimmed_mean_bound_check.json} gives a maximum ratio of \TrimBoundMaxRatio{} to the bound.
+
+\begin{theorem}[Add/remove sensitivity with a fixed denominator]\label{thm:trim:add_remove}
+Fix a public trim count $k\ge1$ and a public denominator $D=N_{\text{pub}}-2k>0$. Let $S(\mathcal{D})$ be the coordinate-wise sum of $\ell_2$-clipped uploads after trimming $k$ values per tail, with $S(\mathcal{D})=0$ when $|\mathcal{D}|\le2k$. For $\mathcal{D}'=\mathcal{D}\cup\{x\}$, let $n=|\mathcal{D}|$ be the smaller cohort size. When $n\ge2k$,
+\[
+\left\|\frac{S(\mathcal{D}')-S(\mathcal{D})}{D}\right\|_2
+\le \frac{C}{D}\sqrt{2-\frac{1}{n-k+1}}.
+\]
+The difference is zero for $n<2k$. The finite-$n$ bound is attained when $d\ge2n$, and $\sqrt{2}C/D$ bounds sensitivity uniformly over cohort sizes.
+\end{theorem}
+
+The naive $C/D$ bound fails because insertion can move different clients' boundary values into the sum on different coordinates. For $n=20$, $k=5$, the cyclic construction in Appendix~\ref{app:trim:add_remove} attains $\sqrt{2-1/16}\approx1.3919$ times $C/D$. The recorded mixed-owner and zero-newcomer witnesses reach \AddRemoveMixedOwnerBreach{} and \AddRemoveZeroVectorBreach{} times $C/D$, respectively.
+
+\begin{privacytheorem}[Poisson participation]\label{thm:poisson-transcript}
+Under Assumption~\ref{ass:noninterference}, Algorithm~2 has per-round sampled Gaussian RDP with rate $q$ and multiplier $z$ for add/remove adjacency. The $T$-round transcript satisfies the sum of these per-round bounds.
+\end{privacytheorem}
+\begin{proof}
+At each fixed prior history the same randomized upload map can be coupled for the unchanged clients. Theorem~\ref{thm:trim:add_remove} bounds add/remove sensitivity by $\sqrt{2}C/D$ for any realized cohort, including the empty-window convention. Theorem~4 of Mironov et al.~\cite{mironov2019sampled} applies to any function of the Poisson sample with bounded add/remove sensitivity after normalization, including this trimmed sum. Adaptive RDP composition applies to the noised outputs and their post-processing~\cite{mironov2017renyi}. The server keeps sample membership and cohort size internal.
+\end{proof}
+
+\begin{remark}[Fixed-size subsampling]\label{rem:subsampling}
+Sampling a public fixed number of clients without replacement preserves the replace-one sensitivity in Theorem~\ref{thm:trim}. Amplification under substitution adjacency uses a separate accountant~\cite{balle2018privacy,wang2019subsampled}, which we leave unevaluated.
+\end{remark}
+
+\subsection{Median and Krum}
+
+Median- and selection-based aggregation rules can have sensitivity that stays constant with $N$. The coordinate median has $\Delta_2 = 2C$ for odd $N$ and the lower median, and $C$ for the interpolated median on even $N$ (Proposition~\ref{prop:median}, Appendix~\ref{app:trim:median}); Krum incurs $\Delta_2 = 2C$ (sketch + witness; brute force on the platform implementation attains $2C$).
+Specifically, for odd $N=2m+1$, placing $m+1$ clients at $-C$ and $m$ at $+C$ on one coordinate yields median $-C$. Replacing one client at $-C$ with $+C$ leaves $m$ clients at $-C$ and $m+1$ at $+C$, which moves the median from $-C$ to $+C$ and establishes $\Delta_2 = 2C$. For an even cohort size $N=2m$ under the lower median convention, placing $m$ clients at $-C$ and $m$ at $+C$ similarly shows that replacing one $-C$ by $+C$ switches the lower median from $-C$ to $+C$ ($\Delta_2 = 2C$). For the interpolated median $(u_{(m)}+u_{(m+1)})/2$ on even $N=2m$, the same configuration shifts the output from $0$ to $+C$, attaining $\Delta_2 = C$. The sensitivity lower bound bounded away from $O(1/N)$ is a known property of median rules~\cite{nissim2007smooth}, and Proposition~\ref{prop:median} establishes the exact bound for each convention. For Krum, the output is one client's clipped update, so $\Delta_2 \le 2C$ trivially; two balanced clusters at $\pm Ce_1$ can be arranged such that replacing a single client switches the selected update, inducing a shift of $2C$ (sketch), so $\Delta_2 = 2C$. The rank bound controls the joint displacement and tightens the $2C\sqrt d$ entry of Xiang et al.~\cite{xiang2026optimal}. Only the two versions of the replaced input need clipping. Xiang et al. also give $2C$ for Krum and $2\tau/N$ for one centered-clipping step. Noise on the order of $C$ is expected to be impractical at the studied cohort sizes. We did not evaluate noised median or Krum.
+
+\begin{table*}[t]
+\centering
+\small
+\caption{Atlas rows with a derivation or a record. ``Sketch'' marks an argument that is not a complete proof.}
+\label{tab:atlas}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{p{3.8cm}lp{3.2cm}p{4.4cm}l}
+\toprule
+\textbf{Rule} & \textbf{Adjacency} & $\Delta_2$ & \textbf{Support} & \textbf{Central DP} \\
+\midrule
+Mean (FedAvg) & replace-one & $2C/N$ & derivation & admitted \\
+Mean, fixed denominator & add/remove & $C/N_{\text{pub}}$ & derivation & admitted \\
+Clipping around current model (one iteration) & both & $2\min(C,\tau)/N$ (replace-one); $\min(C,\tau)/N_{\text{pub}}$ (add/remove) & derivation (Sec.~\ref{sec:atlas}) & admitted (as the mean) \\
+Trimmed mean & replace-one & $2C/(N-2k)$ & Theorem~\ref{thm:trim}; check & admitted ($q=1$, public $N$) \\
+Trimmed sum, fixed denominator & add/remove & $\le\sqrt{2}C/(N_{\text{pub}}-2k)$ & Theorem~\ref{thm:trim:add_remove} & refused by platform \\
+Clipping around a prior noised centre (one step) & replace-one & $2\tau/N$ & conditional bound~\cite{gu2023dpbrem,xiang2026optimal} & separate mechanism \\
+Clipping around an un-noised centre carried across rounds & replace-one & accumulates across rounds; per-round bound breached & record (witness) & refused \\
+Coordinate median & replace-one & $2C$ (odd $N$); $C$ (even, interpolated) & Proposition~\ref{prop:median} & refused \\
+Krum & replace-one & $2C$ & sketch + witness & refused \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\FigAtlas
+
+\paragraph{Other rules.} The atlas leaves the global sensitivities of Multi-Krum, Bulyan, centered clipping with multiple inner iterations, and adaptive clipping driven by an un-noised quantile unresolved. Bulyan's coordinate-wise selection can combine components from different clients, so Krum's argument that its output lies in the clipping ball does not apply.
+
+\section{Claim checker and release ledger}\label{sec:checker}
+
+\subsection{Registry}
+
+The platform gates differential privacy behind a mandatory sensitivity registry. When the noise multiplier $z>0$, the strategy looks up a registered sensitivity claim for its (rule, adjacency) pair and sizes Gaussian noise as $\sigma=z\cdot\Delta_2$ from that claim. Any pair without a registered claim is refused at construction.
+
+\subsection{Witness search}
+
+The claim checker searches for neighbouring client cohorts whose outputs violate a claimed sensitivity bound. The checker is a regression and falsification aid, not a proof tool: discovering an empirical witness falsifies an unsound sensitivity claim, but failing to find a witness cannot prove a bound. It combines structured constructions (opposed vectors, saturated coordinates, trimming-boundary and median-split configurations, plus mixed-owner search for add/remove) with randomized search. Because several structured constructions were implemented after identifying counterexamples, they serve as regression tests rather than automated discovery; we therefore report structured and random detections separately.
+
+\PlantedDefectTable
+
+\FigPlanted
+
+Structured search finds all \PlantedStructuredFound{} of \PlantedTotalDefects{} planted defects, and the checker's guided randomized mode also reports \PlantedRandomFound{} of \PlantedTotalDefects{} detections (Table~\ref{tab:planted}, Figure~\ref{fig:planted}). However, that randomized count does not reflect a generic search because it relies on defect-specific assumptions: multi-round unrolling for the un-noised centre carried across rounds, out-of-clip inputs for the quantile, and a fixed differing client for the weighted mean. Removing those assumptions eliminates those detections. We also evaluate an independent defect-agnostic generic search. The generic search uses \GenericSearchNumSeeds{} seeds (\GenericSearchSeeds{}) and 500 proposals per target and seed (100 per family), with $N=20$, $d=10$ and a detection threshold above $1+10^{-4}$. Under this protocol, the generic search detects \GenericSearchDetectedCount{} of \GenericSearchTotalDefects{} planted defects with \GenericSearchFalseAlarms{} false alarms out of \GenericSearchSoundTotal{} sound paths. The generic search misses the un-noised centre carried across rounds (an inter-round drift defect not observable in a single round) and the un-noised quantile (which requires coordinated order-statistic alignment across clients). Table~\ref{tab:planted} identifies the target evaluated for each defect: one defect (\texttt{realised\_cohort\_noise\_sizing}) targets a test re-implementation, while the other four drive shipped functions directly.
+
+\subsection{Release ledger}
+
+The release ledger supports differential privacy accounting by withholding un-noised telemetry and failure metadata. Under differential privacy with the release ledger enabled in strict mode, the strategy withholds every un-noised intermediate statistic: clip rate, mean shrinkage, pre-noise norms, and per-stage execution timings. Under add/remove adjacency, the reporting count $|S_t|$ depends on client sampling, so the release ledger also withholds the aggregated count, dropped client lists, and filtered client lists. On execution failure paths under differential privacy (such as invalid updates, mismatched cohorts, empty cohorts without a fixed denominator, or failed precondition checks), the strategy withholds these fields and emits an error message containing no client count. If differential privacy is enabled but the calibrated noise scale is non-positive, the round is refused rather than released without noise. Strict mode returns the noised update and suppresses the listed diagnostics. Round refusal, wall-clock timing and publication decisions remain observable channels outside the transcript accounting. However, simulation experiments ran with the ledger relaxed (\texttt{strict\_dp\_ledger=False}) to collect evaluation telemetry; the platform's strict path (\texttt{strict\_dp\_ledger=True}) withholds the listed un-noised intermediate statistics. An empirical canary audit on synthetic data evaluating leakage bounds for sampled DP-FedAvg only is reported in Appendix~\ref{app:audit}.
+
+\input{sections/capstone.tex}
+\FigCapstone
+
+\section{State of practice}\label{sec:practice}
+
+We report a purposive set of seven open-source frameworks covering both application and research systems and different central-DP interfaces. This code survey was conducted on 13--16 November 2026 at the pinned snapshots below. The pins identify the code inspected.
+\begin{itemize}
+\item \textbf{Flower}~\cite{beutel2020flower} (\texttt{5e30af45}, 2026-11-09): with an accountant attached, \path{framework/py/flwr/serverapp/strategy/dp_fixed_clipping.py}
+  requires no-amplification sampling (\srcline{104}), an un-overridden FedAvg (\srclines{109--114}), and a message
+  count equal to the configured sample size (\srcline{144}). Flower's unaccounted DP wrappers (\texttt{dp\_fixed\_clipping} with no accountant, and \texttt{dp\_adaptive\_clipping}) accept arbitrary strategies, including robust aggregators, with noise sized from nominal clipping and client counts.
+\item \textbf{TFF}~\cite{tff2019} (\texttt{206711d4}, 2026-11-13): \path{tensorflow_federated/python/aggregators/differential_privacy.py} lets the user
+  supply the inner aggregation (\srcline{120}) and documents that preserving sensitivity is the user's
+  responsibility (\srcline{125}).
+\item \textbf{FedML}~\cite{he2020fedml} (\texttt{03e11dfe}, 2024-05-13): robust defenses execute via \texttt{defend\_before\_aggregation} in
+  \texttt{on\_before\_aggregation} (\srclines{66--73}) and \texttt{defend\_on\_aggregation} in \texttt{aggregate()}
+  (\path{python/fedml/core/alg_frame/server_aggregator.py}, \srclines{75--88}). Gaussian noise is added afterwards (\srclines{96--100}),
+  sized from a static parameter \path{args.sensitivity} (\path{python/fedml/core/dp/frames/cdp.py}, \srcline{11};
+  \path{python/fedml/core/dp/mechanisms/gaussian.py}, \srclines{17--21}) regardless of the defense that ran or what fraction
+  is trimmed. In \path{python/fedml/core/security/common/utils.py}, the defense invoked by
+  \path{CoordinateWiseTrimmedMeanDefense} sorts client model updates by \texttt{compute\_a\_score(local\_sample\_num)}
+  (\srclines{213--227}), which returns the client-reported sample count (\srclines{230--232}), trimming whole clients rather
+  than sorting per coordinate; the defense's own source explicitly marks coordinate-wise scoring as a TODO comment (\srcline{231}).
+  FedML's own accountant cannot be instantiated from its \texttt{GlobalDP} frame (due to mismatched constructor parameters), is fed unnormalised $\sigma$ rather than $\sigma/\Delta$, and its returned $\epsilon$ is discarded.
+  FedML documents these features independently. The reconstruction illustrates the need to check sensitivity when composing them.
+  Our claim checker evaluated FedML's defense code (not a deployment) under two distinct configurations recorded in
+  \texttt{results/practice/fedml\_composition\_check.json}.
+  In the witness search configuration ($N=\FedMLClientsN{}$ clients, dimension $d=\FedMLDim{}$, clipping bound $C=\FedMLClipNorm{}$,
+  trimming fraction $\beta=\FedMLTrimBeta{}$, trimming $k=\FedMLTrimK{}$ clients and retaining $\FedMLKeptClients{}$), sizing noise
+  from nominal sensitivity $2C/N=\FedMLWitnessNominalSens{}$ exhibits a measured sensitivity breach factor of
+  $\FedMLBreachFactorDetailed{}\times$ against the reference sensitivity $2C/(N-2k)=\FedMLWitnessTrueSens{}$. The witness assumes equal, public sample counts across clients.
+  In the accountant evaluation configuration ($N=\FedMLClientsN{}$, clipping bound $C=\FedMLAcctClipNorm{}$, trimming fraction
+  $\beta=\FedMLTrimBeta{}$, Gaussian calibration input $\epsilon=\FedMLAccountantTargetEps{}$, $\delta=\FedMLAcctDelta{}$), FedML sizes Gaussian noise
+  to $\sigma=\FedMLAcctNoiseScale{}$ assuming nominal sensitivity $2C/N=\FedMLAcctNominalSens{}$. For one round ($T=\FedMLAcctRounds{}$,
+  full participation), Gaussian RDP computation (using the recorded normalization and optimizing over continuous orders) at the multiplier implied by an assumed $\text{\upshape args.sensitivity}=2C/N$ gives nominal $\epsilon=\FedMLImprovedNominalEps{}$ under improved RDP-to-DP conversion, or nominal $\epsilon=\FedMLClassicNominalEps{}$ under classic conversion. However, because the defense discards $k=\FedMLTrimK{}$ clients from each end
+  (retaining $\FedMLKeptClients{}$ clients), evaluating at the defense's actual sensitivity
+  ($2C/(N-2k)=\FedMLAcctTrueSens{}$) drops the effective noise multiplier from $\FedMLAcctNominalMultiplier{}$ to $\FedMLAcctEffectiveMultiplier{}$. Under this
+  effective noise scale, the single-round upper bound is $\epsilon=\FedMLImprovedTrimEps{}$ under improved RDP-to-DP conversion
+  (an effective-to-nominal RDP upper-bound ratio of $\FedMLImprovedUnderstatement{}$), or $\epsilon=\FedMLClassicTrimEps{}$ under classic conversion. The reconstruction supplies the $C$-clip and holds equal public sample counts fixed. Thus the retained mean is unweighted and the change is cohort shrinkage. The improved conversion~\cite{canonne2020discrete} minimizes
+  \[
+    \mathrm{RDP}(\alpha) +
+    \frac{\log(1/\delta)+(\alpha-1)\log(1-1/\alpha)-\log\alpha}{\alpha-1}
+  \]
+  over $\alpha>1$. The exact single-release Gaussian values are
+  $\FedMLGaussianNominalEps{}$ and $\FedMLGaussianTrimEps{}$. We prepared a disclosure describing these observations and have yet to contact the FedML maintainers.
+\item \textbf{FLSim}~\cite{flsim2022} (\texttt{7311f2db}, 2024-08-21): \path{flsim/reducers/dp_round_reducer.py} sizes noise from the
+  clipping value and total weight (\srclines{99--115}); the repository contains no robust rule.
+\item \textbf{pfl-research}~\cite{granqvist2024pfl} (\texttt{6eb1fde2}, 2026-10-21), \textbf{NVFlare}~\cite{roth2022nvflare} (\texttt{5e4426ef}, 2026-11-13)\footnote{NVFlare's examples ship a median aggregator outside the aggregators package, at \path{examples/advanced/cifar10/pt/cifar10-sim/cifar10_custom_aggr/custom_aggregators.py} (class MedianAggregator), which is not part of the inspected package.}, \textbf{FATE}~\cite{liu2021fate}
+  (\texttt{5a06d9e4}, 2024-11-19): no robust aggregation rule is provided in the aggregation packages
+  (\path{pfl/algorithm/}, \path{nvflare/app_common/aggregators/}, \path{python/fate/ml/aggregator/}).
+\end{itemize}
+We found no documented $(\epsilon, \delta)$ guarantee for robust composition in the seven inspected frameworks.
+
+\section{Limitations}\label{sec:limitations}
+
+Our theoretical guarantees and empirical findings are bounded by several explicit limitations.
+First, the shipped strategy admits robust aggregation under replace-one adjacency at full participation. Theorem~\ref{thm:trim:add_remove} and Study~C22 cover the sampled model transcript of a separate fixed-denominator mechanism. A production path would also need to account for data-dependent dropouts and failures. Median and Krum retain worst-case sensitivity of order $C$.
+
+Second, our empirical evaluations are confined to linear heads on frozen \CapResNetArch{} representations of two datasets: binary Kermany chest X-rays (\CapTrainImages{} train and \CapTestImages{} test examples across \CapNumClasses{} classes, \CapHeadParameters{} head parameters, linear probe ceiling \CapCentralLinearProbeCeiling{}) and multi-class \CapCFDataset{} (\CapCFTrainImages{} train and \CapCFTestImages{} test examples across \CapCFNumClasses{} classes, \CapCFHeadParameters{} head parameters). On \CapCFDataset{} at $\epsilon=\CFourEpsOne$, both private models operate in a low-utility regime close to chance ($\CapCFChanceFraction$). FEMNIST Studies~C20F and C23 stopped at the registered 50\% clean-accuracy smoke gate. Original and adjusted clean smoke results were 14.42/14.34\% and 2.20/0.59\% across the two configurations. There is no FEMNIST utility verdict.
+
+Third, when an attack uses current honest updates, changing an honest client's data can alter multiple uploads. We interpret those experiments as utility stress tests at calibrated noise. C22 fixes the coalition and restricts it to its own data and prior noisy releases. The historical harness collects internal telemetry, and the empirical canary audit covers sampled DP-FedAvg (Appendix~\ref{app:audit}). A synthetic strategy-level test checks calibration and the ledger for full-participation trimming. An audit through the full deployment interface remains open.
+
+Fourth, the server clipping bound $C = \CapClipBound$ sits far below median honest update norms (\CapPilotHonestNormMedianMin{} to \CapPilotHonestNormMedianMax{}), clipping updates by \CapPilotClipFactorMin{} to $\CapPilotClipFactorMax\times$; this norm bounding blunts poisoning by construction even without noise, but forces substantial gradient shrinkage.
+
+Fifth, while clipping bound $C$ and client learning rate were tuned separately for each private rule on held-out validation data (Study~C13, Appendix~\ref{app:limits:c13}), several limitations attend hyperparameter selection: all validation-selected configurations under attack resided at the edge of the tuning grid ($C=\LimCThirteenNEightyEpsOneSelectedClipAttacked{}$, $\eta=\LimCThirteenNEightyEpsOneSelectedLrAttacked{}$), an extended grid (Study~C14, Appendix~\ref{app:limits:c14}) found both rules again choosing the anchor with trimming still costing ($D = \LimCFourteenNEightyEpsOneDTuned{}$ points, CI \LimCFourteenNEightyEpsOneDTunedCI{}), and accounting for private model selection remains open. Furthermore, at $N=\CFourNThreeTwenty$, $\epsilon=\CFourEpsFour$, the validation-selected point performed worse on test than the default setting (\LimCThirteenNThreeTwentyEpsFourGainQTen{} and \LimCThirteenNThreeTwentyEpsFourGainQEleven{} points on $Q_{10}$ and $Q_{11}$); the general cause of signed accuracy reversals remains unknown, with observed validation-to-test drop under shift being a possible cause.
+
+The historical full-participation comparisons fix $\beta=0.2$. The principal standard-attack settings match $n_{\mathrm{byz}}=k$ and use attacks that ignore the server clip. Collapse can shift the paired mean even when the median effect is small. Test-level sensitivity checks are in Appendix~\ref{app:limits:robust-inference}. The C1 note has no independent timestamp, and the later registrations establish repository order only.
+
+C22 tests one dataset and the mean-surrogate PGD objective at two sampling rates. A matched trim-aware evaluation under Poisson sampling remains open. Attack objectives are in Appendix~\ref{app:limits:attack-objectives}. Alternate surrogate targets and more adaptive attacker information remain open. Comparisons with full participation also change adjacency and sensitivity, so they do not isolate the effect of sampling on accuracy. The full-participation utility results use classic RDP calibration. The follow-up tests two smaller trim fractions at one privacy target. Matched tighter calibration, server momentum, and fixed-size sampling remain open. Secure aggregation of coordinate-wise order statistics requires more than an ordinary secure sum.
+
+The claim checker's witness search is a regression and falsification aid, not a formal proof tool. Local DP, smooth sensitivity, and relaxations of client trust remain outside our scope.
+
+\input{sections/related_work.tex}
+
+\section{Conclusion}\label{sec:conclusion}
+
+The fixed-denominator add/remove bound supports Poisson sampling when other uploads satisfy non-interference. At full participation, calibration uses the known exact replace-one sensitivity. In the tested standard-attack settings at $\beta=0.2$ and $n_{\mathrm{byz}}=k$, severe clipping can blunt poisoning before trimming. At the recorded noise levels, the five standard attacks yielded no resolved trimming gain at classic target $\epsilon=1$. C22 finds small mean accuracy gains against mean-surrogate PGD at both sampled rates, with frequent near-chance outcomes and near-zero paired medians. Integrating the sampled mechanism into a production release interface and evaluating matched tighter calibration remain open.
+
+\appendix
+
+\input{sections/popets_mandatory.tex}
+
+\bibliographystyle{ACM-Reference-Format}
+\bibliography{references}
+
+\input{sections/appendix_trimmed_mean.tex}
+\clearpage
+\input{sections/appendix_population.tex}
+\clearpage
+\input{sections/appendix_audit.tex}
+\clearpage
+\input{sections/appendix_exploratory.tex}
+\clearpage
+\input{sections/appendix_limits.tex}
+\input{sections/appendix_families.tex}
+
+\end{document}

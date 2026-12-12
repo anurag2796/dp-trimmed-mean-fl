@@ -1,0 +1,14 @@
+\subsection{Sensitivity to Collapsed Runs}\label{app:limits:robust-inference}
+
+\input{sections/audit_robust_table.tex}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.93\textwidth]{figures/audit_paired_differences.pdf}
+\caption{Matched-seed attacked accuracy differences. A cross indicates accuracy at or below $55\%$ in either arm. Diamonds mark the medians. Vertical jitter only separates points.}
+\label{fig:audit-paired}
+\end{figure*}
+
+We classify final accuracy at or below $55\%$ as collapse for this post-hoc analysis. This threshold includes near-chance runs beyond the count at exactly $50\%$ in Appendix~\ref{app:exploratory}. We kept the pairing by comparing full seed dictionaries across cells. We report nominal 95\% percentile intervals from 10,000 paired bootstrap resamples and invert two-sided mean sign-flip tests with 10,000 randomly sampled sign vectors. The sign-flip test assumes symmetry of the paired differences around the tested location. Conditioning on both arms avoiding collapse selects on outcomes, so the conditional means are descriptive.
+
+The bootstrap and sign-flip intervals agree with the nominal Student-$t$ directions: unresolved for C1, negative for the C4 repeat and C18 at $N=640$, and positive for the other C18 and both C22 settings. The conditional means retain the sign of the full-sample mean in all seven comparisons. Median gains are close to zero for both C22 rates, and the C18 cost at $N=640$ also has a zero median. The mean effects therefore coexist with substantial heterogeneity across seeds.

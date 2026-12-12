@@ -1,0 +1,149 @@
+\section{Exploratory Evidence from Existing Records}\label{app:exploratory}
+
+These studies were exploratory: they were not pre-registered and are reported without inference claims.
+The implementation and dataset probes in this appendix informed experimental scoping.
+
+\subsection{Poisoning Attack Suite across Aggregation Rules}\label{app:exp_attacks}
+
+\textbf{Configuration:} No differential privacy (privacy mode \texttt{none}, noise multiplier $\ExpNoiseMultZero$).
+Evaluated on balanced Kermany chest X-ray features across $\ExpAttSuiteClients$ clients ($q=\CapSamplingRateQ$, $\ExpAttSuiteRounds$ rounds, server $\ell_2$ clip bound $C=\ExpAttSuiteClipC$) over $\ExpAttSuiteSeeds$ seeds.
+We report four aggregation rules under five poisoning attacks (sign-flip scale $\lambda_{\text{SF}} = \ExpAttSuiteSignFlipScale$, IPM scale $\ExpAttSuiteIpmScale$, ALIE $z_{\text{ALIE}} = \ExpAttSuiteAlieZ$, label flip, free-rider) at an attacker fraction of $\ExpAttSuiteByzFrac$.
+
+\begin{table}[h]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\caption{Exploratory attack suite (accuracy \%, mean $\pm$ SD across $\ExpAttSuiteSeeds$ seeds; no DP). Centered Clip equals Mean in this setup (Section~\ref{sec:atlas}).}
+\label{tab:exp_attack_suite}
+\begin{tabular}{lcccc}
+\toprule
+Attack & Mean & Trimmed & Median & Centered Clip \\
+\midrule
+Clean & $\ExpAttSuiteCleanMeanMean \pm \ExpAttSuiteCleanMeanSd$ & $\ExpAttSuiteCleanTrimmedMeanMean \pm \ExpAttSuiteCleanTrimmedMeanSd$ & $\ExpAttSuiteCleanMedianMean \pm \ExpAttSuiteCleanMedianSd$ & $\ExpAttSuiteCleanCenteredClipMean \pm \ExpAttSuiteCleanCenteredClipSd$ \\
+Sign-flip & $\ExpAttSuiteSignFlipMeanMean \pm \ExpAttSuiteSignFlipMeanSd$ & $\ExpAttSuiteSignFlipTrimmedMeanMean \pm \ExpAttSuiteSignFlipTrimmedMeanSd$ & $\ExpAttSuiteSignFlipMedianMean \pm \ExpAttSuiteSignFlipMedianSd$ & $\ExpAttSuiteSignFlipCenteredClipMean \pm \ExpAttSuiteSignFlipCenteredClipSd$ \\
+IPM & $\ExpAttSuiteIPMMeanMean \pm \ExpAttSuiteIPMMeanSd$ & $\ExpAttSuiteIPMTrimmedMeanMean \pm \ExpAttSuiteIPMTrimmedMeanSd$ & $\ExpAttSuiteIPMMedianMean \pm \ExpAttSuiteIPMMedianSd$ & $\ExpAttSuiteIPMCenteredClipMean \pm \ExpAttSuiteIPMCenteredClipSd$ \\
+ALIE & $\ExpAttSuiteALIEMeanMean \pm \ExpAttSuiteALIEMeanSd$ & $\ExpAttSuiteALIETrimmedMeanMean \pm \ExpAttSuiteALIETrimmedMeanSd$ & $\ExpAttSuiteALIEMedianMean \pm \ExpAttSuiteALIEMedianSd$ & $\ExpAttSuiteALIECenteredClipMean \pm \ExpAttSuiteALIECenteredClipSd$ \\
+Label flip & $\ExpAttSuiteLabelFlipMeanMean \pm \ExpAttSuiteLabelFlipMeanSd$ & $\ExpAttSuiteLabelFlipTrimmedMeanMean \pm \ExpAttSuiteLabelFlipTrimmedMeanSd$ & $\ExpAttSuiteLabelFlipMedianMean \pm \ExpAttSuiteLabelFlipMedianSd$ & $\ExpAttSuiteLabelFlipCenteredClipMean \pm \ExpAttSuiteLabelFlipCenteredClipSd$ \\
+Free-rider & $\ExpAttSuiteFreeRiderMeanMean \pm \ExpAttSuiteFreeRiderMeanSd$ & $\ExpAttSuiteFreeRiderTrimmedMeanMean \pm \ExpAttSuiteFreeRiderTrimmedMeanSd$ & $\ExpAttSuiteFreeRiderMedianMean \pm \ExpAttSuiteFreeRiderMedianSd$ & $\ExpAttSuiteFreeRiderCenteredClipMean \pm \ExpAttSuiteFreeRiderCenteredClipSd$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Under server $\ell_2$ clipping at $C=\ExpAttSuiteClipC$, no evaluated attack degrades mean or trimmed mean by more than $\ExpAttSuiteMaxCostPoints$ points on average, supporting the observation that norm bounding without noise blunts these heuristic poisoning vectors.
+
+\subsection{Local versus Central Differential Privacy}\label{app:exp_lvc}
+
+\textbf{Configuration:} Central DP versus local DP across $\epsilon \in \{\ExpTargetEpsOne$, $\ExpTargetEpsTwo$, $\ExpTargetEpsFour$, $\ExpTargetEpsEight$, $\ExpTargetEpsSixteen$, $\ExpTargetEpsThirtyTwo\}$ at $\delta=\CapTargetDelta$ under replace-one client adjacency.
+Balanced Kermany chest X-ray features across $\ExpLvcClients$ clients ($\ExpLvcRounds$ rounds, server clip $C=\ExpLvcClipC$) over $\ExpLvcSeeds$ seeds, comparing clean execution against an IPM attack (scale $\ExpLvcIpmScale$, $\ExpLvcByzFrac$ compromised clients).
+
+\begin{table}[h]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{2.5pt}
+\caption{Central vs.\ local DP for clipped mean (accuracy \%, mean $\pm$ SD across $\ExpLvcSeeds$ seeds; $\delta=\CapTargetDelta$).}
+\label{tab:exp_lvc}
+\begin{tabular}{ccccc}
+\toprule
+$\epsilon$ & Central Clean & Local Clean & Central IPM & Local IPM \\
+\midrule
+$\ExpTargetEpsOne$ & $\ExpLvcEpsOneCentralMeanCleanMean \pm \ExpLvcEpsOneCentralMeanCleanSd$ & $\ExpLvcEpsOneLocalMeanCleanMean \pm \ExpLvcEpsOneLocalMeanCleanSd$ & $\ExpLvcEpsOneCentralMeanIPMMean \pm \ExpLvcEpsOneCentralMeanIPMSd$ & $\ExpLvcEpsOneLocalMeanIPMMean \pm \ExpLvcEpsOneLocalMeanIPMSd$ \\
+$\ExpTargetEpsTwo$ & $\ExpLvcEpsTwoCentralMeanCleanMean \pm \ExpLvcEpsTwoCentralMeanCleanSd$ & $\ExpLvcEpsTwoLocalMeanCleanMean \pm \ExpLvcEpsTwoLocalMeanCleanSd$ & $\ExpLvcEpsTwoCentralMeanIPMMean \pm \ExpLvcEpsTwoCentralMeanIPMSd$ & $\ExpLvcEpsTwoLocalMeanIPMMean \pm \ExpLvcEpsTwoLocalMeanIPMSd$ \\
+$\ExpTargetEpsFour$ & $\ExpLvcEpsFourCentralMeanCleanMean \pm \ExpLvcEpsFourCentralMeanCleanSd$ & $\ExpLvcEpsFourLocalMeanCleanMean \pm \ExpLvcEpsFourLocalMeanCleanSd$ & $\ExpLvcEpsFourCentralMeanIPMMean \pm \ExpLvcEpsFourCentralMeanIPMSd$ & $\ExpLvcEpsFourLocalMeanIPMMean \pm \ExpLvcEpsFourLocalMeanIPMSd$ \\
+$\ExpTargetEpsEight$ & $\ExpLvcEpsEightCentralMeanCleanMean \pm \ExpLvcEpsEightCentralMeanCleanSd$ & $\ExpLvcEpsEightLocalMeanCleanMean \pm \ExpLvcEpsEightLocalMeanCleanSd$ & $\ExpLvcEpsEightCentralMeanIPMMean \pm \ExpLvcEpsEightCentralMeanIPMSd$ & $\ExpLvcEpsEightLocalMeanIPMMean \pm \ExpLvcEpsEightLocalMeanIPMSd$ \\
+$\ExpTargetEpsSixteen$ & $\ExpLvcEpsSixteenCentralMeanCleanMean \pm \ExpLvcEpsSixteenCentralMeanCleanSd$ & $\ExpLvcEpsSixteenLocalMeanCleanMean \pm \ExpLvcEpsSixteenLocalMeanCleanSd$ & $\ExpLvcEpsSixteenCentralMeanIPMMean \pm \ExpLvcEpsSixteenCentralMeanIPMSd$ & $\ExpLvcEpsSixteenLocalMeanIPMMean \pm \ExpLvcEpsSixteenLocalMeanIPMSd$ \\
+$\ExpTargetEpsThirtyTwo$ & $\ExpLvcEpsThirtyTwoCentralMeanCleanMean \pm \ExpLvcEpsThirtyTwoCentralMeanCleanSd$ & $\ExpLvcEpsThirtyTwoLocalMeanCleanMean \pm \ExpLvcEpsThirtyTwoLocalMeanCleanSd$ & $\ExpLvcEpsThirtyTwoCentralMeanIPMMean \pm \ExpLvcEpsThirtyTwoCentralMeanIPMSd$ & $\ExpLvcEpsThirtyTwoLocalMeanIPMMean \pm \ExpLvcEpsThirtyTwoLocalMeanIPMSd$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Local differential privacy collapses to chance accuracy under inner product manipulation across all privacy levels, whereas central differential privacy preserves non-trivial utility across $\epsilon \ge \ExpTargetEpsOne$.
+
+\subsection{Candidate Feature Encoders under Differential Privacy}\label{app:exp_encoders}
+
+\textbf{Configuration:} Centralised pre-screening for pleural effusion on NIH ChestX-ray14~\cite{wang2017chest} with no differential privacy on $\ExpEncTrainImages$ train images, followed by federated central DP ($\epsilon \in \{\ExpTargetEpsEight, \ExpTargetEpsFour, \ExpTargetEpsOne\}$, $\delta=\CapTargetDelta$, exact GDP calibration) on $\ExpEncDpSeeds$ seeds.
+We varied the representation across ResNet-18 (\texttt{R0}, width $\ExpEncGateWidthRZero$), CheXpert DenseNet (\texttt{R1}, width $\ExpEncGateWidthROne$), DINOv2 ViT-B~\cite{oquab2024dinov2} (\texttt{R2}, width $\ExpEncGateWidthRTwo$), and MIMIC DenseNet (\texttt{R3}, width $\ExpEncGateWidthRThree$).
+
+The NIH study used a patient-level development split derived from the December 2017 NIH Clinical Center \path{train_val_list.txt} and \path{test_list.txt} release, with duplicate-content quarantine and a separate validation selection partition. The encoder screen used the curated training set and a patient-disjoint half of validation for selection. The official test set and locked validation holdout were outside the screen. The NIH Clinical Center provides the data and permits unrestricted use under its FAQ, which asks users to credit the center, cite the original paper and link to the original download.\footnote{\url{https://nihcc.app.box.com/v/ChestXray-NIHCC}}
+
+R0 used TorchVision \path{ResNet18_Weights.IMAGENET1K_V1} (\path{resnet18-f37072fd.pth}). TorchVision is BSD-3-Clause licensed and its documentation directs users to check pretrained-weight terms separately.\footnote{\url{https://docs.pytorch.org/vision/stable/models.html}} We found no weight-specific license for that binary. R1 and R3 used the TorchXRayVision GitHub release weights corresponding to \path{densenet121-res224-chex} and \path{densenet121-res224-mimic_ch}~\cite{cohen2022torchxrayvision}. The publisher labels those model variants Apache-2.0.\footnote{\url{https://huggingface.co/torchxrayvision/densenet121-res224-chex} and \url{https://huggingface.co/torchxrayvision/densenet121-res224-mimic_ch}} The GitHub binaries have no separate license notice in the release. The underlying CheXpert and MIMIC-CXR datasets have separate access terms. The encoder screen used only the checkpoints from these two sources. R2 used the Apache-2.0 \path{facebook/dinov2-base} checkpoint.\footnote{\url{https://huggingface.co/facebook/dinov2-base}}
+
+\begin{table}[h]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{0.3pt}
+\caption{Screening gate AUROC (centralised, no DP; $\ExpEncGateBootstraps$ bootstraps) and federated DP AUROC for \texttt{R2} ($\ExpEncDpSeeds$ seeds; $\delta=\CapTargetDelta$). The Diff vs.\ Matched \texttt{R0} column compares \texttt{R1} and \texttt{R3} against \texttt{R0} in centralised training, \texttt{R2} (clean) against clean federated \texttt{R0}, and \texttt{R2} at $\epsilon \in \{\ExpTargetEpsEight, \ExpTargetEpsFour, \ExpTargetEpsOne\}$ against federated \texttt{R0} at matched $\epsilon$.}
+\label{tab:exp_encoders}
+\begin{tabular}{lcccc}
+\toprule
+Representation & Width & Central AUROC & Federated AUROC & $\Delta$ vs.\ \texttt{R0} \\
+\midrule
+\texttt{R0} (ResNet-18) & $\ExpEncGateWidthRZero$ & $\ExpEncGateAurocRZero$ $\ExpEncGateCiRZero$ & $\ExpEncDpAurocRZeroClean$ $\ExpEncDpAurocCiRZeroClean$ & --- \\
+\texttt{R1} (CheXpert) & $\ExpEncGateWidthROne$ & $\ExpEncGateAurocROne$ $\ExpEncGateCiROne$ & --- & $\ExpEncGateDeltaVsRZeroROne$ \\
+\texttt{R2} (DINOv2, clean) & $\ExpEncGateWidthRTwo$ & $\ExpEncGateAurocRTwo$ $\ExpEncGateCiRTwo$ & $\ExpEncDpAurocRTwoClean$ $\ExpEncDpAurocCiRTwoClean$ & $\ExpEncDpDeltaVsRZeroClean$ \\
+\texttt{R2} ($\epsilon=\ExpTargetEpsEight$) & $\ExpEncGateWidthRTwo$ & --- & $\ExpEncDpAurocRTwoEpsEight$ $\ExpEncDpAurocCiRTwoEpsEight$ & $\ExpEncDpDeltaVsRZeroEpsEight$ \\
+\texttt{R2} ($\epsilon=\ExpTargetEpsFour$) & $\ExpEncGateWidthRTwo$ & --- & $\ExpEncDpAurocRTwoEpsFour$ $\ExpEncDpAurocCiRTwoEpsFour$ & $\ExpEncDpDeltaVsRZeroEpsFour$ \\
+\texttt{R2} ($\epsilon=\ExpTargetEpsOne$) & $\ExpEncGateWidthRTwo$ & --- & $\ExpEncDpAurocRTwoEpsOne$ $\ExpEncDpAurocCiRTwoEpsOne$ & $\ExpEncDpDeltaVsRZeroEpsOne$ \\
+\texttt{R3} (MIMIC) & $\ExpEncGateWidthRThree$ & $\ExpEncGateAurocRThree$ $\ExpEncGateCiRThree$ & --- & $\ExpEncGateDeltaVsRZeroRThree$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+In the centralised screen, the paired intervals against ResNet-18 were $\ExpEncGateDeltaCiROne$ for CheXpert, $\ExpEncGateDeltaCiRTwo$ for DINOv2, and $\ExpEncGateDeltaCiRThree$ for MIMIC. Only DINOv2 clears the gate. In the federated records, the paired differences in DP cost were unresolved at each tested budget (record: \path{results/capstone/2026-10-23-a22-encoders/encoder-dp-r2-v1/summary.json}).
+
+\subsection{Distributed Differential Privacy over Secure Aggregation}\label{app:exp_dist_dp}
+
+\textbf{Configuration:} Distributed differential privacy using the Skellam mechanism~\cite{agarwal2021skellam} over coded LightSecAgg~\cite{so2022lightsecagg} ($\ExpDistDpSecAggColluders$ colluders, $\ExpDistDpSecAggSurvivors$ survivors) versus central DP with RDP accountant, across quantization bitwidths $b \in \{\ExpBitsTwenty, \ExpBitsSixteen, \ExpBitsFourteen, \ExpBitsTwelve\}$ at $\delta=\CapTargetDelta$ over $\ExpDistDpSeeds$ seeds.
+We evaluated clean utility and clip-skipping sign-flip attacks at $\epsilon=\ExpTargetEpsFour$ with four and sixteen compromised clients.
+
+\begin{table}[h]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{2.5pt}
+\caption{Distributed vs.\ central DP AUROC and clip-skipping poisoning degradation ($\epsilon=\ExpTargetEpsFour$, $\delta=\CapTargetDelta$, $\ExpDistDpSeeds$ seeds). For clean rows, Central RDP and Dist columns report clean AUROC, and Diff is the clean AUROC difference ($\text{Dist} - \text{Central}$). For attacked rows, Central RDP and Dist columns report post-attack AUROC, and Diff is the excess attack damage inflicted under distributed DP ($\text{Damage}_{\text{Dist}} - \text{Damage}_{\text{Central}}$), where damage is defined as clean AUROC minus attacked AUROC.}
+\label{tab:exp_dist_dp}
+\begin{tabular}{lcccc}
+\toprule
+Condition & Central RDP & Dist ($b=\ExpBitsSixteen$) & Diff & 95\% CI \\
+\midrule
+\ExpDistTableSubhead{Clean utility: Diff is clean AUROC difference ($\text{Dist} - \text{Central}$)} \\
+Clean ($\epsilon=\ExpTargetEpsEight$) & $\ExpDistDpEpsEightRdpAuroc$ & $\ExpDistDpEpsEightBSixteenAuroc$ & $\ExpDistDpEpsEightDiff$ & $\ExpDistDpEpsEightDiffCi$ \\
+Clean ($\epsilon=\ExpTargetEpsFour$) & $\ExpDistDpEpsFourRdpAuroc$ & $\ExpDistDpEpsFourBSixteenAuroc$ & $\ExpDistDpEpsFourDiff$ & $\ExpDistDpEpsFourDiffCi$ \\
+Clean ($\epsilon=\ExpTargetEpsOne$) & $\ExpDistDpEpsOneRdpAuroc$ & $\ExpDistDpEpsOneBSixteenAuroc$ & $\ExpDistDpEpsOneDiff$ & $\ExpDistDpEpsOneDiffCi$ \\
+\midrule
+\ExpDistTableSubhead{Poisoning attack: Diff is excess damage ($\text{Damage}_{\text{Dist}} - \text{Damage}_{\text{Central}}$)} \\
+Sign-flip ($\ExpDistDpAtkFourCount$ atk, $\epsilon=\ExpTargetEpsFour$) & $\ExpDistDpAtkFourRdpAuroc$ & $\ExpDistDpAtkFourBSixteenAuroc$ & $\ExpDistDpAtkFourDmgDiff$ & $\ExpDistDpAtkFourDmgDiffCi$ \\
+Sign-flip ($\ExpDistDpAtkSixteenCount$ atk, $\epsilon=\ExpTargetEpsFour$) & $\ExpDistDpAtkSixteenRdpAuroc$ & $\ExpDistDpAtkSixteenBSixteenAuroc$ & $\ExpDistDpAtkSixteenDmgDiff$ & $\ExpDistDpAtkSixteenDmgDiffCi$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Clean AUROC differences in Table~\ref{tab:exp_dist_dp} are unresolved. The measurements under clip-skipping sign-flip are descriptive. Distributed AUROC was lower with four attackers than with sixteen, so these cells do not establish a monotone relation between attacker count and damage.
+
+\subsection{Exploratory Patterns across Privacy Budgets, Attacker Fractions, and Heterogeneity}\label{sec:appendix:exploratory_patterns}
+
+Across the \CapExpConfigsCount{} exploratory configurations, three patterns emerge across the \CapExpTotalRuns{} exploratory runs (and \CapTotalRuns{} total suite runs):
+\begin{itemize}
+    \item \textbf{Larger Privacy Budgets Mitigate Sensitivity Inflation}: At $\epsilon = \CapTargetEpsFour$ and $\epsilon = \CapTargetEpsEight$ ($N = \CapPrimaryClients$), Gaussian perturbation is smaller ($z = \CapNoiseMultiplierEpsFour$ and $z = \CapNoiseMultiplierEpsEight$). The primary difference $Q_{11}^{\text{att}} - Q_{10}^{\text{att}}$ under attack shifts to $\CapExpEpsFourPrivAttMean$ percentage points (\CapConfidenceLevel{} CI \CapExpEpsFourPrivAttCI) and $\CapExpEpsEightPrivAttMean$ percentage points (\CapConfidenceLevel{} CI \CapExpEpsEightPrivAttCI). Attacked interaction is unresolved ($\CapExpEpsFourAttInteractMean$, \CapConfidenceLevel{} CI \CapExpEpsFourAttInteractCI{} and $\CapExpEpsEightAttInteractMean$, \CapConfidenceLevel{} CI \CapExpEpsEightAttInteractCI), while clean interaction narrows to $\CapExpEpsFourCleanInteractMean$ (\CapConfidenceLevel{} CI \CapExpEpsFourCleanInteractCI) and $\CapExpEpsEightCleanInteractMean$ (\CapConfidenceLevel{} CI \CapExpEpsEightCleanInteractCI). At smaller cohort size $N = \CapExploratoryClients$ ($\epsilon = \CapTargetEpsOne$), $Q_{11}^{\text{att}} - Q_{10}^{\text{att}}$ under attack is $\CapExpNFortyEpsOnePrivAttMean$ points (\CapConfidenceLevel{} CI \CapExpNFortyEpsOnePrivAttCI), with clean interaction $\CapExpNFortyEpsOneCleanInteractMean$ (\CapConfidenceLevel{} CI \CapExpNFortyEpsOneCleanInteractCI). Note that the $\epsilon$ and $N$ findings are superseded by the pre-registered factorial price-map study (Section~\ref{sec:capstone:c4}).
+    \item \textbf{Higher Attacker Fractions Do Not Restore Robust Advantage Under Strict Privacy}: Increasing compromised clients to \CapAttackerFracThirty{} ($N = \CapPrimaryClients$) expands the noise-free advantage of trimming to $\CapExpFracThirtyNonprivAttMean$ points (\CapConfidenceLevel{} CI \CapExpFracThirtyNonprivAttCI). However, under $\epsilon = \CapTargetEpsOne$ privacy, $Q_{11}^{\text{att}} - Q_{10}^{\text{att}}$ remains negative: $\CapExpFracThirtyPrivAttMean$ points (\CapConfidenceLevel{} CI \CapExpFracThirtyPrivAttCI). At \CapAttackerFracFifteen{} compromised clients, $Q_{11}^{\text{att}} - Q_{10}^{\text{att}}$ is $\CapExpFracFifteenPrivAttMean$ points (\CapConfidenceLevel{} CI \CapExpFracFifteenPrivAttCI). In the \CapAttackerFracThirty{} attacker exploratory configuration ($n_{\text{byz}} = \CapExploratoryAttackersThirty$), trimming parameter $\beta$ was held fixed at $\CapTrimRatio$ ($k = \CapTrimKPrimary < n_{\text{byz}} = \CapExploratoryAttackersThirty$) so that the sensitivity bound remained constant; consequently, at least \CapExpFracThirtySurvivingAttackers{} compromised updates always survive trimming on each coordinate. Trimming parameter $\beta$ was held constant to isolate the impact of attacker fraction at fixed sensitivity, since increasing $\beta$ to filter all \CapExploratoryAttackersThirty{} attackers would inflate sensitivity further. Across all evaluated attacker proportions (\CapAttackerFracFifteen{}, \CapAttackerFracPrimary{}, and \CapAttackerFracThirty{}), coordinate trimming never resolves a positive benefit under $\epsilon = \CapTargetEpsOne$ privacy.
+    \item \textbf{Data Heterogeneity Increases Variance}: Under non-IID Dirichlet client partitioning~\cite{hsu2019measuring} ($\alpha = \CapDirichletAlpha$), seed-to-seed variance increases. The primary difference $Q_{11}^{\text{att}} - Q_{10}^{\text{att}}$ under attack spans wide intervals containing zero at both $\epsilon = \CapTargetEpsFour$ ($\CapExpDirichletEpsFourPrivAttMean$, \CapConfidenceLevel{} CI \CapExpDirichletEpsFourPrivAttCI) and $\epsilon = \CapTargetEpsEight$ ($\CapExpDirichletEpsEightPrivAttMean$, \CapConfidenceLevel{} CI \CapExpDirichletEpsEightPrivAttCI), resolving no significant advantage with calibrated Gaussian noise.
+\end{itemize}
+
+\subsection{Round-by-Round Dynamics and Stopping Sensitivity}\label{sec:appendix:rounds}
+
+The dated C1 protocol evaluates all primary and secondary hypotheses at the final communication round ($T=\CapRounds$). Figure~\ref{fig:rounds} plots the paired difference $D = Q_{11}^{\text{att}} - Q_{10}^{\text{att}}$ across rounds $1$ through $\CapRounds$. In the primary IPM suite ($N=\CapPrimaryClients$, $\epsilon=\CapTargetEpsOne$), coordinate-wise trimming is significantly negative in \RobPrimaryCostRounds{} of the earlier rounds before widening to an unresolved outcome at round~$\CapRounds$ (at round~$7$, $D = \RobPrimaryRoundSevenMean{}$ points, \CapConfidenceLevel{} CI \RobPrimaryRoundSevenCI{}). During these rounds, the private clean mean has not fully converged, rising from \RobPrimaryQTenCleanRoundSeven{} points at round~$7$ to \RobPrimaryQTenCleanRoundEight{} points at round~$\CapRounds$. Under attack, complete optimization collapse occurs in a subset of private runs, ending at chance baseline in \RobPrimaryCollapseQTen{} private clipped mean runs and \RobPrimaryCollapseQEleven{} private trimmed mean runs. In the \CFourSeeds{}-seed price-map repeat of this configuration, the difference is significantly negative in \RobCFourRepeatCostRounds{} of its rounds, with collapse to chance in \RobCFourRepeatCollapseQTen{} private clipped mean runs and \RobCFourRepeatCollapseQEleven{} private trimmed mean runs. Under sign-flip attack, the paired difference is significantly negative in \RobSFCostRounds{} rounds. Across all three Kermany suites, the early and intermediate rounds consistently indicate a net cost of trimming.
+
+\FigRounds
+
+\subsection{ALIE Parameterization and Sensitivity}\label{sec:appendix:alie}
+
+In the defense-aware poisoning study (Section~\ref{sec:capstone:c5}), the ALIE attack parameter $z_{\text{ALIE}} = \RobAlieZArxiv{}$ was computed using the cumulative normal threshold from Algorithm~$3$ of the arXiv preprint~\cite{baruch2019little} ($\Phi^{-1}((N - s_{\text{ALIE}})/N)$ with $s_{\text{ALIE}} = \lfloor N/2 + 1 \rfloor - n_{\text{byz}}$). The published NeurIPS version specifies $\Phi^{-1}((N - n_{\text{byz}} - s_{\text{ALIE}})/(N - n_{\text{byz}}))$, yielding $z_{\text{ALIE}} = \RobAlieZNeurIPS{}$ at $N = \CapPrimaryClients$ with $n_{\text{byz}} = \CapPrimaryAttackers{}$. An exploratory rerun at this NeurIPS strength across \RobAlieNeurIPSSeeds{} seeds yields paired difference $D = \RobAlieNeurIPSDMean{}$ percentage points (\CapConfidenceLevel{} CI \RobAlieNeurIPSDCI{}) and degradation of the private clipped mean of \RobAlieNeurIPSQTenDegMean{} points (\CapConfidenceLevel{} CI \RobAlieNeurIPSQTenDegCI{}). Under both parameterizations, ALIE does not inflict substantial degradation once updates are clipped, and coordinate trimming provides no resolved net benefit with calibrated Gaussian noise.
+
+\subsection{Design and Attack Implementation Details}\label{sec:appendix:disclosures}
+
+We document design properties that shape the empirical outcomes:
+\begin{itemize}
+    \item \textbf{Attacker Count and Trim Parameter}: Across all initial cohort sizes ($N \in \{\CFourNEighty, \CFourNOneSixty, \CFourNThreeTwenty\}$), the attacker count $n_{\text{byz}}$ equalled the trimmed coordinate count $k$ (\RobAttackersList{} compromised clients respectively, with $\beta = \CapTrimRatio$). This configuration represents the most favorable setting for coordinate-wise trimming, as Byzantine updates saturate one trimmed tail without exceeding trimming capacity. This caveat is no longer untested: Study~C7 (Appendix~\ref{app:limits:c7}) evaluated attacker counts of $8$ ($<k$) and $24$ ($>k$) against fixed $k=16$, finding that trimming resolves as a cost with calibrated Gaussian noise across all configurations ($D = \LimCSevenIpmFracZeroPointOneD{}$ and $\LimCSevenIpmFracZeroPointThreeD{}$ percentage points under IPM; $\LimCSevenSignflipFracZeroPointOneD{}$ and $\LimCSevenSignflipFracZeroPointThreeD{}$ under sign-flip).
+    \item \textbf{Server Clipping Bound}: The server clipping bound $C = \CapClipBound$ is $\CapPilotClipFactorMin\times$ to $\CapPilotClipFactorMax\times$ below median unclipped honest update norms (\CapPilotHonestNormMedianMin{} to \CapPilotHonestNormMedianMax). Because honest and adversarial updates are heavily truncated to uniform $\ell_2$ norm, the attack scaling parameters in IPM and sign-flip do not alter clipped uploads. This caveat is likewise no longer untested: Study~C6 (Appendix~\ref{app:limits:c6}) evaluated looser clipping bounds up to $C=8$ approaching median honest update norms, finding that trimming resolves as a cost with calibrated Gaussian noise across all evaluated bounds ($D = \LimCSixClipZeroPointFourIpmD{}$, $\LimCSixClipTwoIpmD{}$, and $\LimCSixClipEightIpmD{}$ points under IPM; $\LimCSixClipZeroPointFourFangD{}$, $\LimCSixClipTwoFangD{}$, and $\LimCSixClipEightFangD{}$ under Fang).
+    \item \textbf{Data Subsampling}: Each evaluated configuration draws an independent balanced train/test subsample based on its seed base. Consequently, the \CFourSeeds{}-seed price-map repeat of the primary configuration evaluates an independent data draw from the original \CapSeedsCount{}-seed IPM suite.
+    \item \textbf{Utility Regime}: On Kermany at $\epsilon = \CapTargetEpsOne$, both private models achieve accuracy substantially below the central unclipped linear probe ceiling of \CapCentralLinearProbeCeiling{}, operating in a low-utility regime where perturbation noise dominates fine-grained feature separation.
+\end{itemize}

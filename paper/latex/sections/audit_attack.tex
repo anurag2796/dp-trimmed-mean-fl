@@ -1,0 +1,33 @@
+\subsection{Adaptive Attack Objectives and Observed Worst-Case Contrast}\label{app:limits:attack-objectives}
+
+\input{sections/audit_attack_table.tex}
+
+Write $\theta$ for the current public head, $L_A$ for mean cross-entropy on coalition-owned examples with their original labels, $v$ for the shared malicious upload delta, and $\rho$ for the coalition fraction in the fixed reference cohort or population. The attacks are untargeted loss maximization. Their inputs exclude current honest updates, evaluation examples and the current Gaussian draw.
+
+\paragraph{Mean-surrogate PGD (C16--C18, C21 comparator and C22).}
+The search maximizes
+\[
+\max_{\|v\|_2\le C} L_A\bigl(\theta+(1-\rho)h+\rho v\bigr),
+\]
+where $h$ forecasts the honest update using the previous released model delta (zero in the first round). The surrogate is the same under both evaluated aggregation rules. C22 fixes $\rho$ from the public reference population and uses the prior noised release for $h$ in the private arms. It does not substitute the realized coalition fraction or use the current participation of honest clients.
+
+\paragraph{Trim-aware PGD (C21).}
+Let $U$ contain the coalition's jointly clipped honest deltas, with coordinate means $\mu$ and population standard deviations $s$. With $f$ coalition clients, the search repeats the rows of $U$ to make $N-f$ proxy honest rows $\widetilde U$ and maximizes
+\[
+\max_{\substack{\|v\|_2\le C\,;\;
+\mu-0.84s\le v\le\mu+0.84s}}
+ L_A\bigl(\theta+\operatorname{Trim}_{\beta}(\widetilde U,v^{\times f})\bigr).
+\]
+The coordinate box is a heuristic built from coalition statistics. The trimmed surrogate is used for both evaluated defense arms. The released head enters the objective, but the previous delta does not.
+
+\paragraph{Optimization budget.}
+Both objectives used 20 projected gradient-ascent steps in each of three restarts, with normalized gradient steps of length $0.25C$. The first start projects the negative normalized coalition mean (zero when the mean is zero) and the other starts project seeded Gaussian vectors. Each round keeps the feasible candidate of highest observed owned-data loss. A fixed coalition submits copies of that candidate; C22 transmits only through sampled members.
+
+\paragraph{Worst observed attack per rule.}
+For an available attack set $\mathcal A$ in a matched configuration, define
+\[
+D^*=\min_{a\in\mathcal A}\overline Q_{11}^{\mathrm{att}}(a)
+    -\min_{a\in\mathcal A}\overline Q_{10}^{\mathrm{att}}(a),
+\]
+where bars average accuracy across seeds. The minimum is over attack means, separately for each arm. At C21's matched $N=80$, target $\epsilon=4$, mean-surrogate PGD yields both minima and $D^*=\AuditCxxiMatchedDStar$ points, despite a negative $D$ under the trim-aware attack alone. The matched follow-up gives $D^*=\AuditCxxiEightyDStar$ at $N=80$ and $D^*=\AuditCxxiThreeTwentyDStar$ at $N=320$, both at target $\epsilon=1$. All three comparisons use 80 matched seeds. The follow-up is post hoc with respect to the original C21 results and was registered before the additional runs. When one attack is available, $D^*$ reduces to its $D$. The minima describe the tested attacks and leave stronger or differently targeted attacks open.
+C22 assesses only the mean-surrogate objective. The matched trim-aware comparison used full participation.

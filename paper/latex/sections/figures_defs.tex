@@ -1,0 +1,44 @@
+% Figures definitions generated from records (N3).
+% DO NOT edit manually. Each figure macro uses vector PDF plots and macros for numbers.
+
+% F1 Capstone: per-cell accuracy (Q00, Q10, Q01, Q11; clean vs attacked) for main_n80_eps1 with 95% CIs.
+% Record: results/capstone/2026-10-05-final/main_n80_eps1.json
+\newcommand\FigCapstone{%
+\begin{figure}[t]%
+\centering%
+\includegraphics[width=\columnwidth]{figures/fig_capstone.pdf}%
+\caption{Per-cell test accuracy (clean versus attacked) for the \CapPrimaryClients{}-client cohort at target $\epsilon=\CapTargetEpsOne{}$ with \CapConfidenceLevel{} confidence intervals across \CapSeedsCount{} seeds. Cells correspond to the factorial combinations of differential privacy and trimmed-mean aggregation.}%
+\label{fig:capstone}%
+\end{figure}%
+}
+
+% F2 Atlas: sensitivity vs N for mean (2C/N), trimmed mean (2C/(N-2k), beta=0.2), median (2C odd/lower, C interpolated even).
+% Record: analytic curves from the sensitivity formulas in Table~\ref{tab:atlas} (Section~\ref{sec:atlas}).
+\newcommand\FigAtlas{%
+\begin{figure}[t]%
+\centering%
+\includegraphics[width=\columnwidth]{figures/fig_atlas.pdf}%
+\caption{Analytic $\ell_2$ sensitivity curves versus cohort size $N$ for mean ($2C/N$), coordinate-wise trimmed mean ($2C/(N-2k)$, $\beta=\CapTrimRatio{}$), and coordinate median ($2C$ for odd/lower, $C$ for even interpolated) at clipping threshold $C=1$. Curves are analytic evaluations from the formulas, labelled as such.}%
+\label{fig:atlas}%
+\end{figure}%
+}
+
+% F3 Moving Centre: measured anchor gap by round vs the per-round bound.
+\newcommand\FigMovingCentre{%
+\begin{figure}[t]%
+\centering%
+\includegraphics[width=\columnwidth]{figures/fig_moving.pdf}%
+\caption{Measured anchor gap by round versus the nominal per-round bound over \MovingCentreRounds{} rounds with cohort $N=\MovingCentreCohort{}$ and radius $\tau=\MovingCentreTau{}$. The unclipped moving-centre series accumulates drift linearly across rounds to \MovingCentreMaxRatio{}$\times$ against the per-round bound, whereas the pre-clipped series peaks at \MovingCentreMaxRatioClipped{}$\times$ and cannot grow without bound.}%
+\label{fig:moving}%
+\end{figure}%
+}
+
+% F4 Planted Defects: breach factor per defect, structured vs random mode.
+\newcommand\FigPlanted{%
+\begin{figure}[t]%
+\centering%
+\includegraphics[width=\columnwidth]{figures/fig_planted.pdf}%
+\caption{Breach factor per defect in the planted-defect suite across \PlantedTotalDefects{} defects under structured versus random witness modes. The random mode reuses the harness's per-defect setup and is not a generic search.}%
+\label{fig:planted}%
+\end{figure}%
+}

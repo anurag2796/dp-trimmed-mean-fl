@@ -1,0 +1,17 @@
+\begin{table}[t]
+\centering\small
+\setlength{\tabcolsep}{3pt}
+\caption{Attack information and the transcript accounting condition for changing one honest client's dataset with the coalition fixed. A yes entry permits transcript accounting under the corresponding release protocol.}
+\label{tab:attack-privacy}
+\begin{tabular}{@{}p{0.40\columnwidth}p{0.34\columnwidth}c@{}}
+\toprule
+Attack & Information used & Assumption~\ref{ass:noninterference} \\
+\midrule
+IPM, ALIE, Min-Max, Fang & Current honest uploads & No \\
+Sign-flip & Own local updates & Yes \\
+C16--C18, C21 PGD & Coalition data and prior releases & Yes \\
+C21 trim-aware & Coalition data and prior releases & Yes \\
+C22 PGD & Coalition data and prior releases & Yes \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,17 @@
+% PoPETs 2027 Mandatory Sections
+% Template requirement: Ethical considerations, Open science, AI use.
+% Note: Do not count towards the 12-page main body limit per PoPETs 2027 guidelines.
+
+\begin{ethics}
+This research evaluates client-level differential privacy and Byzantine-robust aggregation algorithms using publicly available benchmark datasets: de-identified pediatric chest radiographs released by Kermany et al.~\cite{kermany2018identifying,kermany2018data} under a Creative Commons Attribution (CC~BY) licence, used strictly as frozen ResNet-18~\cite{he2016deep} embeddings pretrained on ImageNet~\cite{deng2009imagenet} with no re-identification attempted, and CIFAR-10~\cite{krizhevsky2009learning}. The exploratory encoder comparisons use de-identified NIH ChestX-ray14 data~\cite{wang2017chest} (Appendix~\ref{app:exploratory}). No institutional review board (IRB) review was sought for these benchmark studies. The study involves no personally identifiable information (PII) and no user surveillance data.
+
+Regarding vulnerability disclosure, our illustrative audit evaluated FedML's defense code at pinned commit \texttt{03e11dfe} under an assumed \path{args.sensitivity}. We observed three implementation limitations: (i)~FedML sizes Gaussian noise from a static configuration parameter regardless of the defense executed; (ii)~its \path{CoordinateWiseTrimmedMeanDefense} trims whole clients by reported sample count rather than sorting coordinate-wise; and (iii)~its central DP accountant cannot be instantiated from its \texttt{GlobalDP} frame, is passed unnormalised $\sigma$ rather than $\sigma/\Delta$, and its returned $\epsilon$ is discarded. We prepared a disclosure describing these observations. We have yet to contact the FedML maintainers.
+\end{ethics}
+
+\begin{openscience}
+We plan to release the research code and archived result summaries upon acceptance. The accompanying anonymous review artifact contains the manuscript source, benchmark records and public-test projections, analysis scripts, and macro and figure generators. Its README gives commands to regenerate the headline tables from the archived records. The C22 projection contains final benchmark accuracy, calibration fields, and pseudonymous pairing labels. Internal simulator diagnostics remain private.
+\end{openscience}
+
+\begin{ai}
+The authors used generative AI to assist with developing the simulator, setting up experiment scripts, writing verification code, and editing the manuscript. The authors take responsibility for the accuracy and integrity of the manuscript, results, and artifacts.
+\end{ai}
