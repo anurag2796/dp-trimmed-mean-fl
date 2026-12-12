@@ -1,0 +1,97 @@
+{
+  "registration": "notes/capstone/2026-11-19-c14-extended-grid-preregistration.md",
+  "settings": {
+    "n80_eps1": {
+      "validation_means": {
+        "C0.8_lr0.03125": {
+          "Q10_attacked": 0.6465,
+          "Q10_clean": 0.739375,
+          "Q11_attacked": 0.660875,
+          "Q11_clean": 0.683125
+        },
+        "C0.8_lr0.0625": {
+          "Q10_attacked": 0.752,
+          "Q10_clean": 0.814125,
+          "Q11_attacked": 0.719375,
+          "Q11_clean": 0.74525
+        },
+        "C0.8_lr0.125": {
+          "Q10_attacked": 0.791,
+          "Q10_clean": 0.851375,
+          "Q11_attacked": 0.751625,
+          "Q11_clean": 0.785
+        },
+        "C1.6_lr0.03125": {
+          "Q10_attacked": 0.553625,
+          "Q10_clean": 0.667125,
+          "Q11_attacked": 0.606375,
+          "Q11_clean": 0.62225
+        },
+        "C1.6_lr0.0625": {
+          "Q10_attacked": 0.64575,
+          "Q10_clean": 0.73975,
+          "Q11_attacked": 0.661,
+          "Q11_clean": 0.68325
+        },
+        "C1.6_lr0.125": {
+          "Q10_attacked": 0.75075,
+          "Q10_clean": 0.8135,
+          "Q11_attacked": 0.719375,
+          "Q11_clean": 0.7455
+        },
+        "C3.2_lr0.03125": {
+          "Q10_attacked": 0.514625,
+          "Q10_clean": 0.61,
+          "Q11_attacked": 0.56375,
+          "Q11_clean": 0.57325
+        },
+        "C3.2_lr0.0625": {
+          "Q10_attacked": 0.553375,
+          "Q10_clean": 0.667625,
+          "Q11_attacked": 0.606,
+          "Q11_clean": 0.6225
+        },
+        "C3.2_lr0.125": {
+          "Q10_attacked": 0.64575,
+          "Q10_clean": 0.738875,
+          "Q11_attacked": 0.660125,
+          "Q11_clean": 0.683
+        }
+      },
+      "selected": {
+        "Q10_attacked": {
+          "C": 0.8,
+          "lr": 0.125,
+          "edge_selection": true
+        },
+        "Q10_clean": {
+          "C": 0.8,
+          "lr": 0.125,
+          "edge_selection": true
+        },
+        "Q11_attacked": {
+          "C": 0.8,
+          "lr": 0.125,
+          "edge_selection": true
+        },
+        "Q11_clean": {
+          "C": 0.8,
+          "lr": 0.125,
+          "edge_selection": true
+        }
+      },
+      "stability": {
+        "Q10_attacked": 1.0,
+        "Q10_clean": 1.0,
+        "Q11_attacked": 1.0,
+        "Q11_clean": 1.0
+      },
+      "phase_b_points": [
+        {
+          "C": 0.8,
+          "lr": 0.125
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "seed": 525252,
+  "per_class": 200,
+  "torch_version": "2.9.1",
+  "source": "[REDACTED_HOME]/features/features/kermany_resnet18.pt",
+  "source_sha256": "31ff0447c90a68e59e1c1f5de8ef9d7d25bf7729320cc4f5fb4a9d4071d46dcd",
+  "script_sha256": "76c59ec67c8c866ddd6d5424dfa0a5a983c414fc3d19a43e2ecbc5fef7cf48bf",
+  "source_train_counts": [
+    1341,
+    3875
+  ],
+  "source_train_duplicate_rows": 26,
+  "validation_counts": [
+    200,
+    200
+  ],
+  "training_counts": [
+    1141,
+    3675
+  ],
+  "validation_indices_digest": "efa9b0dd4206befd6e2416dd2834b35dbbab4a872c81337b176a0b203fc8fdfa",
+  "training_indices_digest": "d38e0eb2ef0d337d339e154e927aa30f095d75ade73ca8793a43e17e61ec39fd",
+  "note_preexisting": "rows shared between the source train and test sets are not removed (pre-existing in every earlier study); count recorded",
+  "source_test_rows_also_in_train": 0,
+  "files": {
+    "tune": {
+      "path": "[REDACTED_HOME]/features/features/kermany_resnet18_val200_tune.pt",
+      "sha256": "8ef346d86ffcb2b4a69fb499cbf3e3b5dbcf17ce39f268c2f84486f2bda257e4"
+    },
+    "eval": {
+      "path": "[REDACTED_HOME]/features/features/kermany_resnet18_val200_eval.pt",
+      "sha256": "c9c6e2dad0a84aa08b23ccff745a30e50d06cd4173b77c7ddd768973d0547a73"
+    }
+  }
+}

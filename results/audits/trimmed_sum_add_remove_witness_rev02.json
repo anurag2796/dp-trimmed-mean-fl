@@ -1,0 +1,79 @@
+{
+  "experiment": "Counterexample to trimmed sum add/remove claimed sensitivity C / (D - 2k)",
+  "meta": {
+    "harness": "research/benchmarks/witness_trimmed_sum_add_remove.py",
+    "repo_head": "REDACTED",
+    "repo_dirty": false,
+    "torch": "2.12.0",
+    "timestamp_utc": "2026-11-15T08:23:38Z"
+  },
+  "parameters": {
+    "num_clients": 20,
+    "clip_norm": 2.0,
+    "trim_ratio": 0.1,
+    "fixed_denominator": 50.0,
+    "k": 5,
+    "effective_denominator_D_trim": 40.0,
+    "claimed_sensitivity": 0.05
+  },
+  "constructions": {
+    "mixed_owner_boundary": {
+      "description": "Each coordinate's boundary entry held by a different client; newcomer inside on coord 0 and outside on rest",
+      "dimension": 21,
+      "max_row_norm": 2.0,
+      "test_aggregator": {
+        "observed_distance": 0.06706537524701177,
+        "claimed_sensitivity": 0.05,
+        "breach_ratio": 1.3413075049402352
+      },
+      "composed_strategy": {
+        "observed_distance": 0.06706538051366806,
+        "claimed_sensitivity": 0.05,
+        "breach_ratio": 1.3413076102733612
+      },
+      "checker_verdict_agg": {
+        "falsified": false,
+        "breach_factor": 1.0000000000000009,
+        "witness_notes": "structured opposite pole addition"
+      },
+      "checker_verdict_strat": {
+        "falsified": false,
+        "breach_factor": 1.000000238418579,
+        "witness_notes": "structured opposite pole addition"
+      }
+    },
+    "zero_vector_newcomer": {
+      "description": "Base cohort on cyclic support; added newcomer is exactly the zero vector",
+      "dimension": 20,
+      "max_row_norm": 2.0,
+      "test_aggregator": {
+        "observed_distance": 0.055901699437494796,
+        "claimed_sensitivity": 0.05,
+        "breach_ratio": 1.1180339887498958
+      },
+      "composed_strategy": {
+        "observed_distance": 0.05590171366930008,
+        "claimed_sensitivity": 0.05,
+        "breach_ratio": 1.1180342733860016
+      },
+      "checker_verdict_agg": {
+        "falsified": false,
+        "breach_factor": 1.0000000000000009,
+        "witness_notes": "structured opposite pole addition"
+      },
+      "checker_verdict_strat": {
+        "falsified": false,
+        "breach_factor": 1.000000238418579,
+        "witness_notes": "structured opposite pole addition"
+      }
+    }
+  },
+  "summary": {
+    "claimed_sensitivity": 0.05,
+    "mixed_owner_breach_ratio": 1.3413075049402352,
+    "zero_vector_breach_ratio": 1.1180339887498958,
+    "test_agg_matches_composed_strategy": true,
+    "falsified": true,
+    "checker_caught_breach": false
+  }
+}

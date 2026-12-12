@@ -1,0 +1,123 @@
+{
+  "experiment": "Planted-defect suite and sensitivity claim falsification",
+  "meta": {
+    "harness": "research/benchmarks/planted_defect_suite.py",
+    "git_commit": "REDACTED",
+    "git_short_commit": "REDACTED",
+    "git_dirty": false,
+    "torch": "2.9.1",
+    "platform": "macOS-arm64",
+    "python": "3.12.7",
+    "timestamp_utc": "2026-11-15T23:34:08Z",
+    "seed": 42,
+    "num_random_trials": 50,
+    "structured": true
+  },
+  "summary": {
+    "total_defects": 5,
+    "defects_detected": 5,
+    "total_sound": 4,
+    "sound_false_alarms": 0
+  },
+  "results": {
+    "trimmed_mean_nominal_sensitivity": {
+      "kind": "defect",
+      "label": "trimmed mean nominal sensitivity",
+      "target": "fedlearn.server.robust_aggregation.trimmed_mean",
+      "claimed_sensitivity": 0.2,
+      "max_observed_distance": 0.3333333432674408,
+      "breach_factor": 1.666666716337204,
+      "detected": true,
+      "witness": "structured trimming boundary (k=4)",
+      "witness_kind": "structured"
+    },
+    "unnoised_anchor": {
+      "kind": "defect",
+      "label": "un-noised anchor across rounds",
+      "target": "fedlearn.server.ad_fedadam.ad_fedadam_step",
+      "claimed_sensitivity": 0.05,
+      "max_observed_distance": 0.5,
+      "breach_factor": 10.0,
+      "detected": true,
+      "witness": "structured un-noised anchor drift (round 10)",
+      "witness_kind": "structured"
+    },
+    "unnoised_quantile": {
+      "kind": "defect",
+      "label": "un-noised adaptive quantile",
+      "target": "fedlearn.server.robust_aggregation.adaptive_centered_clip",
+      "claimed_sensitivity": 0.05,
+      "max_observed_distance": 1.0200001001358032,
+      "breach_factor": 20.400002002716064,
+      "detected": true,
+      "witness": "structured collinear median quantile step witness",
+      "witness_kind": "structured"
+    },
+    "realised_cohort_noise_sizing": {
+      "kind": "defect",
+      "label": "realised-cohort noise sizing",
+      "target": "reimplementation",
+      "claimed_sensitivity": 0.04,
+      "max_observed_distance": 0.10000000149011612,
+      "breach_factor": 2.500000037252903,
+      "detected": true,
+      "witness": "structured diametric opposition in realised cohort",
+      "witness_kind": "structured"
+    },
+    "reported_weight_mean": {
+      "kind": "defect",
+      "label": "reported-weight mean",
+      "target": "fedlearn.server.composed_strategy.reduce_deltas",
+      "claimed_sensitivity": 0.2,
+      "max_observed_distance": 1.3793103694915771,
+      "breach_factor": 6.896551847457886,
+      "detected": true,
+      "witness": "structured diametric opposition on inflated client weight",
+      "witness_kind": "structured"
+    },
+    "sound_mean_replace_one": {
+      "kind": "sound",
+      "label": "sound mean replace-one",
+      "target": "fedlearn.server.composed_strategy.reduce_deltas",
+      "claimed_sensitivity": 0.2,
+      "max_observed_distance": 0.20000000298023224,
+      "breach_factor": 1.0000000149011612,
+      "detected": false,
+      "witness": "none",
+      "witness_kind": "none"
+    },
+    "sound_trimmed_mean_replace_one": {
+      "kind": "sound",
+      "label": "sound trimmed mean replace-one",
+      "target": "fedlearn.server.robust_aggregation.trimmed_mean",
+      "claimed_sensitivity": 0.3333333333333333,
+      "max_observed_distance": 0.3333333432674408,
+      "breach_factor": 1.0000000298023224,
+      "detected": false,
+      "witness": "none",
+      "witness_kind": "none"
+    },
+    "sound_centered_clip_replace_one": {
+      "kind": "sound",
+      "label": "sound centered clip replace-one",
+      "target": "fedlearn.server.robust_aggregation.centered_clip",
+      "claimed_sensitivity": 0.05,
+      "max_observed_distance": 0.05000000074505806,
+      "breach_factor": 1.0000000149011612,
+      "detected": false,
+      "witness": "none",
+      "witness_kind": "none"
+    },
+    "sound_fixed_denominator_mean_add_remove": {
+      "kind": "sound",
+      "label": "sound fixed-denominator mean add-remove",
+      "target": "ComposedStrategy._pipeline",
+      "claimed_sensitivity": 0.04,
+      "max_observed_distance": 0.04000002145767212,
+      "breach_factor": 1.000000536441803,
+      "detected": false,
+      "witness": "none",
+      "witness_kind": "none"
+    }
+  }
+}

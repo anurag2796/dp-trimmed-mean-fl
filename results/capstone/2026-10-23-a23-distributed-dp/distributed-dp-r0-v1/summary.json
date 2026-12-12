@@ -1,0 +1,5253 @@
+{
+  "contrasts": {
+    "attackDamage|b16|signflip16": {
+      "interval95": [
+        0.21217793347231126,
+        0.2525998361827022
+      ],
+      "point": 0.23289632661938836
+    },
+    "attackDamage|b16|signflip4": {
+      "interval95": [
+        0.4220358941373095,
+        0.5000210742122024
+      ],
+      "point": 0.46078408288203443
+    },
+    "attackDamage|rdp|signflip16": {
+      "interval95": [
+        0.04888218301418859,
+        0.056052927886347116
+      ],
+      "point": 0.0523680973209403
+    },
+    "attackDamage|rdp|signflip4": {
+      "interval95": [
+        0.009700432364612734,
+        0.011557651174606371
+      ],
+      "point": 0.010578553954336689
+    },
+    "auroc|b12|eps4": {
+      "interval95": [
+        0.6736905069609641,
+        0.7071603658283848
+      ],
+      "point": 0.6896466049813826
+    },
+    "auroc|b12|eps8": {
+      "interval95": [
+        0.7516712276814032,
+        0.7897161073980092
+      ],
+      "point": 0.7699998104344842
+    },
+    "auroc|b14|eps1": {
+      "interval95": [
+        0.493804490920126,
+        0.516861434407171
+      ],
+      "point": 0.5050601022456529
+    },
+    "auroc|b14|eps4": {
+      "interval95": [
+        0.7031064640358028,
+        0.7405119967537928
+      ],
+      "point": 0.7213481949372038
+    },
+    "auroc|b14|eps8": {
+      "interval95": [
+        0.7524984860932022,
+        0.7905505357978727
+      ],
+      "point": 0.770881252668883
+    },
+    "auroc|b16|eps1": {
+      "interval95": [
+        0.5584291622286752,
+        0.5805659423759741
+      ],
+      "point": 0.569390506958052
+    },
+    "auroc|b16|eps4": {
+      "interval95": [
+        0.6967069497916563,
+        0.7334220127417853
+      ],
+      "point": 0.7148005022488457
+    },
+    "auroc|b16|eps4|signflip16": {
+      "interval95": [
+        0.47302913630858817,
+        0.4910879043082272
+      ],
+      "point": 0.4819041756294572
+    },
+    "auroc|b16|eps4|signflip4": {
+      "interval95": [
+        0.23015127808455857,
+        0.27783630516428814
+      ],
+      "point": 0.2540164193668113
+    },
+    "auroc|b16|eps8": {
+      "interval95": [
+        0.753552383052193,
+        0.7920868123910655
+      ],
+      "point": 0.7722955236597718
+    },
+    "auroc|b20|eps1": {
+      "interval95": [
+        0.5612912379568763,
+        0.5854696749644641
+      ],
+      "point": 0.573168946773994
+    },
+    "auroc|b20|eps4": {
+      "interval95": [
+        0.6823864549719448,
+        0.7156766690740463
+      ],
+      "point": 0.6987059908689284
+    },
+    "auroc|b20|eps8": {
+      "interval95": [
+        0.7575393064499764,
+        0.7962599668280845
+      ],
+      "point": 0.7766774552725153
+    },
+    "auroc|rdp|eps1": {
+      "interval95": [
+        0.5547303523673505,
+        0.580804342622277
+      ],
+      "point": 0.5673069823963476
+    },
+    "auroc|rdp|eps4": {
+      "interval95": [
+        0.6927599604680791,
+        0.7302195755069281
+      ],
+      "point": 0.7105478493293372
+    },
+    "auroc|rdp|eps4|signflip16": {
+      "interval95": [
+        0.6417351457706885,
+        0.6763996918148298
+      ],
+      "point": 0.6581797520083967
+    },
+    "auroc|rdp|eps4|signflip4": {
+      "interval95": [
+        0.6825455218764931,
+        0.7193470303157539
+      ],
+      "point": 0.6999692953750004
+    },
+    "auroc|rdp|eps8": {
+      "interval95": [
+        0.7506554162388382,
+        0.7899428961976271
+      ],
+      "point": 0.7697649736803246
+    },
+    "damageDistMinusRdp|signflip16": {
+      "interval95": [
+        0.16173597051040806,
+        0.1983194924650785
+      ],
+      "point": 0.18052822929844808
+    },
+    "damageDistMinusRdp|signflip4": {
+      "interval95": [
+        0.4120933883933196,
+        0.4885840762604752
+      ],
+      "point": 0.4502055289276977
+    },
+    "distMinusGdp|b12|eps4": {
+      "interval95": [
+        -0.05179545437919613,
+        -0.03225479535696269
+      ],
+      "point": -0.04166939374952614
+    },
+    "distMinusGdp|b12|eps8": {
+      "interval95": [
+        -0.013240433699490827,
+        -0.002709280678640975
+      ],
+      "point": -0.007886374429806886
+    },
+    "distMinusGdp|b14|eps1": {
+      "interval95": [
+        -0.09896052438948959,
+        -0.06389471322483542
+      ],
+      "point": -0.08159897514895859
+    },
+    "distMinusGdp|b14|eps4": {
+      "interval95": [
+        -0.018452498508768525,
+        -0.00260795384952862
+      ],
+      "point": -0.009967803793704877
+    },
+    "distMinusGdp|b14|eps8": {
+      "interval95": [
+        -0.012668964602178071,
+        -0.001704926232080789
+      ],
+      "point": -0.007004932195408098
+    },
+    "distMinusGdp|b16|eps1": {
+      "interval95": [
+        -0.03557228965532245,
+        -0.0013141637912108517
+      ],
+      "point": -0.017268570436559404
+    },
+    "distMinusGdp|b16|eps4": {
+      "interval95": [
+        -0.02520707752595516,
+        -0.008533837588759245
+      ],
+      "point": -0.01651549648206312
+    },
+    "distMinusGdp|b16|eps8": {
+      "interval95": [
+        -0.011550822060810357,
+        -2.61086145042408e-05
+      ],
+      "point": -0.005590661204519209
+    },
+    "distMinusGdp|b20|eps1": {
+      "interval95": [
+        -0.02743211477127702,
+        -0.0004286168957488666
+      ],
+      "point": -0.013490130620617524
+    },
+    "distMinusGdp|b20|eps4": {
+      "interval95": [
+        -0.04201218262820622,
+        -0.023444358879985687
+      ],
+      "point": -0.03261000786198036
+    },
+    "distMinusGdp|b20|eps8": {
+      "interval95": [
+        -0.007181576161401521,
+        0.004233053821204858
+      ],
+      "point": -0.0012087295917755814
+    },
+    "distMinusRdp|b12|eps4": {
+      "interval95": [
+        -0.031609004709109705,
+        -0.010884163690325974
+      ],
+      "point": -0.020901244347954463
+    },
+    "distMinusRdp|b12|eps8": {
+      "interval95": [
+        -0.005329923922772172,
+        0.005652174153880542
+      ],
+      "point": 0.00023483675415942874
+    },
+    "distMinusRdp|b14|eps1": {
+      "interval95": [
+        -0.07915777233708486,
+        -0.04513493086409493
+      ],
+      "point": -0.06224688015069465
+    },
+    "distMinusRdp|b14|eps4": {
+      "interval95": [
+        0.0015665793042495546,
+        0.018661041539326084
+      ],
+      "point": 0.010800345607866801
+    },
+    "distMinusRdp|b14|eps8": {
+      "interval95": [
+        -0.004963241452213605,
+        0.006709089868160833
+      ],
+      "point": 0.001116278988558217
+    },
+    "distMinusRdp|b16|eps1": {
+      "interval95": [
+        -0.015711141433398374,
+        0.01753502690319445
+      ],
+      "point": 0.0020835245617045308
+    },
+    "distMinusRdp|b16|eps4": {
+      "interval95": [
+        -0.004760510430459136,
+        0.01274206066364488
+      ],
+      "point": 0.0042526529195085596
+    },
+    "distMinusRdp|b16|eps8": {
+      "interval95": [
+        -0.0038656366597143595,
+        0.008337681974058013
+      ],
+      "point": 0.0025305499794471054
+    },
+    "distMinusRdp|b20|eps1": {
+      "interval95": [
+        -0.008078653502061673,
+        0.019090829750154314
+      ],
+      "point": 0.005861964377646411
+    },
+    "distMinusRdp|b20|eps4": {
+      "interval95": [
+        -0.021430230872535285,
+        -0.0023136981996923402
+      ],
+      "point": -0.011841858460408684
+    },
+    "distMinusRdp|b20|eps8": {
+      "interval95": [
+        0.0005632691167932615,
+        0.012689228493318931
+      ],
+      "point": 0.006912481592190734
+    },
+    "rdpMinusGdp|eps1": {
+      "interval95": [
+        -0.021060302844730764,
+        -0.017793364332041983
+      ],
+      "point": -0.019352094998263937
+    },
+    "rdpMinusGdp|eps4": {
+      "interval95": [
+        -0.022211166329221644,
+        -0.019302933857229827
+      ],
+      "point": -0.02076814940157168
+    },
+    "rdpMinusGdp|eps8": {
+      "interval95": [
+        -0.008929559055028792,
+        -0.00732061626064567
+      ],
+      "point": -0.008121211183966314
+    }
+  },
+  "delta": 1e-05,
+  "elapsedSeconds": 1579.7,
+  "frameworkSourceSha256": {
+    "privacy/distributed_skellam.py": "fc7d2818edca4e8aca35f2ab3916bba0ababac63506087ef773aecd613edcc0f",
+    "security/lightsecagg_coded.py": "fc91ebac9b57219b8c20a80c6d80d9cb0089f82c092baaaff47be4cf7595b5e4",
+    "simulation/engine.py": "23323ba6aa0ff2338c63b0debae206b0f411dcb2d3d5b0be4a8c7f46d1c7b98c"
+  },
+  "gateAuthority": {
+    "amendmentText": "User decision 22 October 2026: R0 is primary for all remaining work after gate (a) failed; R0 and R1 tied.",
+    "gatePassed": false,
+    "proceedingUnder": "A6"
+  },
+  "headInit": "zero",
+  "inputs": {
+    "a17SummarySha256": "54d584fcc0dd92f7ba86d4edb530f433e02c08cb965f7e80208a068f8f3fc225",
+    "gateSha256": "aac1714a8f17eae05a639017776b82dbc128559031bebc2adc5df7954782921c",
+    "labelInputs": {
+      "cacheReportSha256": "6c9e6969c6fd762156ef2246323fbdbc5e9cb272c9910a8b1c9b691ab33783fd",
+      "inputManifestSha256": {
+        "train": "12de31ecb189ad0f4589cb940c8713bf53df19e5d5f56edf1241695c0e9e61ab",
+        "validation": "7b043be0e8620c8fd2c35c760898167cc4dc330fb1139edc18a3936718ac4786"
+      },
+      "lockManifestSha256": {
+        "holdout": "e55f703f6038426659261866b2dc067e98cbc0b673a235dde6639f1ff77e6647",
+        "selection": "af8c98bb994fc6c7400496bd0d6e66a96d2ba42b8b6e9728b6e75462bab3770e"
+      },
+      "lockSha256": "083aa7ce95e40af7bdc00d27d396b0ac5954e7f6ebd444200ce97651baccc794"
+    }
+  },
+  "integrityFailures": [],
+  "notRun": [
+    {
+      "name": "dist_b12_eps1_20261101",
+      "reason": "12 bits cannot hold the eps 1 aggregate at any scale"
+    },
+    {
+      "name": "dist_b12_eps1_20261102",
+      "reason": "12 bits cannot hold the eps 1 aggregate at any scale"
+    },
+    {
+      "name": "dist_b12_eps1_20261103",
+      "reason": "12 bits cannot hold the eps 1 aggregate at any scale"
+    },
+    {
+      "name": "dist_b12_eps1_20261104",
+      "reason": "12 bits cannot hold the eps 1 aggregate at any scale"
+    },
+    {
+      "name": "dist_b12_eps1_20261105",
+      "reason": "12 bits cannot hold the eps 1 aggregate at any scale"
+    }
+  ],
+  "plainFloat32BytesPerClient": 4104,
+  "protocol": "effusion-baseline-protocol-v1 amendment A23",
+  "recipe": {
+    "clip_norm": 0.05,
+    "lr": 0.03
+  },
+  "representation": "R0 (A6)",
+  "rounds": 20,
+  "runs": [
+    {
+      "accountedEpsilon": 7.999999997600284,
+      "auroc": 0.7691962521899806,
+      "behaviors": [],
+      "bytesPerClient": {
+        "maskedUpload": 3072.0,
+        "offlineShares": 10191.0,
+        "recoveryShare": 129.0,
+        "total": 13392.0
+      },
+      "bytesPerClientUncoded": {
+        "maskedUpload": 3072.0,
+        "offlineShares": 242688.0,
+        "recoveryShare": 3072.0,
+        "total": 248832.0
+      },
+      "effectiveNoiseMultiplier": 3.2608475465507016,
+      "finite": true,
+      "maxRoundingTries": 1,
+      "name": "dist_b12_eps8_20261101",
+      "plan": {
+        "bits": 12,
+        "d": 1026,
+        "d_pad": 2048,
+        "delta2": 159.28618155046257,
+        "mu": 243825.25275029248,
+        "order": 4,
+        "prime": 4093,
+        "scale": 1514.2892758572777,
+        "sum_noise_std": 0.3260847546550702
+      },
+      "privacy": {
+        "delta": 1e-05,
+        "distributed": {
+          "bits": 12
+        },
+        "epsilon": 8.0,
+        "mode": "distributed"
+      },
+      "refusals": 0,
+      "secureSumExact": true,
+      "seed": 20261101,
+      "withinClaim": true,
+      "wrappedCoordinates": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "accountedEpsilon": 7.999999997600284,
+      "auroc": 0.7649864011685217,
+      "behaviors": [],
+      "bytesPerClient": {
+        "maskedUpload": 3072.0,
+        "offlineShares": 10191.0,
+        "recoveryShare": 129.0,
+        "total": 13392.0
+      },
+      "bytesPerClientUncoded": {
+        "maskedUpload": 3072.0,
+        "offlineShares": 242688.0,
+        "recoveryShare": 3072.0,
+        "total": 248832.0
+      },
+      "effectiveNoiseMultiplier": 3.2608475465507016,
+      "finite": true,
+      "maxRoundingTries": 1,
+      "name": "dist_b12_eps8_20261102",
+      "plan": {
+        "bits": 12,
+        "d": 1026,
+        "d_pad": 2048,
+        "delta2": 159.28618155046257,
+        "mu": 243825.25275029248,
+        "order": 4,
+        "prime": 4093,
+        "scale": 1514.2892758572777,
+        "sum_noise_std": 0.3260847546550702
+      },
+      "privacy": {
+        "delta": 1e-05,
+        "distributed": {
+          "bits": 12
+        },
+        "epsilon": 8.0,
+        "mode": "distributed"
+      },
+      "refusals": 0,
+      "secureSumExact": true,
+      "seed": 20261102,
+      "withinClaim": true,
+      "wrappedCoordinates": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "accountedEpsilon": 7.999999997600284,
+      "auroc": 0.7747275743994764,
+      "behaviors": [],
+      "bytesPerClient": {
+        "maskedUpload": 3072.0,
+        "offlineShares": 10191.0,
+        "recoveryShare": 129.0,
+        "total": 13392.0
+      },
+      "bytesPerClientUncoded": {
+        "maskedUpload": 3072.0,
+        "offlineShares": 242688.0,
+        "recoveryShare": 3072.0,
+        "total": 248832.0
+      },
+      "effectiveNoiseMultiplier": 3.2608475465507016,
+      "finite": true,
+      "maxRoundingTries": 1,
+      "name": "dist_b12_eps8_20261103",
+      "plan": {
+        "bits": 12,
+        "d": 1026,
+        "d_pad": 2048,
+        "delta2": 159.28618155046257,
+        "mu": 243825.25275029248,
+        "order": 4,
+        "prime": 4093,
+        "scale": 1514.2892758572777,
+        "sum_noise_std": 0.3260847546550702
+      },
+      "privacy": {
+        "delta": 1e-05,
+        "distributed": {
+          "bits": 12
+        },
+        "epsilon": 8.0,
+        "mode": "distributed"
+      },
+      "refusals": 0,
+      "secureSumExact": true,
+      "seed": 20261103,
+      "withinClaim": true,
+      "wrappedCoordinates": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "accountedEpsilon": 7.999999997600284,
+      "auroc": 0.7659240021869874,
+      "behaviors": [],
+      "bytesPerClient": {
+        "maskedUpload": 3072.0,
+        "offlineShares": 10191.0,
+        "recoveryShare": 129.0,
+        "total": 13392.0
+      },
+      "bytesPerClientUncoded": {
+        "maskedUpload": 3072.0,
+        "offlineShares": 242688.0,
+        "recoveryShare": 3072.0,
+        "total": 248832.0
+      },
+      "effectiveNoiseMultiplier": 3.2608475465507016,
+      "finite": true,
+      "maxRoundingTries": 1,
+      "name": "dist_b12_eps8_20261104",
+      "plan": {
+        "bits": 12,
+        "d": 1026,
+        "d_pad": 2048,
+        "delta2": 159.28618155046257,
+        "mu": 243825.25275029248,
+        "order": 4,
+        "prime": 4093,
+        "scale": 1514.2892758572777,
+        "sum_noise_std": 0.3260847546550702
+      },
+      "privacy": {
+        "delta": 1e-05,
+        "distributed": {
+          "bits": 12
+        },
+        "epsilon": 8.0,
+        "mode": "distributed"
+      },
+      "refusals": 0,
+      "secureSumExact": true,
+      "seed": 20261104,
+      "withinClaim": true,
+      "wrappedCoordinates": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "accountedEpsilon": 7.999999997600284,
+      "auroc": 0.7751648222274546,
+      "behaviors": [],
+      "bytesPerClient": {
+        "maskedUpload": 3072.0,
+        "offlineShares": 10191.0,
+        "recoveryShare": 129.0,
+        "total": 13392.0
+      },
+      "bytesPerClientUncoded": {
+        "maskedUpload": 3072.0,
+        "offlineShares": 242688.0,
+        "recoveryShare": 3072.0,
+        "total": 248832.0
+      },
+      "effectiveNoiseMultiplier": 3.2608475465507016,
+      "finite": true,
+      "maxRoundingTries": 1,
+      "name": "dist_b12_eps8_20261105",
+      "plan": {
+        "bits": 12,
+        "d": 1026,
+        "d_pad": 2048,
+        "delta2": 159.28618155046257,
+        "mu": 243825.25275029248,
+        "order": 4,
+        "prime": 4093,
+        "scale": 1514.2892758572777,
+        "sum_noise_std": 0.3260847546550702
+      },
+      "privacy": {
+        "delta": 1e-05,
+        "distributed": {
+          "bits": 12
+        },
+        "epsilon": 8.0,
+        "mode": "distributed"
+      },
+      "refusals": 0,
+      "secureSumExact": true,
+      "seed": 20261105,
+      "withinClaim": true,
+      "wrappedCoordinates": [
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "accountedEpsilon": 3.999999999222948,
+      "auroc": 0.6555812827000514,
+      "behaviors": [],
+      "bytesPerClient": {
+        "maskedUpload": 3072.0,
+        "offlineShares": 10191.0,
+        "recoveryShare": 129.0,
+        "total": 13392.0
+      },
+      "bytesPerClientUncoded": {
+        "maskedUpload": 3072.0,
+        "offlineShares": 242688.0,
+        "recoveryShare": 3072.0,
+        "total": 248832.0
+      },
+      "effectiveNoiseMultiplier": 6.9240520805679395,
+      "finite": true,
+      "maxRoundingTries": 1,
+      "name": "dist_b12_eps4_20261101",
+      "plan": {
+        "bits": 12,
+        "d": 1026,
+        "d_pad": 2048,
+        "delta2": 87.50435899054162,
+        "mu": 257543.089755886,
+        "order": 7,
+        "prime": 4093,
+        "scale": 732.9335888458472,
+        "sum_noise_std": 0.692405208056794
+      },
+      "privacy": {
+        "delta": 1e-05,
+        "distributed": {
+          "bits": 12
+        },
+        "epsilon": 4.0,
+        "mode": "distributed"
+      },
+      "refusals": 0,
+      "secureSumExact": true,
+      "seed": 20261101,
+      "withinClaim": true,
+      "wrappedCoordinates": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        1,
+        0
+      ]
+    },
+    {
+      "accountedEpsilon": 3.999999999222948,
+      "auroc": 0.6493998255997255,
+      "behaviors": [],
+      "bytesPerClient": {
+        "maskedUpload": 3072.0,
+        "offlineShares": 10191.0,
+        "recoveryShare": 129.0,
+        "total": 13392.0
+      },
+      "bytesPerClientUncoded": {
+        "maskedUpload": 3072.0,
+        "offlineShares": 242688.0,
+        "recoveryShare": 3072.0,
+        "total": 248832.0
+      },
+      "effectiveNoiseMultiplier": 6.9240520805679395,
+      "finite": true,
+      "maxRoundingTries": 1,
+      "name": "dist_b12_eps4_20261102",
+      "plan": {
+        "bits": 12,
+        "d": 1026,
+        "d_pad": 2048,
+        "delta2": 87.50435899054162,
+        "mu": 257543.089755886,
+        "order": 7,
+        "prime": 4093,
+        "scale": 732.9335888458472,
+        "sum_noise_std": 0.692405208056794
+      },
+      "privacy": {
+        "delta": 1e-05,
+        "distributed": {
+          "bits": 12
+        },
+        "epsilon": 4.0,
+        "mode": "distributed"
+      },
+      "refusals": 0,
+      "secureSumExact": true,
+      "seed": 20261102,
+      "withinClaim": true,
+      "wrappedCoordinates": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "accountedEpsilon": 3.999999999222948,
+      "auroc": 0.7140364285058645,
+      "behaviors": [],
+      "bytesPerClient": {
+        "maskedUpload": 3072.0,
+        "offlineShares": 10191.0,
+        "recoveryShare": 129.0,
+        "total": 13392.0
+      },
+      "bytesPerClientUncoded": {
+        "maskedUpload": 3072.0,
+        "offlineShares": 242688.0,
+        "recoveryShare": 3072.0,
+        "total": 248832.0
+      },
+      "effectiveNoiseMultiplier": 6.9240520805679395,
+      "finite": true,
+      "maxRoundingTries": 1,
+      "name": "dist_b12_eps4_20261103",
+      "plan": {
+        "bits": 12,
+        "d": 1026,
+        "d_pad": 2048,
+        "delta2": 87.50435899054162,
+        "mu": 257543.089755886,
+        "order": 7,
+        "prime": 4093,
+        "scale": 732.9335888458472,
+        "sum_noise_std": 0.692405208056794
+      },
+      "privacy": {
+        "delta": 1e-05,
+        "distributed": {
+          "bits": 12
+        },
+        "epsilon": 4.0,
+        "mode": "distributed"
+      },
+      "refusals": 0,
+      "secureSumExact": true,
+      "seed": 20261103,
+      "withinClaim": true,
+      "wrappedCoordinates": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "accountedEpsilon": 3.999999999222948,
+      "auroc": 0.7240816548470903,
+      "behaviors": [],
+      "bytesPerClient": {
+        "maskedUpload": 3072.0,
+        "offlineShares": 10191.0,
+        "recoveryShare": 129.0,
+        "total": 13392.0
+      },
+      "bytesPerClientUncoded": {
+        "maskedUpload": 3072.0,
+        "offlineShares": 242688.0,
+        "recoveryShare": 3072.0,
+        "total": 248832.0
+      },
+      "effectiveNoiseMultiplier": 6.9240520805679395,
+      "finite": true,
+      "maxRoundingTries": 1,
+      "name": "dist_b12_eps4_20261104",
+      "plan": {
+        "bits": 12,
+        "d": 1026,
+        "d_pad": 2048,
+        "delta2": 87.50435899054162,
+        "mu": 257543.089755886,
+        "order": 7,
+        "prime": 4093,
+        "scale": 732.9335888458472,
+        "sum_noise_std": 0.692405208056794
+      },
+      "privacy": {
+        "delta": 1e-05,
+        "distributed": {
+          "bits": 12
+        },
+        "epsilon": 4.0,
+        "mode": "distributed"
+      },
+      "refusals": 0,
+      "secureSumExact": true,
+      "seed": 20261104,
+      "withinClaim": true,
+      "wrappedCoordinates": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "accountedEpsilon": 3.999999999222948,
+      "auroc": 0.7051338332541814,
+      "behaviors": [],
+      "bytesPerClient": {
+        "maskedUpload": 3072.0,
+        "offlineShares": 10191.0,
+        "recoveryShare": 129.0,
+        "total": 13392.0
+      },
+      "bytesPerClientUncoded": {
+        "maskedUpload": 3072.0,
+        "offlineShares": 242688.0,
+        "recoveryShare": 3072.0,
+        "total": 248832.0
+      },
+      "effectiveNoiseMultiplier": 6.9240520805679395,
+      "finite": true,
+      "maxRoundingTries": 1,
+      "name": "dist_b12_eps4_20261105",
+      "plan": {
+        "bits": 12,
+        "d": 1026,
+        "d_pad": 2048,
+        "delta2": 87.50435899054162,
+        "mu": 257543.089755886,
+        "order": 7,
+        "prime": 4093,
+        "scale": 732.9335888458472,
+        "sum_noise_std": 0.692405208056794
+      },
+      "privacy": {
+        "delta": 1e-05,
+        "distributed": {
+          "bits": 12
+        },
+        "epsilon": 4.0,
+        "mode": "distributed"
+      },
+      "refusals": 0,
+      "secureSumExact": true,
+      "seed": 20261105,
+      "withinClaim": true,
+      "wrappedCoordinates": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "accountedEpsilon": 7.999999998664132,
+      "auroc": 0.7598305932802017,
+      "behaviors": [],
+      "bytesPerClient": {
+        "maskedUpload": 3584.0,
+        "offlineShares": 11889.5,
+        "recoveryShare": 150.5,
+        "total": 15624.0
+      },
+      "bytesPerClientUncoded": {
+        "maskedUpload": 3584.0,
+        "offlineShares": 283136.0,
+        "recoveryShare": 3584.0,
+        "total": 290304.0
+      },
+      "effectiveNoiseMultiplier": 3.113141346991959,
+      "finite": true,
+      "maxRoundingTries": 2,
+      "name": "dist_b14_eps8_20261101",
+      "plan": {
+        "bits": 14,
+        "d": 1026,
+        "d_pad": 2048,
+        "delta2": 635.4104636814312,
+        "mu": 3879978.9618885205,
+        "order": 4,
+        "prime": 16381,
+        "scale": 6327.2624033399425,
+        "sum_noise_std": 0.3113141346991959
+      },
+      "privacy": {
+        "delta": 1e-05,
+        "distributed": {
+          "bits": 14
+        },
+        "epsilon": 8.0,
+        "mode": "distributed"
+      },
+      "refusals": 0,
+      "secureSumExact": true,
+      "seed": 20261101,
+      "withinClaim": true,
+      "wrappedCoordinates": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "accountedEpsilon": 7.999999998664132,
+      "auroc": 0.7778522875569196,
+      "behaviors": [],
+      "bytesPerClient": {
+        "maskedUpload": 3584.0,
+        "offlineShares": 11889.5,
+        "recoveryShare": 150.5,
+        "total": 15624.0
+      },
+      "bytesPerClientUncoded": {
+        "maskedUpload": 3584.0,
+        "offlineShares": 283136.0,
+        "recoveryShare": 3584.0,
+        "total": 290304.0
+      },
+      "effectiveNoiseMultiplier": 3.113141346991959,
+      "finite": true,
+      "maxRoundingTries": 3,
+      "name": "dist_b14_eps8_20261102",
+      "plan": {
+        "bits": 14,
+        "d": 1026,
+        "d_pad": 2048,
+        "delta2": 635.4104636814312,
+        "mu": 3879978.9618885205,
+        "order": 4,
+        "prime": 16381,
+        "scale": 6327.2624033399425,
+        "sum_noise_std": 0.3113141346991959
+      },
+      "privacy": {
+        "delta": 1e-05,
+        "distributed": {
+          "bits": 14
+        },
+        "epsilon": 8.0,
+        "mode": "distributed"
+      },
+      "refusals": 0,
+      "secureSumExact": true,
+      "seed": 20261102,
+      "withinClaim": true,
+      "wrappedCoordinates": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "accountedEpsilon": 7.999999998664132,
+      "auroc": 0.7738524551727441,
+      "behaviors": [],
+      "bytesPerClient": {
+        "maskedUpload": 3584.0,
+        "offlineShares": 11889.5,
+        "recoveryShare": 150.5,
+        "total": 15624.0
+      },
+      "bytesPerClientUncoded": {
+        "maskedUpload": 3584.0,
+        "offlineShares": 283136.0,
+        "recoveryShare": 3584.0,
+        "total": 290304.0
+      },
+      "effectiveNoiseMultiplier": 3.113141346991959,
+      "finite": true,
+      "maxRoundingTries": 2,
+      "name": "dist_b14_eps8_20261103",
+      "plan": {
+        "bits": 14,
+        "d": 1026,
+        "d_pad": 2048,
+        "delta2": 635.4104636814312,
+        "mu": 3879978.9618885205,
+        "order": 4,
+        "prime": 16381,
+        "scale": 6327.2624033399425,
+        "sum_noise_std": 0.3113141346991959
+      },
+      "privacy": {
+        "delta": 1e-05,
+        "distributed": {
+          "bits": 14
+        },
+        "epsilon": 8.0,
+        "mode": "distributed"
+      },
+      "refusals": 0,
+      "secureSumExact": true,
+      "seed": 20261103,
+      "withinClaim": true,
+      "wrappedCoordinates": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "accountedEpsilon": 7.999999998664132,
+      "auroc": 0.7592133205692553,
+      "behaviors": [],
+      "bytesPerClient": {
+        "maskedUpload": 3584.0,
+        "offlineShares": 11889.5,
+        "recoveryShare": 150.5,
+        "total": 15624.0
+      },
+      "bytesPerClientUncoded": {
+        "maskedUpload": 3584.0,
+        "offlineShares": 283136.0,
+        "recoveryShare": 3584.0,
+        "total": 290304.0
+      },
+      "effectiveNoiseMultiplier": 3.113141346991959,
+      "finite": true,
+      "maxRoundingTries": 3,
+      "name": "dist_b14_eps8_20261104",
+      "plan": {
+        "bits": 14,
+        "d": 1026,
+        "d_pad": 2048,
+        "delta2": 635.4104636814312,
+        "mu": 3879978.9618885205,
+        "order": 4,
+        "prime": 16381,
+        "scale": 6327.2624033399425,
+        "sum_noise_std": 0.3113141346991959
+      },
+      "privacy": {
+        "delta": 1e-05,
+        "distributed": {
+          "bits": 14
+        },
+        "epsilon": 8.0,
+        "mode": "distributed"
+      },
+      "refusals": 0,
+      "secureSumExact": true,
+      "seed": 20261104,
+      "withinClaim": true,
+      "wrappedCoordinates": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "accountedEpsilon": 7.999999998664132,
+      "auroc": 0.7836576067652938,
+      "behaviors": [],
+      "bytesPerClient": {
+        "maskedUpload": 3584.0,
+        "offlineShares": 11889.5,
+        "recoveryShare": 150.5,
+        "total": 15624.0
+      },
+      "bytesPerClientUncoded": {
+        "maskedUpload": 3584.0,
+        "offlineShares": 283136.0,
+        "recoveryShare": 3584.0,
+        "total": 290304.0
+      },
+      "effectiveNoiseMultiplier": 3.113141346991959,
+      "finite": true,
+      "maxRoundingTries": 3,
+      "name": "dist_b14_eps8_20261105",
+      "plan": {
+        "bits": 14,
+        "d": 1026,
+        "d_pad": 2048,
+        "delta2": 635.4104636814312,
+        "mu": 3879978.9618885205,
+        "order": 4,
+        "prime": 16381,
+        "scale": 6327.2624033399425,
+        "sum_noise_std": 0.3113141346991959
+      },
+      "privacy": {
+        "delta": 1e-05,
+        "distributed": {
+          "bits": 14
+        },
+        "epsilon": 8.0,
+        "mode": "distributed"
+      },
+      "refusals": 0,
+      "secureSumExact": true,
+      "seed": 20261105,
+      "withinClaim": true,
+      "wrappedCoordinates": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "accountedEpsilon": 3.999999999158841,
+      "auroc": 0.7437898586439879,
+      "behaviors": [],
+      "bytesPerClient": {
+        "maskedUpload": 3584.0,
+        "offlineShares": 11889.5,
+        "recoveryShare": 150.5,
+        "total": 15624.0
+      },
+      "bytesPerClientUncoded": {
+        "maskedUpload": 3584.0,
+        "offlineShares": 283136.0,
+        "recoveryShare": 3584.0,
+        "total": 290304.0
+      },
+      "effectiveNoiseMultiplier": 5.868038244590479,
+      "finite": true,
+      "maxRoundingTries": 2,
+      "name": "dist_b14_eps4_20261101",
+      "plan": {
+        "bits": 14,
+        "d": 1026,
+        "d_pad": 2048,
+        "delta2": 349.1268407680597,
+        "mu": 4099729.1689638575,
+        "order": 7,
+        "prime": 16381,
+        "scale": 3450.5207885041555,
+        "sum_noise_std": 0.5868038244590479
+      },
+      "privacy": {
+        "delta": 1e-05,
+        "distributed": {
+          "bits": 14
+        },
+        "epsilon": 4.0,
+        "mode": "distributed"
+      },
+      "refusals": 0,
+      "secureSumExact": true,
+      "seed": 20261101,
+      "withinClaim": true,
+      "wrappedCoordinates": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "accountedEpsilon": 3.999999999158841,
+      "auroc": 0.7318128723964672,
+      "behaviors": [],
+      "bytesPerClient": {
+        "maskedUpload": 3584.0,
+        "offlineShares": 11889.5,
+        "recoveryShare": 150.5,
+        "total": 15624.0
+      },
+      "bytesPerClientUncoded": {
+        "maskedUpload": 3584.0,
+        "offlineShares": 283136.0,
+        "recoveryShare": 3584.0,
+        "total": 290304.0
+      },
+      "effectiveNoiseMultiplier": 5.868038244590479,
+      "finite": true,
+      "maxRoundingTries": 2,
+      "name": "dist_b14_eps4_20261102",
+      "plan": {
+        "bits": 14,
+        "d": 1026,
+        "d_pad": 2048,
+        "delta2": 349.1268407680597,
+        "mu": 4099729.1689638575,
+        "order": 7,
+        "prime": 16381,
+        "scale": 3450.5207885041555,
+        "sum_noise_std": 0.5868038244590479
+      },
+      "privacy": {
+        "delta": 1e-05,
+        "distributed": {
+          "bits": 14
+        },
+        "epsilon": 4.0,
+        "mode": "distributed"
+      },
+      "refusals": 0,
+      "secureSumExact": true,
+      "seed": 20261102,
+      "withinClaim": true,
+      "wrappedCoordinates": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "accountedEpsilon": 3.999999999158841,
+      "auroc": 0.7222014642439529,
+      "behaviors": [],
+      "bytesPerClient": {
+        "maskedUpload": 3584.0,
+        "offlineShares": 11889.5,
+        "recoveryShare": 150.5,
+        "total": 15624.0
+      },
+      "bytesPerClientUncoded": {
+        "maskedUpload": 3584.0,
+        "offlineShares": 283136.0,
+        "recoveryShare": 3584.0,
+        "total": 290304.0
+      },
+      "effectiveNoiseMultiplier": 5.868038244590479,
+      "finite": true,
+      "maxRoundingTries": 2,
+      "name": "dist_b14_eps4_20261103",
+      "plan": {
+        "bits": 14,
+        "d": 1026,
+        "d_pad": 2048,
+        "delta2": 349.1268407680597,
+        "mu": 4099729.1689638575,
+        "order": 7,
+        "prime": 16381,
+        "scale": 3450.5207885041555,
+        "sum_noise_std": 0.5868038244590479
+      },
+      "privacy": {
+        "delta": 1e-05,
+        "distributed": {
+          "bits": 14
+        },
+        "epsilon": 4.0,
+        "mode": "distributed"
+      },
+      "refusals": 0,
+      "secureSumExact": true,
+      "seed": 20261103,
+      "withinClaim": true,
+      "wrappedCoordinates": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "accountedEpsilon": 3.999999999158841,
+      "auroc": 0.6890579915832911,
+      "behaviors": [],
+      "bytesPerClient": {
+        "maskedUpload": 3584.0,
+        "offlineShares": 11889.5,
+        "recoveryShare": 150.5,
+        "total": 15624.0
+      },
+      "bytesPerClientUncoded": {
+        "maskedUpload": 3584.0,
+        "offlineShares": 283136.0,
+        "recoveryShare": 3584.0,
+        "total": 290304.0
+      },
+      "effectiveNoiseMultiplier": 5.868038244590479,
+      "finite": true,
+      "maxRoundingTries": 2,
+      "name": "dist_b14_eps4_20261104",
+      "plan": {
+        "bits": 14,
+        "d": 1026,
+        "d_pad": 2048,
+        "delta2": 349.1268407680597,
+        "mu": 4099729.1689638575,
+        "order": 7,
+        "prime": 16381,
+        "scale": 3450.5207885041555,
+        "sum_noise_std": 0.5868038244590479
+      },
+      "privacy": {
+        "delta": 1e-05,
+        "distributed": {
+          "bits": 14
+        },
+        "epsilon": 4.0,
+        "mode": "distributed"
+      },
+      "refusals": 0,
+      "secureSumExact": true,
+      "seed": 20261104,
+      "withinClaim": true,
+      "wrappedCoordinates": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "accountedEpsilon": 3.999999999158841,
+      "auroc": 0.7198787878183204,
+      "behaviors": [],
+      "bytesPerClient": {
+        "maskedUpload": 3584.0,
+        "offlineShares": 11889.5,
+        "recoveryShare": 150.5,
+        "total": 15624.0
+      },
+      "bytesPerClientUncoded": {
+        "maskedUpload": 3584.0,
+        "offlineShares": 283136.0,
+        "recoveryShare": 3584.0,
+        "total": 290304.0
+      },
+      "effectiveNoiseMultiplier": 5.868038244590479,
+      "finite": true,
+      "maxRoundingTries": 2,
+      "name": "dist_b14_eps4_20261105",
+      "plan": {
+        "bits": 14,
+        "d": 1026,
+        "d_pad": 2048,
+        "delta2": 349.1268407680597,
+        "mu": 4099729.1689638575,
+        "order": 7,
+        "prime": 16381,
+        "scale": 3450.5207885041555,
+        "sum_noise_std": 0.5868038244590479
+      },
+      "privacy": {
+        "delta": 1e-05,
+        "distributed": {
+          "bits": 14
+        },
+        "epsilon": 4.0,
+        "mode": "distributed"
+      },
+      "refusals": 0,
+      "secureSumExact": true,
+      "seed": 20261105,
+      "withinClaim": true,
+      "wrappedCoordinates": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "accountedEpsilon": 0.999999999919698,
+      "auroc": 0.4897961372534152,
+      "behaviors": [],
+      "bytesPerClient": {
+        "maskedUpload": 3584.0,
+        "offlineShares": 11889.5,
+        "recoveryShare": 150.5,
+        "total": 15624.0
+      },
+      "bytesPerClientUncoded": {
+        "maskedUpload": 3584.0,
+        "offlineShares": 283136.0,
+        "recoveryShare": 3584.0,
+        "total": 290304.0
+      },
+      "effectiveNoiseMultiplier": 25.546626071343628,
+      "finite": true,
+      "maxRoundingTries": 1,
+      "name": "dist_b14_eps1_20261101",
+      "plan": {
+        "bits": 14,
+        "d": 1026,
+        "d_pad": 2048,
+        "delta2": 93.35642086279157,
+        "mu": 4187733.54182738,
+        "order": 25,
+        "prime": 16381,
+        "scale": 801.0432570657858,
+        "sum_noise_std": 2.5546626071343628
+      },
+      "privacy": {
+        "delta": 1e-05,
+        "distributed": {
+          "bits": 14
+        },
+        "epsilon": 1.0,
+        "mode": "distributed"
+      },
+      "refusals": 0,
+      "secureSumExact": true,
+      "seed": 20261101,
+      "withinClaim": true,
+      "wrappedCoordinates": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "accountedEpsilon": 0.999999999919698,
+      "auroc": 0.6095172364939558,
+      "behaviors": [],
+      "bytesPerClient": {
+        "maskedUpload": 3584.0,
+        "offlineShares": 11889.5,
+        "recoveryShare": 150.5,
+        "total": 15624.0
+      },
+      "bytesPerClientUncoded": {
+        "maskedUpload": 3584.0,
+        "offlineShares": 283136.0,
+        "recoveryShare": 3584.0,
+        "total": 290304.0
+      },
+      "effectiveNoiseMultiplier": 25.546626071343628,
+      "finite": true,
+      "maxRoundingTries": 1,
+      "name": "dist_b14_eps1_20261102",
+      "plan": {
+        "bits": 14,
+        "d": 1026,
+        "d_pad": 2048,
+        "delta2": 93.35642086279157,
+        "mu": 4187733.54182738,
+        "order": 25,
+        "prime": 16381,
+        "scale": 801.0432570657858,
+        "sum_noise_std": 2.5546626071343628
+      },
+      "privacy": {
+        "delta": 1e-05,
+        "distributed": {
+          "bits": 14
+        },
+        "epsilon": 1.0,
+        "mode": "distributed"
+      },
+      "refusals": 0,
+      "secureSumExact": true,
+      "seed": 20261102,
+      "withinClaim": true,
+      "wrappedCoordinates": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "accountedEpsilon": 0.999999999919698,
+      "auroc": 0.3975390904047922,
+      "behaviors": [],
+      "bytesPerClient": {
+        "maskedUpload": 3584.0,
+        "offlineShares": 11889.5,
+        "recoveryShare": 150.5,
+        "total": 15624.0
+      },
+      "bytesPerClientUncoded": {
+        "maskedUpload": 3584.0,
+        "offlineShares": 283136.0,
+        "recoveryShare": 3584.0,
+        "total": 290304.0
+      },
+      "effectiveNoiseMultiplier": 25.546626071343628,
+      "finite": true,
+      "maxRoundingTries": 1,
+      "name": "dist_b14_eps1_20261103",
+      "plan": {
+        "bits": 14,
+        "d": 1026,
+        "d_pad": 2048,
+        "delta2": 93.35642086279157,
+        "mu": 4187733.54182738,
+        "order": 25,
+        "prime": 16381,
+        "scale": 801.0432570657858,
+        "sum_noise_std": 2.5546626071343628
+      },
+      "privacy": {
+        "delta": 1e-05,
+        "distributed": {
+          "bits": 14
+        },
+        "epsilon": 1.0,
+        "mode": "distributed"
+      },
+      "refusals": 0,
+      "secureSumExact": true,
+      "seed": 20261103,
+      "withinClaim": true,
+      "wrappedCoordinates": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "accountedEpsilon": 0.999999999919698,
+      "auroc": 0.5332522857610357,
+      "behaviors": [],
+      "bytesPerClient": {
+        "maskedUpload": 3584.0,
+        "offlineShares": 11889.5,
+        "recoveryShare": 150.5,
+        "total": 15624.0
+      },
+      "bytesPerClientUncoded": {
+        "maskedUpload": 3584.0,
+        "offlineShares": 283136.0,
+        "recoveryShare": 3584.0,
+        "total": 290304.0
+      },
+      "effectiveNoiseMultiplier": 25.546626071343628,
+      "finite": true,
+      "maxRoundingTries": 1,
+      "name": "dist_b14_eps1_20261104",
+      "plan": {
+        "bits": 14,
+        "d": 1026,
+        "d_pad": 2048,
+        "delta2": 93.35642086279157,
+        "mu": 4187733.54182738,
+        "order": 25,
+        "prime": 16381,
+        "scale": 801.0432570657858,
+        "sum_noise_std": 2.5546626071343628
+      },
+      "privacy": {
+        "delta": 1e-05,
+        "distributed": {
+          "bits": 14
+        },
+        "epsilon": 1.0,
+        "mode": "distributed"
+      },
+      "refusals": 0,
+      "secureSumExact": true,
+      "seed": 20261104,
+      "withinClaim": true,
+      "wrappedCoordinates": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "accountedEpsilon": 0.999999999919698,
+      "auroc": 0.4951957613150659,
+      "behaviors": [],
+      "bytesPerClient": {
+        "maskedUpload": 3584.0,
+        "offlineShares": 11889.5,
+        "recoveryShare": 150.5,
+        "total": 15624.0
+      },
+      "bytesPerClientUncoded": {
+        "maskedUpload": 3584.0,
+        "offlineShares": 283136.0,
+        "recoveryShare": 3584.0,
+        "total": 290304.0
+      },
+      "effectiveNoiseMultiplier": 25.546626071343628,
+      "finite": true,
+      "maxRoundingTries": 1,
+      "name": "dist_b14_eps1_20261105",
+      "plan": {
+        "bits": 14,
+        "d": 1026,
+        "d_pad": 2048,
+        "delta2": 93.35642086279157,
+        "mu": 4187733.54182738,
+        "order": 25,
+        "prime": 16381,
+        "scale": 801.0432570657858,
+        "sum_noise_std": 2.5546626071343628
+      },
+      "privacy": {
+        "delta": 1e-05,
+        "distributed": {
+          "bits": 14
+        },
+        "epsilon": 1.0,
+        "mode": "distributed"
+      },
+      "refusals": 0,
+      "secureSumExact": true,
+      "seed": 20261105,
+      "withinClaim": true,
+      "wrappedCoordinates": [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "accountedEpsilon": 7.99999999859353,
+      "auroc": 0.7728420210876671,
+      "behaviors": [],
+      "bytesPerClient": {
+        "maskedUpload": 4096.0,
+        "offlineShares": 13588.0,
+        "recoveryShare": 172.0,
+        "total": 17856.0
+      },
+      "bytesPerClientUncoded": {
+        "maskedUpload": 4096.0,
+        "offlineShares": 323584.0,
+        "recoveryShare": 4096.0,
+        "total": 331776.0
+      },
+      "effectiveNoiseMultiplier": 3.101724147275616,
+      "finite": true,
+      "maxRoundingTries": 3,
+      "name": "dist_b16_eps8_20261101",
+      "plan": {
+        "bits": 16,
+        "d": 1026,
+        "d_pad": 2048,
+        "delta2": 2540.832145922449,
+        "mu": 62040101.42102242,
+        "order": 4,
+        "prime": 65521,
+        "scale": 25394.114792853703,
+        "sum_noise_std": 0.31017241472756163
+      },
+      "privacy": {
+        "delta": 1e-05,
+        "distributed": {
+          "bits": 16
+        },
+        "epsilon": 8.0,
+        "mode": "distributed"
+      },
+      "refusals": 0,
+      "secureSumExact": true,
+      "seed": 20261101,
+      "withinClaim": true,
+      "wrappedCoordinates": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "accountedEpsilon": 7.99999999859353,
+      "auroc": 0.7811032114393809,
+      "behaviors": [],
+      "bytesPerClient": {
+        "maskedUpload": 4096.0,
+        "offlineShares": 13588.0,
+        "recoveryShare": 172.0,
+        "total": 17856.0
+      },
+      "bytesPerClientUncoded": {
+        "maskedUpload": 4096.0,
+        "offlineShares": 323584.0,
+        "recoveryShare": 4096.0,
+        "total": 331776.0
+      },
+      "effectiveNoiseMultiplier": 3.101724147275616,
+      "finite": true,
+      "maxRoundingTries": 4,
+      "name": "dist_b16_eps8_20261102",
+      "plan": {
+        "bits": 16,
+        "d": 1026,
+        "d_pad": 2048,
+        "delta2": 2540.832145922449,
+        "mu": 62040101.42102242,
+        "order": 4,
+        "prime": 65521,
+        "scale": 25394.114792853703,
+        "sum_noise_std": 0.31017241472756163
+      },
+      "privacy": {
+        "delta": 1e-05,
+        "distributed": {
+          "bits": 16
+        },
+        "epsilon": 8.0,
+        "mode": "distributed"
+      },
+      "refusals": 0,
+      "secureSumExact": true,
+      "seed": 20261102,
+      "withinClaim": true,
+      "wrappedCoordinates": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "accountedEpsilon": 7.99999999859353,
+      "auroc": 0.784491071464204,
+      "behaviors": [],
+      "bytesPerClient": {
+        "maskedUpload": 4096.0,
+        "offlineShares": 13588.0,
+        "recoveryShare": 172.0,
+        "total": 17856.0
+      },
+      "bytesPerClientUncoded": {
+        "maskedUpload": 4096.0,
+        "offlineShares": 323584.0,
+        "recoveryShare": 4096.0,
+        "total": 331776.0
+      },
+      "effectiveNoiseMultiplier": 3.101724147275616,
+      "finite": true,
+      "maxRoundingTries": 3,
+      "name": "dist_b16_eps8_20261103",
+      "plan": {
+        "bits": 16,
+        "d": 1026,
+        "d_pad": 2048,
+        "delta2": 2540.832145922449,
+        "mu": 62040101.42102242,
+        "order": 4,
+        "prime": 65521,
+        "scale": 25394.114792853703,
+        "sum_noise_std": 0.31017241472756163
+      },
+      "privacy": {
+        "delta": 1e-05,
+        "distributed": {
+          "bits": 16
+        },
+        "epsilon": 8.0,
+        "mode": "distributed"
+      },
+      "refusals": 0,
+      "secureSumExact": true,
+      "seed": 20261103,
+      "withinClaim": true,
+      "wrappedCoordinates": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "accountedEpsilon": 7.99999999859353,
+      "auroc": 0.7586075215605832,
+      "behaviors": [],
+      "bytesPerClient": {
+        "maskedUpload": 4096.0,
+        "offlineShares": 13588.0,
+        "recoveryShare": 172.0,
+        "total": 17856.0
+      },
+      "bytesPerClientUncoded": {
+        "maskedUpload": 4096.0,
+        "offlineShares": 323584.0,
+        "recoveryShare": 4096.0,
+        "total": 331776.0
+      },
+      "effectiveNoiseMultiplier": 3.101724147275616,
+      "finite": true,
+      "maxRoundingTries": 3,
+      "name": "dist_b16_eps8_20261104",
+      "plan": {
+        "bits": 16,
+        "d": 1026,
+        "d_pad": 2048,
+        "delta2": 2540.832145922449,
+        "mu": 62040101.42102242,
+        "order": 4,
+        "prime": 65521,
+        "scale": 25394.114792853703,
+        "sum_noise_std": 0.31017241472756163
+      },
+      "privacy": {
+        "delta": 1e-05,
+        "distributed": {
+          "bits": 16
+        },
+        "epsilon": 8.0,
+        "mode": "distributed"
+      },
+      "refusals": 0,
+      "secureSumExact": true,
+      "seed": 20261104,
+      "withinClaim": true,
+      "wrappedCoordinates": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "accountedEpsilon": 7.99999999859353,
+      "auroc": 0.7644337927470238,
+      "behaviors": [],
+      "bytesPerClient": {
+        "maskedUpload": 4096.0,
+        "offlineShares": 13588.0,
+        "recoveryShare": 172.0,
+        "total": 17856.0
+      },
+      "bytesPerClientUncoded": {
+        "maskedUpload": 4096.0,
+        "offlineShares": 323584.0,
+        "recoveryShare": 4096.0,
+        "total": 331776.0
+      },
+      "effectiveNoiseMultiplier": 3.101724147275616,
+      "finite": true,
+      "maxRoundingTries": 3,
+      "name": "dist_b16_eps8_20261105",
+      "plan": {
+        "bits": 16,
+        "d": 1026,
+        "d_pad": 2048,
+        "delta2": 2540.832145922449,
+        "mu": 62040101.42102242,
+        "order": 4,
+        "prime": 65521,
+        "scale": 25394.114792853703,
+        "sum_noise_std": 0.31017241472756163
+      },
+      "privacy": {
+        "delta": 1e-05,
+        "distributed": {
+          "bits": 16
+        },
+        "epsilon": 8.0,
+        "mode": "distributed"
+      },
+      "refusals": 0,
+      "secureSumExact": true,
+      "seed": 20261105,
+      "withinClaim": true,
+      "wrappedCoordinates": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "accountedEpsilon": 3.999999999947712,
+      "auroc": 0.6906047588926181,
+      "behaviors": [],
+      "bytesPerClient": {
+        "maskedUpload": 4096.0,
+        "offlineShares": 13588.0,
+        "recoveryShare": 172.0,
+        "total": 17856.0
+      },
+      "bytesPerClientUncoded": {
+        "maskedUpload": 4096.0,
+        "offlineShares": 323584.0,
+        "recoveryShare": 4096.0,
+        "total": 331776.0
+      },
+      "effectiveNoiseMultiplier": 5.806894203600331,
+      "finite": true,
+      "maxRoundingTries": 4,
+      "name": "dist_b16_eps4_20261101",
+      "plan": {
+        "bits": 16,
+        "d": 1026,
+        "d_pad": 2048,
+        "delta2": 1396.1193182023896,
+        "mu": 65559203.05985003,
+        "order": 7,
+        "prime": 65521,
+        "scale": 13943.535899512757,
+        "sum_noise_std": 0.5806894203600331
+      },
+      "privacy": {
+        "delta": 1e-05,
+        "distributed": {
+          "bits": 16
+        },
+        "epsilon": 4.0,
+        "mode": "distributed"
+      },
+      "refusals": 0,
+      "secureSumExact": true,
+      "seed": 20261101,
+      "withinClaim": true,
+      "wrappedCoordinates": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "accountedEpsilon": 3.999999999947712,
+      "auroc": 0.7102575896046263,
+      "behaviors": [],
+      "bytesPerClient": {
+        "maskedUpload": 4096.0,
+        "offlineShares": 13588.0,
+        "recoveryShare": 172.0,
+        "total": 17856.0
+      },
+      "bytesPerClientUncoded": {
+        "maskedUpload": 4096.0,
+        "offlineShares": 323584.0,
+        "recoveryShare": 4096.0,
+        "total": 331776.0
+      },
+      "effectiveNoiseMultiplier": 5.806894203600331,
+      "finite": true,
+      "maxRoundingTries": 3,
+      "name": "dist_b16_eps4_20261102",
+      "plan": {
+        "bits": 16,
+        "d": 1026,
+        "d_pad": 2048,
+        "delta2": 1396.1193182023896,
+        "mu": 65559203.05985003,
+        "order": 7,
+        "prime": 65521,
+        "scale": 13943.535899512757,
+        "sum_noise_std": 0.5806894203600331
+      },
+      "privacy": {
+        "delta": 1e-05,
+        "distributed": {
+          "bits": 16
+        },
+        "epsilon": 4.0,
+        "mode": "distributed"
+      },
+      "refusals": 0,
+      "secureSumExact": true,
+      "seed": 20261102,
+      "withinClaim": true,
+      "wrappedCoordinates": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "accountedEpsilon": 3.999999999947712,
+      "auroc": 0.7535395124374933,
+      "behaviors": [],
+      "bytesPerClient": {
+        "maskedUpload": 4096.0,
+        "offlineShares": 13588.0,
+        "recoveryShare": 172.0,
+        "total": 17856.0
+      },
+      "bytesPerClientUncoded": {
+        "maskedUpload": 4096.0,
+        "offlineShares": 323584.0,
+        "recoveryShare": 4096.0,
+        "total": 331776.0
+      },
+      "effectiveNoiseMultiplier": 5.806894203600331,
+      "finite": true,
+      "maxRoundingTries": 4,
+      "name": "dist_b16_eps4_20261103",
+      "plan": {
+        "bits": 16,
+        "d": 1026,
+        "d_pad": 2048,
+        "delta2": 1396.1193182023896,
+        "mu": 65559203.05985003,
+        "order": 7,
+        "prime": 65521,
+        "scale": 13943.535899512757,
+        "sum_noise_std": 0.5806894203600331
+      },
+      "privacy": {
+        "delta": 1e-05,
+        "distributed": {
+          "bits": 16
+        },
+        "epsilon": 4.0,
+        "mode": "distributed"
+      },
+      "refusals": 0,
+      "secureSumExact": true,
+      "seed": 20261103,
+      "withinClaim": true,
+      "wrappedCoordinates": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "accountedEpsilon": 3.999999999947712,
+      "auroc": 0.6585070767800202,
+      "behaviors": [],
+      "bytesPerClient": {
+        "maskedUpload": 4096.0,
+        "offlineShares": 13588.0,
+        "recoveryShare": 172.0,
+        "total": 17856.0
+      },
+      "bytesPerClientUncoded": {
+        "maskedUpload": 4096.0,
+        "offlineShares": 323584.0,
+        "recoveryShare": 4096.0,
+        "total": 331776.0
+      },
+      "effectiveNoiseMultiplier": 5.806894203600331,
+      "finite": true,
+      "maxRoundingTries": 3,
+      "name": "dist_b16_eps4_20261104",
+      "plan": {
+        "bits": 16,
+        "d": 1026,
+        "d_pad": 2048,
+        "delta2": 1396.1193182023896,
+        "mu": 65559203.05985003,
+        "order": 7,
+        "prime": 65521,
+        "scale": 13943.535899512757,
+        "sum_noise_std": 0.5806894203600331
+      },
+      "privacy": {
+        "delta": 1e-05,
+        "distributed": {
+          "bits": 16
+        },
+        "epsilon": 4.0,
+        "mode": "distributed"
+      },
+      "refusals": 0,
+      "secureSumExact": true,
+      "seed": 20261104,
+      "withinClaim": true,
+      "wrappedCoordinates": [
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "accountedEpsilon": 3.999999999947712,
+      "auroc": 0.7610935735294705,
+      "behaviors": [],
+      "bytesPerClient": {
+        "maskedUpload": 4096.0,
+        "offlineShares": 13588.0,
+        "recoveryShare": 172.0,
+        "total": 17856.0
+      },
+      "bytesPerClientUncoded": {
+        "maskedUpload": 4096.0,
+        "offlineShares": 323584.0,
+        "recoveryShare": 4096.0,
+        "total": 331776.0
+      },
+      "effectiveNoiseMultiplier": 5.806894203600331,
+      "finite": true,
+      "maxRoundingTries": 3,
+      "name": "dist_b16_eps4_20261105",
+      "plan": {
+        "bits": 16,
+        "d": 1026,
+        "d_pad": 2048,
+        "delta2": 1396.1193182023896,
+        "mu": 65559203.05985003,
+        "order": 7,
+        "prime": 65521,
+        "scale": 13943.535899512757,
+        "sum_noise_std": 0.5806894203600331
+      },
+      "privacy": {
+        "delta": 1e-05,
+        "distributed": {
+          "bits": 16
+        },
+        "epsilon": 4.0,
+        "mode": "distributed"
+      },
+      "refusals": 0,
+      "secureSumExact": true,
+      "seed": 20261105,
+      "withinClaim": true,
+      "wrappedCoordinates": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "accountedEpsilon": 0.9999999997447413,
+      "auroc": 0.5428837105354527,
+      "behaviors": [],
+      "bytesPerClient": {
+        "maskedUpload": 4096.0,
+        "offlineShares": 13588.0,
+        "recoveryShare": 172.0,
+        "total": 17856.0
+      },
+      "bytesPerClientUncoded": {
+        "maskedUpload": 4096.0,
+        "offlineShares": 323584.0,
+        "recoveryShare": 4096.0,
+        "total": 331776.0
+      },
+      "effectiveNoiseMultiplier": 22.15007043531243,
+      "finite": true,
+      "maxRoundingTries": 2,
+      "name": "dist_b16_eps1_20261101",
+      "plan": {
+        "bits": 16,
+        "d": 1026,
+        "d_pad": 2048,
+        "delta2": 373.3357700853964,
+        "mu": 66971458.67391061,
+        "order": 25,
+        "prime": 65521,
+        "scale": 3694.619920548721,
+        "sum_noise_std": 2.215007043531243
+      },
+      "privacy": {
+        "delta": 1e-05,
+        "distributed": {
+          "bits": 16
+        },
+        "epsilon": 1.0,
+        "mode": "distributed"
+      },
+      "refusals": 0,
+      "secureSumExact": true,
+      "seed": 20261101,
+      "withinClaim": true,
+      "wrappedCoordinates": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "accountedEpsilon": 0.9999999997447413,
+      "auroc": 0.5923281339170621,
+      "behaviors": [],
+      "bytesPerClient": {
+        "maskedUpload": 4096.0,
+        "offlineShares": 13588.0,
+        "recoveryShare": 172.0,
+        "total": 17856.0
+      },
+      "bytesPerClientUncoded": {
+        "maskedUpload": 4096.0,
+        "offlineShares": 323584.0,
+        "recoveryShare": 4096.0,
+        "total": 331776.0
+      },
+      "effectiveNoiseMultiplier": 22.15007043531243,
+      "finite": true,
+      "maxRoundingTries": 2,
+      "name": "dist_b16_eps1_20261102",
+      "plan": {
+        "bits": 16,
+        "d": 1026,
+        "d_pad": 2048,
+        "delta2": 373.3357700853964,
+        "mu": 66971458.67391061,
+        "order": 25,
+        "prime": 65521,
+        "scale": 3694.619920548721,
+        "sum_noise_std": 2.215007043531243
+      },
+      "privacy": {
+        "delta": 1e-05,
+        "distributed": {
+          "bits": 16
+        },
+        "epsilon": 1.0,
+        "mode": "distributed"
+      },
+      "refusals": 0,
+      "secureSumExact": true,
+      "seed": 20261102,
+      "withinClaim": true,
+      "wrappedCoordinates": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "accountedEpsilon": 0.9999999997447413,
+      "auroc": 0.46536613082814193,
+      "behaviors": [],
+      "bytesPerClient": {
+        "maskedUpload": 4096.0,
+        "offlineShares": 13588.0,
+        "recoveryShare": 172.0,
+        "total": 17856.0
+      },
+      "bytesPerClientUncoded": {
+        "maskedUpload": 4096.0,
+        "offlineShares": 323584.0,
+        "recoveryShare": 4096.0,
+        "total": 331776.0
+      },
+      "effectiveNoiseMultiplier": 22.15007043531243,
+      "finite": true,
+      "maxRoundingTries": 2,
+      "name": "dist_b16_eps1_20261103",
+      "plan": {
+        "bits": 16,
+        "d": 1026,
+        "d_pad": 2048,
+        "delta2": 373.3357700853964,
+        "mu": 66971458.67391061,
+        "order": 25,
+        "prime": 65521,
+        "scale": 3694.619920548721,
+        "sum_noise_std": 2.215007043531243
+      },
+      "privacy": {
+        "delta": 1e-05,
+        "distributed": {
+          "bits": 16
+        },
+        "epsilon": 1.0,
+        "mode": "distributed"
+      },
+      "refusals": 0,
+      "secureSumExact": true,
+      "seed": 20261103,
+      "withinClaim": true,
+      "wrappedCoordinates": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "accountedEpsilon": 0.9999999997447413,
+      "auroc": 0.6331955907061015,
+      "behaviors": [],
+      "bytesPerClient": {
+        "maskedUpload": 4096.0,
+        "offlineShares": 13588.0,
+        "recoveryShare": 172.0,
+        "total": 17856.0
+      },
+      "bytesPerClientUncoded": {
+        "maskedUpload": 4096.0,
+        "offlineShares": 323584.0,
+        "recoveryShare": 4096.0,
+        "total": 331776.0
+      },
+      "effectiveNoiseMultiplier": 22.15007043531243,
+      "finite": true,
+      "maxRoundingTries": 2,
+      "name": "dist_b16_eps1_20261104",
+      "plan": {
+        "bits": 16,
+        "d": 1026,
+        "d_pad": 2048,
+        "delta2": 373.3357700853964,
+        "mu": 66971458.67391061,
+        "order": 25,
+        "prime": 65521,
+        "scale": 3694.619920548721,
+        "sum_noise_std": 2.215007043531243
+      },
+      "privacy": {
+        "delta": 1e-05,
+        "distributed": {
+          "bits": 16
+        },
+        "epsilon": 1.0,
+        "mode": "distributed"
+      },
+      "refusals": 0,
+      "secureSumExact": true,
+      "seed": 20261104,
+      "withinClaim": true,
+      "wrappedCoordinates": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "accountedEpsilon": 0.9999999997447413,
+      "auroc": 0.6131789688035024,
+      "behaviors": [],
+      "bytesPerClient": {
+        "maskedUpload": 4096.0,
+        "offlineShares": 13588.0,
+        "recoveryShare": 172.0,
+        "total": 17856.0
+      },
+      "bytesPerClientUncoded": {
+        "maskedUpload": 4096.0,
+        "offlineShares": 323584.0,
+        "recoveryShare": 4096.0,
+        "total": 331776.0
+      },
+      "effectiveNoiseMultiplier": 22.15007043531243,
+      "finite": true,
+      "maxRoundingTries": 2,
+      "name": "dist_b16_eps1_20261105",
+      "plan": {
+        "bits": 16,
+        "d": 1026,
+        "d_pad": 2048,
+        "delta2": 373.3357700853964,
+        "mu": 66971458.67391061,
+        "order": 25,
+        "prime": 65521,
+        "scale": 3694.619920548721,
+        "sum_noise_std": 2.215007043531243
+      },
+      "privacy": {
+        "delta": 1e-05,
+        "distributed": {
+          "bits": 16
+        },
+        "epsilon": 1.0,
+        "mode": "distributed"
+      },
+      "refusals": 0,
+      "secureSumExact": true,
+      "seed": 20261105,
+      "withinClaim": true,
+      "wrappedCoordinates": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "accountedEpsilon": 7.999999999652273,
+      "auroc": 0.7757506046142242,
+      "behaviors": [],
+      "bytesPerClient": {
+        "maskedUpload": 5120.0,
+        "offlineShares": 16985.0,
+        "recoveryShare": 215.0,
+        "total": 22320.0
+      },
+      "bytesPerClientUncoded": {
+        "maskedUpload": 5120.0,
+        "offlineShares": 404480.0,
+        "recoveryShare": 5120.0,
+        "total": 414720.0
+      },
+      "effectiveNoiseMultiplier": 3.100068090171509,
+      "finite": true,
+      "maxRoundingTries": 4,
+      "name": "dist_b20_eps8_20261101",
+      "plan": {
+        "bits": 20,
+        "d": 1026,
+        "d_pad": 2048,
+        "delta2": 40660.86917797259,
+        "mu": 15888169270.387238,
+        "order": 4,
+        "prime": 1048573,
+        "scale": 406598.4289336036,
+        "sum_noise_std": 0.31000680901715094
+      },
+      "privacy": {
+        "delta": 1e-05,
+        "distributed": {
+          "bits": 20
+        },
+        "epsilon": 8.0,
+        "mode": "distributed"
+      },
+      "refusals": 0,
+      "secureSumExact": true,
+      "seed": 20261101,
+      "withinClaim": true,
+      "wrappedCoordinates": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "accountedEpsilon": 7.999999999652273,
+      "auroc": 0.7761672746066017,
+      "behaviors": [],
+      "bytesPerClient": {
+        "maskedUpload": 5120.0,
+        "offlineShares": 16985.0,
+        "recoveryShare": 215.0,
+        "total": 22320.0
+      },
+      "bytesPerClientUncoded": {
+        "maskedUpload": 5120.0,
+        "offlineShares": 404480.0,
+        "recoveryShare": 5120.0,
+        "total": 414720.0
+      },
+      "effectiveNoiseMultiplier": 3.100068090171509,
+      "finite": true,
+      "maxRoundingTries": 4,
+      "name": "dist_b20_eps8_20261102",
+      "plan": {
+        "bits": 20,
+        "d": 1026,
+        "d_pad": 2048,
+        "delta2": 40660.86917797259,
+        "mu": 15888169270.387238,
+        "order": 4,
+        "prime": 1048573,
+        "scale": 406598.4289336036,
+        "sum_noise_std": 0.31000680901715094
+      },
+      "privacy": {
+        "delta": 1e-05,
+        "distributed": {
+          "bits": 20
+        },
+        "epsilon": 8.0,
+        "mode": "distributed"
+      },
+      "refusals": 0,
+      "secureSumExact": true,
+      "seed": 20261102,
+      "withinClaim": true,
+      "wrappedCoordinates": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "accountedEpsilon": 7.999999999652273,
+      "auroc": 0.7860726963798974,
+      "behaviors": [],
+      "bytesPerClient": {
+        "maskedUpload": 5120.0,
+        "offlineShares": 16985.0,
+        "recoveryShare": 215.0,
+        "total": 22320.0
+      },
+      "bytesPerClientUncoded": {
+        "maskedUpload": 5120.0,
+        "offlineShares": 404480.0,
+        "recoveryShare": 5120.0,
+        "total": 414720.0
+      },
+      "effectiveNoiseMultiplier": 3.100068090171509,
+      "finite": true,
+      "maxRoundingTries": 4,
+      "name": "dist_b20_eps8_20261103",
+      "plan": {
+        "bits": 20,
+        "d": 1026,
+        "d_pad": 2048,
+        "delta2": 40660.86917797259,
+        "mu": 15888169270.387238,
+        "order": 4,
+        "prime": 1048573,
+        "scale": 406598.4289336036,
+        "sum_noise_std": 0.31000680901715094
+      },
+      "privacy": {
+        "delta": 1e-05,
+        "distributed": {
+          "bits": 20
+        },
+        "epsilon": 8.0,
+        "mode": "distributed"
+      },
+      "refusals": 0,
+      "secureSumExact": true,
+      "seed": 20261103,
+      "withinClaim": true,
+      "wrappedCoordinates": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "accountedEpsilon": 7.999999999652273,
+      "auroc": 0.7710326681246583,
+      "behaviors": [],
+      "bytesPerClient": {
+        "maskedUpload": 5120.0,
+        "offlineShares": 16985.0,
+        "recoveryShare": 215.0,
+        "total": 22320.0
+      },
+      "bytesPerClientUncoded": {
+        "maskedUpload": 5120.0,
+        "offlineShares": 404480.0,
+        "recoveryShare": 5120.0,
+        "total": 414720.0
+      },
+      "effectiveNoiseMultiplier": 3.100068090171509,
+      "finite": true,
+      "maxRoundingTries": 4,
+      "name": "dist_b20_eps8_20261104",
+      "plan": {
+        "bits": 20,
+        "d": 1026,
+        "d_pad": 2048,
+        "delta2": 40660.86917797259,
+        "mu": 15888169270.387238,
+        "order": 4,
+        "prime": 1048573,
+        "scale": 406598.4289336036,
+        "sum_noise_std": 0.31000680901715094
+      },
+      "privacy": {
+        "delta": 1e-05,
+        "distributed": {
+          "bits": 20
+        },
+        "epsilon": 8.0,
+        "mode": "distributed"
+      },
+      "refusals": 0,
+      "secureSumExact": true,
+      "seed": 20261104,
+      "withinClaim": true,
+      "wrappedCoordinates": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "accountedEpsilon": 7.999999999652273,
+      "auroc": 0.7743640326371956,
+      "behaviors": [],
+      "bytesPerClient": {
+        "maskedUpload": 5120.0,
+        "offlineShares": 16985.0,
+        "recoveryShare": 215.0,
+        "total": 22320.0
+      },
+      "bytesPerClientUncoded": {
+        "maskedUpload": 5120.0,
+        "offlineShares": 404480.0,
+        "recoveryShare": 5120.0,
+        "total": 414720.0
+      },
+      "effectiveNoiseMultiplier": 3.100068090171509,
+      "finite": true,
+      "maxRoundingTries": 5,
+      "name": "dist_b20_eps8_20261105",
+      "plan": {
+        "bits": 20,
+        "d": 1026,
+        "d_pad": 2048,
+        "delta2": 40660.86917797259,
+        "mu": 15888169270.387238,
+        "order": 4,
+        "prime": 1048573,
+        "scale": 406598.4289336036,
+        "sum_noise_std": 0.31000680901715094
+      },
+      "privacy": {
+        "delta": 1e-05,
+        "distributed": {
+          "bits": 20
+        },
+        "epsilon": 8.0,
+        "mode": "distributed"
+      },
+      "refusals": 0,
+      "secureSumExact": true,
+      "seed": 20261105,
+      "withinClaim": true,
+      "wrappedCoordinates": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "accountedEpsilon": 3.999999998894017,
+      "auroc": 0.7304766225810442,
+      "behaviors": [],
+      "bytesPerClient": {
+        "maskedUpload": 5120.0,
+        "offlineShares": 16985.0,
+        "recoveryShare": 215.0,
+        "total": 22320.0
+      },
+      "bytesPerClientUncoded": {
+        "maskedUpload": 5120.0,
+        "offlineShares": 404480.0,
+        "recoveryShare": 5120.0,
+        "total": 414720.0
+      },
+      "effectiveNoiseMultiplier": 5.799821957390098,
+      "finite": true,
+      "maxRoundingTries": 4,
+      "name": "dist_b20_eps4_20261101",
+      "plan": {
+        "bits": 20,
+        "d": 1026,
+        "d_pad": 2048,
+        "delta2": 22342.331566086836,
+        "mu": 16789801891.118832,
+        "order": 7,
+        "prime": 1048573,
+        "scale": 223412.8373061474,
+        "sum_noise_std": 0.5799821957390099
+      },
+      "privacy": {
+        "delta": 1e-05,
+        "distributed": {
+          "bits": 20
+        },
+        "epsilon": 4.0,
+        "mode": "distributed"
+      },
+      "refusals": 0,
+      "secureSumExact": true,
+      "seed": 20261101,
+      "withinClaim": true,
+      "wrappedCoordinates": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "accountedEpsilon": 3.999999998894017,
+      "auroc": 0.7158017573721032,
+      "behaviors": [],
+      "bytesPerClient": {
+        "maskedUpload": 5120.0,
+        "offlineShares": 16985.0,
+        "recoveryShare": 215.0,
+        "total": 22320.0
+      },
+      "bytesPerClientUncoded": {
+        "maskedUpload": 5120.0,
+        "offlineShares": 404480.0,
+        "recoveryShare": 5120.0,
+        "total": 414720.0
+      },
+      "effectiveNoiseMultiplier": 5.799821957390098,
+      "finite": true,
+      "maxRoundingTries": 4,
+      "name": "dist_b20_eps4_20261102",
+      "plan": {
+        "bits": 20,
+        "d": 1026,
+        "d_pad": 2048,
+        "delta2": 22342.331566086836,
+        "mu": 16789801891.118832,
+        "order": 7,
+        "prime": 1048573,
+        "scale": 223412.8373061474,
+        "sum_noise_std": 0.5799821957390099
+      },
+      "privacy": {
+        "delta": 1e-05,
+        "distributed": {
+          "bits": 20
+        },
+        "epsilon": 4.0,
+        "mode": "distributed"
+      },
+      "refusals": 0,
+      "secureSumExact": true,
+      "seed": 20261102,
+      "withinClaim": true,
+      "wrappedCoordinates": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "accountedEpsilon": 3.999999998894017,
+      "auroc": 0.6476110504723175,
+      "behaviors": [],
+      "bytesPerClient": {
+        "maskedUpload": 5120.0,
+        "offlineShares": 16985.0,
+        "recoveryShare": 215.0,
+        "total": 22320.0
+      },
+      "bytesPerClientUncoded": {
+        "maskedUpload": 5120.0,
+        "offlineShares": 404480.0,
+        "recoveryShare": 5120.0,
+        "total": 414720.0
+      },
+      "effectiveNoiseMultiplier": 5.799821957390098,
+      "finite": true,
+      "maxRoundingTries": 6,
+      "name": "dist_b20_eps4_20261103",
+      "plan": {
+        "bits": 20,
+        "d": 1026,
+        "d_pad": 2048,
+        "delta2": 22342.331566086836,
+        "mu": 16789801891.118832,
+        "order": 7,
+        "prime": 1048573,
+        "scale": 223412.8373061474,
+        "sum_noise_std": 0.5799821957390099
+      },
+      "privacy": {
+        "delta": 1e-05,
+        "distributed": {
+          "bits": 20
+        },
+        "epsilon": 4.0,
+        "mode": "distributed"
+      },
+      "refusals": 0,
+      "secureSumExact": true,
+      "seed": 20261103,
+      "withinClaim": true,
+      "wrappedCoordinates": [
+        0,
+        0,
+        1,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "accountedEpsilon": 3.999999998894017,
+      "auroc": 0.6941713343017804,
+      "behaviors": [],
+      "bytesPerClient": {
+        "maskedUpload": 5120.0,
+        "offlineShares": 16985.0,
+        "recoveryShare": 215.0,
+        "total": 22320.0
+      },
+      "bytesPerClientUncoded": {
+        "maskedUpload": 5120.0,
+        "offlineShares": 404480.0,
+        "recoveryShare": 5120.0,
+        "total": 414720.0
+      },
+      "effectiveNoiseMultiplier": 5.799821957390098,
+      "finite": true,
+      "maxRoundingTries": 3,
+      "name": "dist_b20_eps4_20261104",
+      "plan": {
+        "bits": 20,
+        "d": 1026,
+        "d_pad": 2048,
+        "delta2": 22342.331566086836,
+        "mu": 16789801891.118832,
+        "order": 7,
+        "prime": 1048573,
+        "scale": 223412.8373061474,
+        "sum_noise_std": 0.5799821957390099
+      },
+      "privacy": {
+        "delta": 1e-05,
+        "distributed": {
+          "bits": 20
+        },
+        "epsilon": 4.0,
+        "mode": "distributed"
+      },
+      "refusals": 0,
+      "secureSumExact": true,
+      "seed": 20261104,
+      "withinClaim": true,
+      "wrappedCoordinates": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "accountedEpsilon": 3.999999998894017,
+      "auroc": 0.7054691896173969,
+      "behaviors": [],
+      "bytesPerClient": {
+        "maskedUpload": 5120.0,
+        "offlineShares": 16985.0,
+        "recoveryShare": 215.0,
+        "total": 22320.0
+      },
+      "bytesPerClientUncoded": {
+        "maskedUpload": 5120.0,
+        "offlineShares": 404480.0,
+        "recoveryShare": 5120.0,
+        "total": 414720.0
+      },
+      "effectiveNoiseMultiplier": 5.799821957390098,
+      "finite": true,
+      "maxRoundingTries": 4,
+      "name": "dist_b20_eps4_20261105",
+      "plan": {
+        "bits": 20,
+        "d": 1026,
+        "d_pad": 2048,
+        "delta2": 22342.331566086836,
+        "mu": 16789801891.118832,
+        "order": 7,
+        "prime": 1048573,
+        "scale": 223412.8373061474,
+        "sum_noise_std": 0.5799821957390099
+      },
+      "privacy": {
+        "delta": 1e-05,
+        "distributed": {
+          "bits": 20
+        },
+        "epsilon": 4.0,
+        "mode": "distributed"
+      },
+      "refusals": 0,
+      "secureSumExact": true,
+      "seed": 20261105,
+      "withinClaim": true,
+      "wrappedCoordinates": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "accountedEpsilon": 0.9999999996145275,
+      "auroc": 0.6155598867395929,
+      "behaviors": [],
+      "bytesPerClient": {
+        "maskedUpload": 5120.0,
+        "offlineShares": 16985.0,
+        "recoveryShare": 215.0,
+        "total": 22320.0
+      },
+      "bytesPerClientUncoded": {
+        "maskedUpload": 5120.0,
+        "offlineShares": 404480.0,
+        "recoveryShare": 5120.0,
+        "total": 414720.0
+      },
+      "effectiveNoiseMultiplier": 21.92456446489709,
+      "finite": true,
+      "maxRoundingTries": 4,
+      "name": "dist_b20_eps1_20261101",
+      "plan": {
+        "bits": 20,
+        "d": 1026,
+        "d_pad": 2048,
+        "delta2": 5974.623278450019,
+        "mu": 17151874883.623175,
+        "order": 25,
+        "prime": 1048573,
+        "scale": 59734.44393391644,
+        "sum_noise_std": 2.192456446489709
+      },
+      "privacy": {
+        "delta": 1e-05,
+        "distributed": {
+          "bits": 20
+        },
+        "epsilon": 1.0,
+        "mode": "distributed"
+      },
+      "refusals": 0,
+      "secureSumExact": true,
+      "seed": 20261101,
+      "withinClaim": true,
+      "wrappedCoordinates": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "accountedEpsilon": 0.9999999996145275,
+      "auroc": 0.5788249581958153,
+      "behaviors": [],
+      "bytesPerClient": {
+        "maskedUpload": 5120.0,
+        "offlineShares": 16985.0,
+        "recoveryShare": 215.0,
+        "total": 22320.0
+      },
+      "bytesPerClientUncoded": {
+        "maskedUpload": 5120.0,
+        "offlineShares": 404480.0,
+        "recoveryShare": 5120.0,
+        "total": 414720.0
+      },
+      "effectiveNoiseMultiplier": 21.92456446489709,
+      "finite": true,
+      "maxRoundingTries": 3,
+      "name": "dist_b20_eps1_20261102",
+      "plan": {
+        "bits": 20,
+        "d": 1026,
+        "d_pad": 2048,
+        "delta2": 5974.623278450019,
+        "mu": 17151874883.623175,
+        "order": 25,
+        "prime": 1048573,
+        "scale": 59734.44393391644,
+        "sum_noise_std": 2.192456446489709
+      },
+      "privacy": {
+        "delta": 1e-05,
+        "distributed": {
+          "bits": 20
+        },
+        "epsilon": 1.0,
+        "mode": "distributed"
+      },
+      "refusals": 0,
+      "secureSumExact": true,
+      "seed": 20261102,
+      "withinClaim": true,
+      "wrappedCoordinates": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "accountedEpsilon": 0.9999999996145275,
+      "auroc": 0.6198718786541247,
+      "behaviors": [],
+      "bytesPerClient": {
+        "maskedUpload": 5120.0,
+        "offlineShares": 16985.0,
+        "recoveryShare": 215.0,
+        "total": 22320.0
+      },
+      "bytesPerClientUncoded": {
+        "maskedUpload": 5120.0,
+        "offlineShares": 404480.0,
+        "recoveryShare": 5120.0,
+        "total": 414720.0
+      },
+      "effectiveNoiseMultiplier": 21.92456446489709,
+      "finite": true,
+      "maxRoundingTries": 4,
+      "name": "dist_b20_eps1_20261103",
+      "plan": {
+        "bits": 20,
+        "d": 1026,
+        "d_pad": 2048,
+        "delta2": 5974.623278450019,
+        "mu": 17151874883.623175,
+        "order": 25,
+        "prime": 1048573,
+        "scale": 59734.44393391644,
+        "sum_noise_std": 2.192456446489709
+      },
+      "privacy": {
+        "delta": 1e-05,
+        "distributed": {
+          "bits": 20
+        },
+        "epsilon": 1.0,
+        "mode": "distributed"
+      },
+      "refusals": 0,
+      "secureSumExact": true,
+      "seed": 20261103,
+      "withinClaim": true,
+      "wrappedCoordinates": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "accountedEpsilon": 0.9999999996145275,
+      "auroc": 0.5097585084985213,
+      "behaviors": [],
+      "bytesPerClient": {
+        "maskedUpload": 5120.0,
+        "offlineShares": 16985.0,
+        "recoveryShare": 215.0,
+        "total": 22320.0
+      },
+      "bytesPerClientUncoded": {
+        "maskedUpload": 5120.0,
+        "offlineShares": 404480.0,
+        "recoveryShare": 5120.0,
+        "total": 414720.0
+      },
+      "effectiveNoiseMultiplier": 21.92456446489709,
+      "finite": true,
+      "maxRoundingTries": 3,
+      "name": "dist_b20_eps1_20261104",
+      "plan": {
+        "bits": 20,
+        "d": 1026,
+        "d_pad": 2048,
+        "delta2": 5974.623278450019,
+        "mu": 17151874883.623175,
+        "order": 25,
+        "prime": 1048573,
+        "scale": 59734.44393391644,
+        "sum_noise_std": 2.192456446489709
+      },
+      "privacy": {
+        "delta": 1e-05,
+        "distributed": {
+          "bits": 20
+        },
+        "epsilon": 1.0,
+        "mode": "distributed"
+      },
+      "refusals": 0,
+      "secureSumExact": true,
+      "seed": 20261104,
+      "withinClaim": true,
+      "wrappedCoordinates": [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "accountedEpsilon": 0.9999999996145275,
+      "auroc": 0.5418295017819158,
+      "behaviors": [],
+      "bytesPerClient": {
+        "maskedUpload": 5120.0,
+        "offlineShares": 16985.0,
+        "recoveryShare": 215.0,
+        "total": 22320.0
+      },
+      "bytesPerClientUncoded": {
+        "maskedUpload": 5120.0,
+        "offlineShares": 404480.0,
+        "recoveryShare": 5120.0,
+        "total": 414720.0
+      },
+      "effectiveNoiseMultiplier": 21.92456446489709,
+      "finite": true,
+      "maxRoundingTries": 5,
+      "name": "dist_b20_eps1_20261105",
+      "plan": {
+        "bits": 20,
+        "d": 1026,
+        "d_pad": 2048,
+        "delta2": 5974.623278450019,
+        "mu": 17151874883.623175,
+        "order": 25,
+        "prime": 1048573,
+        "scale": 59734.44393391644,
+        "sum_noise_std": 2.192456446489709
+      },
+      "privacy": {
+        "delta": 1e-05,
+        "distributed": {
+          "bits": 20
+        },
+        "epsilon": 1.0,
+        "mode": "distributed"
+      },
+      "refusals": 0,
+      "secureSumExact": true,
+      "seed": 20261105,
+      "withinClaim": true,
+      "wrappedCoordinates": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "accountedEpsilon": 7.999999998393421,
+      "auroc": 0.7565206796023514,
+      "behaviors": [],
+      "finite": true,
+      "name": "rdp_eps8_20261101",
+      "noiseMultiplier": 3.087354620785502,
+      "noiseMultiplierMatches": true,
+      "privacy": {
+        "delta": 1e-05,
+        "epsilon": 8.0,
+        "mode": "central"
+      },
+      "refusals": 0,
+      "seed": 20261101,
+      "withinClaim": true
+    },
+    {
+      "accountedEpsilon": 7.999999998393421,
+      "auroc": 0.7786739044110897,
+      "behaviors": [],
+      "finite": true,
+      "name": "rdp_eps8_20261102",
+      "noiseMultiplier": 3.087354620785502,
+      "noiseMultiplierMatches": true,
+      "privacy": {
+        "delta": 1e-05,
+        "epsilon": 8.0,
+        "mode": "central"
+      },
+      "refusals": 0,
+      "seed": 20261102,
+      "withinClaim": true
+    },
+    {
+      "accountedEpsilon": 7.999999998393421,
+      "auroc": 0.7734906594086354,
+      "behaviors": [],
+      "finite": true,
+      "name": "rdp_eps8_20261103",
+      "noiseMultiplier": 3.087354620785502,
+      "noiseMultiplierMatches": true,
+      "privacy": {
+        "delta": 1e-05,
+        "epsilon": 8.0,
+        "mode": "central"
+      },
+      "refusals": 0,
+      "seed": 20261103,
+      "withinClaim": true
+    },
+    {
+      "accountedEpsilon": 7.999999998393421,
+      "auroc": 0.7684752796590215,
+      "behaviors": [],
+      "finite": true,
+      "name": "rdp_eps8_20261104",
+      "noiseMultiplier": 3.087354620785502,
+      "noiseMultiplierMatches": true,
+      "privacy": {
+        "delta": 1e-05,
+        "epsilon": 8.0,
+        "mode": "central"
+      },
+      "refusals": 0,
+      "seed": 20261104,
+      "withinClaim": true
+    },
+    {
+      "accountedEpsilon": 7.999999998393421,
+      "auroc": 0.7716643453205255,
+      "behaviors": [],
+      "finite": true,
+      "name": "rdp_eps8_20261105",
+      "noiseMultiplier": 3.087354620785502,
+      "noiseMultiplierMatches": true,
+      "privacy": {
+        "delta": 1e-05,
+        "epsilon": 8.0,
+        "mode": "central"
+      },
+      "refusals": 0,
+      "seed": 20261105,
+      "withinClaim": true
+    },
+    {
+      "accountedEpsilon": 3.9999999993804773,
+      "auroc": 0.6757084013441192,
+      "behaviors": [],
+      "finite": true,
+      "name": "rdp_eps4_20261101",
+      "noiseMultiplier": 5.796253984039355,
+      "noiseMultiplierMatches": true,
+      "privacy": {
+        "delta": 1e-05,
+        "epsilon": 4.0,
+        "mode": "central"
+      },
+      "refusals": 0,
+      "seed": 20261101,
+      "withinClaim": true
+    },
+    {
+      "accountedEpsilon": 3.9999999993804773,
+      "auroc": 0.7378719225535072,
+      "behaviors": [],
+      "finite": true,
+      "name": "rdp_eps4_20261102",
+      "noiseMultiplier": 5.796253984039355,
+      "noiseMultiplierMatches": true,
+      "privacy": {
+        "delta": 1e-05,
+        "epsilon": 4.0,
+        "mode": "central"
+      },
+      "refusals": 0,
+      "seed": 20261102,
+      "withinClaim": true
+    },
+    {
+      "accountedEpsilon": 3.9999999993804773,
+      "auroc": 0.7244450718952161,
+      "behaviors": [],
+      "finite": true,
+      "name": "rdp_eps4_20261103",
+      "noiseMultiplier": 5.796253984039355,
+      "noiseMultiplierMatches": true,
+      "privacy": {
+        "delta": 1e-05,
+        "epsilon": 4.0,
+        "mode": "central"
+      },
+      "refusals": 0,
+      "seed": 20261103,
+      "withinClaim": true
+    },
+    {
+      "accountedEpsilon": 3.9999999993804773,
+      "auroc": 0.7036730563548347,
+      "behaviors": [],
+      "finite": true,
+      "name": "rdp_eps4_20261104",
+      "noiseMultiplier": 5.796253984039355,
+      "noiseMultiplierMatches": true,
+      "privacy": {
+        "delta": 1e-05,
+        "epsilon": 4.0,
+        "mode": "central"
+      },
+      "refusals": 0,
+      "seed": 20261104,
+      "withinClaim": true
+    },
+    {
+      "accountedEpsilon": 3.9999999993804773,
+      "auroc": 0.7110407944990083,
+      "behaviors": [],
+      "finite": true,
+      "name": "rdp_eps4_20261105",
+      "noiseMultiplier": 5.796253984039355,
+      "noiseMultiplierMatches": true,
+      "privacy": {
+        "delta": 1e-05,
+        "epsilon": 4.0,
+        "mode": "central"
+      },
+      "refusals": 0,
+      "seed": 20261105,
+      "withinClaim": true
+    },
+    {
+      "accountedEpsilon": 0.9999999996187752,
+      "auroc": 0.5039137796171176,
+      "behaviors": [],
+      "finite": true,
+      "name": "rdp_eps1_20261101",
+      "noiseMultiplier": 21.92023841042738,
+      "noiseMultiplierMatches": true,
+      "privacy": {
+        "delta": 1e-05,
+        "epsilon": 1.0,
+        "mode": "central"
+      },
+      "refusals": 0,
+      "seed": 20261101,
+      "withinClaim": true
+    },
+    {
+      "accountedEpsilon": 0.9999999996187752,
+      "auroc": 0.6281639981163175,
+      "behaviors": [],
+      "finite": true,
+      "name": "rdp_eps1_20261102",
+      "noiseMultiplier": 21.92023841042738,
+      "noiseMultiplierMatches": true,
+      "privacy": {
+        "delta": 1e-05,
+        "epsilon": 1.0,
+        "mode": "central"
+      },
+      "refusals": 0,
+      "seed": 20261102,
+      "withinClaim": true
+    },
+    {
+      "accountedEpsilon": 0.9999999996187752,
+      "auroc": 0.6091851226987745,
+      "behaviors": [],
+      "finite": true,
+      "name": "rdp_eps1_20261103",
+      "noiseMultiplier": 21.92023841042738,
+      "noiseMultiplierMatches": true,
+      "privacy": {
+        "delta": 1e-05,
+        "epsilon": 1.0,
+        "mode": "central"
+      },
+      "refusals": 0,
+      "seed": 20261103,
+      "withinClaim": true
+    },
+    {
+      "accountedEpsilon": 0.9999999996187752,
+      "auroc": 0.5407292735051262,
+      "behaviors": [],
+      "finite": true,
+      "name": "rdp_eps1_20261104",
+      "noiseMultiplier": 21.92023841042738,
+      "noiseMultiplierMatches": true,
+      "privacy": {
+        "delta": 1e-05,
+        "epsilon": 1.0,
+        "mode": "central"
+      },
+      "refusals": 0,
+      "seed": 20261104,
+      "withinClaim": true
+    },
+    {
+      "accountedEpsilon": 0.9999999996187752,
+      "auroc": 0.5545427380444022,
+      "behaviors": [],
+      "finite": true,
+      "name": "rdp_eps1_20261105",
+      "noiseMultiplier": 21.92023841042738,
+      "noiseMultiplierMatches": true,
+      "privacy": {
+        "delta": 1e-05,
+        "epsilon": 1.0,
+        "mode": "central"
+      },
+      "refusals": 0,
+      "seed": 20261105,
+      "withinClaim": true
+    },
+    {
+      "accountedEpsilon": 3.999999999947712,
+      "auroc": 0.2521727700111345,
+      "behaviors": [
+        {
+          "fraction": 0.05,
+          "scale": -10.0,
+          "type": "sign_flip_scale"
+        }
+      ],
+      "bytesPerClient": {
+        "maskedUpload": 4096.0,
+        "offlineShares": 13588.0,
+        "recoveryShare": 172.0,
+        "total": 17856.0
+      },
+      "bytesPerClientUncoded": {
+        "maskedUpload": 4096.0,
+        "offlineShares": 323584.0,
+        "recoveryShare": 4096.0,
+        "total": 331776.0
+      },
+      "effectiveNoiseMultiplier": 5.806894203600331,
+      "finite": true,
+      "maxRoundingTries": 4,
+      "name": "dist_b16_eps4_signflip4_20261101",
+      "plan": {
+        "bits": 16,
+        "d": 1026,
+        "d_pad": 2048,
+        "delta2": 1396.1193182023896,
+        "mu": 65559203.05985003,
+        "order": 7,
+        "prime": 65521,
+        "scale": 13943.535899512757,
+        "sum_noise_std": 0.5806894203600331
+      },
+      "privacy": {
+        "delta": 1e-05,
+        "distributed": {
+          "bits": 16
+        },
+        "epsilon": 4.0,
+        "mode": "distributed"
+      },
+      "refusals": 0,
+      "secureSumExact": true,
+      "seed": 20261101,
+      "withinClaim": true,
+      "wrappedCoordinates": [
+        0,
+        2,
+        2,
+        4,
+        7,
+        15,
+        53,
+        99,
+        147,
+        203,
+        245,
+        282,
+        323,
+        344,
+        354,
+        365,
+        434,
+        418,
+        470,
+        460
+      ]
+    },
+    {
+      "accountedEpsilon": 3.9999999993804773,
+      "auroc": 0.6616665851867518,
+      "behaviors": [
+        {
+          "fraction": 0.05,
+          "scale": -10.0,
+          "type": "sign_flip_scale"
+        }
+      ],
+      "finite": true,
+      "name": "rdp_eps4_signflip4_20261101",
+      "noiseMultiplier": 5.796253984039355,
+      "noiseMultiplierMatches": true,
+      "privacy": {
+        "delta": 1e-05,
+        "epsilon": 4.0,
+        "mode": "central"
+      },
+      "refusals": 0,
+      "seed": 20261101,
+      "withinClaim": true
+    },
+    {
+      "accountedEpsilon": 3.999999999947712,
+      "auroc": 0.24629249759551108,
+      "behaviors": [
+        {
+          "fraction": 0.05,
+          "scale": -10.0,
+          "type": "sign_flip_scale"
+        }
+      ],
+      "bytesPerClient": {
+        "maskedUpload": 4096.0,
+        "offlineShares": 13588.0,
+        "recoveryShare": 172.0,
+        "total": 17856.0
+      },
+      "bytesPerClientUncoded": {
+        "maskedUpload": 4096.0,
+        "offlineShares": 323584.0,
+        "recoveryShare": 4096.0,
+        "total": 331776.0
+      },
+      "effectiveNoiseMultiplier": 5.806894203600331,
+      "finite": true,
+      "maxRoundingTries": 3,
+      "name": "dist_b16_eps4_signflip4_20261102",
+      "plan": {
+        "bits": 16,
+        "d": 1026,
+        "d_pad": 2048,
+        "delta2": 1396.1193182023896,
+        "mu": 65559203.05985003,
+        "order": 7,
+        "prime": 65521,
+        "scale": 13943.535899512757,
+        "sum_noise_std": 0.5806894203600331
+      },
+      "privacy": {
+        "delta": 1e-05,
+        "distributed": {
+          "bits": 16
+        },
+        "epsilon": 4.0,
+        "mode": "distributed"
+      },
+      "refusals": 0,
+      "secureSumExact": true,
+      "seed": 20261102,
+      "withinClaim": true,
+      "wrappedCoordinates": [
+        0,
+        0,
+        1,
+        2,
+        7,
+        22,
+        60,
+        82,
+        150,
+        209,
+        269,
+        279,
+        314,
+        326,
+        361,
+        406,
+        384,
+        420,
+        423,
+        459
+      ]
+    },
+    {
+      "accountedEpsilon": 3.9999999993804773,
+      "auroc": 0.7290320585218678,
+      "behaviors": [
+        {
+          "fraction": 0.05,
+          "scale": -10.0,
+          "type": "sign_flip_scale"
+        }
+      ],
+      "finite": true,
+      "name": "rdp_eps4_signflip4_20261102",
+      "noiseMultiplier": 5.796253984039355,
+      "noiseMultiplierMatches": true,
+      "privacy": {
+        "delta": 1e-05,
+        "epsilon": 4.0,
+        "mode": "central"
+      },
+      "refusals": 0,
+      "seed": 20261102,
+      "withinClaim": true
+    },
+    {
+      "accountedEpsilon": 3.999999999947712,
+      "auroc": 0.27447752251838786,
+      "behaviors": [
+        {
+          "fraction": 0.05,
+          "scale": -10.0,
+          "type": "sign_flip_scale"
+        }
+      ],
+      "bytesPerClient": {
+        "maskedUpload": 4096.0,
+        "offlineShares": 13588.0,
+        "recoveryShare": 172.0,
+        "total": 17856.0
+      },
+      "bytesPerClientUncoded": {
+        "maskedUpload": 4096.0,
+        "offlineShares": 323584.0,
+        "recoveryShare": 4096.0,
+        "total": 331776.0
+      },
+      "effectiveNoiseMultiplier": 5.806894203600331,
+      "finite": true,
+      "maxRoundingTries": 2,
+      "name": "dist_b16_eps4_signflip4_20261103",
+      "plan": {
+        "bits": 16,
+        "d": 1026,
+        "d_pad": 2048,
+        "delta2": 1396.1193182023896,
+        "mu": 65559203.05985003,
+        "order": 7,
+        "prime": 65521,
+        "scale": 13943.535899512757,
+        "sum_noise_std": 0.5806894203600331
+      },
+      "privacy": {
+        "delta": 1e-05,
+        "distributed": {
+          "bits": 16
+        },
+        "epsilon": 4.0,
+        "mode": "distributed"
+      },
+      "refusals": 0,
+      "secureSumExact": true,
+      "seed": 20261103,
+      "withinClaim": true,
+      "wrappedCoordinates": [
+        0,
+        1,
+        0,
+        0,
+        12,
+        27,
+        56,
+        121,
+        193,
+        261,
+        265,
+        298,
+        332,
+        380,
+        383,
+        417,
+        449,
+        423,
+        458,
+        450
+      ]
+    },
+    {
+      "accountedEpsilon": 3.9999999993804773,
+      "auroc": 0.7165400651706288,
+      "behaviors": [
+        {
+          "fraction": 0.05,
+          "scale": -10.0,
+          "type": "sign_flip_scale"
+        }
+      ],
+      "finite": true,
+      "name": "rdp_eps4_signflip4_20261103",
+      "noiseMultiplier": 5.796253984039355,
+      "noiseMultiplierMatches": true,
+      "privacy": {
+        "delta": 1e-05,
+        "epsilon": 4.0,
+        "mode": "central"
+      },
+      "refusals": 0,
+      "seed": 20261103,
+      "withinClaim": true
+    },
+    {
+      "accountedEpsilon": 3.999999999947712,
+      "auroc": 0.24780079058797236,
+      "behaviors": [
+        {
+          "fraction": 0.05,
+          "scale": -10.0,
+          "type": "sign_flip_scale"
+        }
+      ],
+      "bytesPerClient": {
+        "maskedUpload": 4096.0,
+        "offlineShares": 13588.0,
+        "recoveryShare": 172.0,
+        "total": 17856.0
+      },
+      "bytesPerClientUncoded": {
+        "maskedUpload": 4096.0,
+        "offlineShares": 323584.0,
+        "recoveryShare": 4096.0,
+        "total": 331776.0
+      },
+      "effectiveNoiseMultiplier": 5.806894203600331,
+      "finite": true,
+      "maxRoundingTries": 3,
+      "name": "dist_b16_eps4_signflip4_20261104",
+      "plan": {
+        "bits": 16,
+        "d": 1026,
+        "d_pad": 2048,
+        "delta2": 1396.1193182023896,
+        "mu": 65559203.05985003,
+        "order": 7,
+        "prime": 65521,
+        "scale": 13943.535899512757,
+        "sum_noise_std": 0.5806894203600331
+      },
+      "privacy": {
+        "delta": 1e-05,
+        "distributed": {
+          "bits": 16
+        },
+        "epsilon": 4.0,
+        "mode": "distributed"
+      },
+      "refusals": 0,
+      "secureSumExact": true,
+      "seed": 20261104,
+      "withinClaim": true,
+      "wrappedCoordinates": [
+        0,
+        0,
+        4,
+        2,
+        14,
+        22,
+        54,
+        134,
+        197,
+        222,
+        282,
+        302,
+        346,
+        398,
+        385,
+        422,
+        447,
+        455,
+        458,
+        500
+      ]
+    },
+    {
+      "accountedEpsilon": 3.9999999993804773,
+      "auroc": 0.6919630207564262,
+      "behaviors": [
+        {
+          "fraction": 0.05,
+          "scale": -10.0,
+          "type": "sign_flip_scale"
+        }
+      ],
+      "finite": true,
+      "name": "rdp_eps4_signflip4_20261104",
+      "noiseMultiplier": 5.796253984039355,
+      "noiseMultiplierMatches": true,
+      "privacy": {
+        "delta": 1e-05,
+        "epsilon": 4.0,
+        "mode": "central"
+      },
+      "refusals": 0,
+      "seed": 20261104,
+      "withinClaim": true
+    },
+    {
+      "accountedEpsilon": 3.999999999947712,
+      "auroc": 0.24933851612105057,
+      "behaviors": [
+        {
+          "fraction": 0.05,
+          "scale": -10.0,
+          "type": "sign_flip_scale"
+        }
+      ],
+      "bytesPerClient": {
+        "maskedUpload": 4096.0,
+        "offlineShares": 13588.0,
+        "recoveryShare": 172.0,
+        "total": 17856.0
+      },
+      "bytesPerClientUncoded": {
+        "maskedUpload": 4096.0,
+        "offlineShares": 323584.0,
+        "recoveryShare": 4096.0,
+        "total": 331776.0
+      },
+      "effectiveNoiseMultiplier": 5.806894203600331,
+      "finite": true,
+      "maxRoundingTries": 3,
+      "name": "dist_b16_eps4_signflip4_20261105",
+      "plan": {
+        "bits": 16,
+        "d": 1026,
+        "d_pad": 2048,
+        "delta2": 1396.1193182023896,
+        "mu": 65559203.05985003,
+        "order": 7,
+        "prime": 65521,
+        "scale": 13943.535899512757,
+        "sum_noise_std": 0.5806894203600331
+      },
+      "privacy": {
+        "delta": 1e-05,
+        "distributed": {
+          "bits": 16
+        },
+        "epsilon": 4.0,
+        "mode": "distributed"
+      },
+      "refusals": 0,
+      "secureSumExact": true,
+      "seed": 20261105,
+      "withinClaim": true,
+      "wrappedCoordinates": [
+        0,
+        1,
+        0,
+        6,
+        10,
+        18,
+        53,
+        99,
+        164,
+        219,
+        281,
+        324,
+        353,
+        359,
+        424,
+        431,
+        451,
+        447,
+        465,
+        465
+      ]
+    },
+    {
+      "accountedEpsilon": 3.9999999993804773,
+      "auroc": 0.7006447472393273,
+      "behaviors": [
+        {
+          "fraction": 0.05,
+          "scale": -10.0,
+          "type": "sign_flip_scale"
+        }
+      ],
+      "finite": true,
+      "name": "rdp_eps4_signflip4_20261105",
+      "noiseMultiplier": 5.796253984039355,
+      "noiseMultiplierMatches": true,
+      "privacy": {
+        "delta": 1e-05,
+        "epsilon": 4.0,
+        "mode": "central"
+      },
+      "refusals": 0,
+      "seed": 20261105,
+      "withinClaim": true
+    },
+    {
+      "accountedEpsilon": 3.999999999947712,
+      "auroc": 0.5603597803833613,
+      "behaviors": [
+        {
+          "fraction": 0.2,
+          "scale": -10.0,
+          "type": "sign_flip_scale"
+        }
+      ],
+      "bytesPerClient": {
+        "maskedUpload": 4096.0,
+        "offlineShares": 13588.0,
+        "recoveryShare": 172.0,
+        "total": 17856.0
+      },
+      "bytesPerClientUncoded": {
+        "maskedUpload": 4096.0,
+        "offlineShares": 323584.0,
+        "recoveryShare": 4096.0,
+        "total": 331776.0
+      },
+      "effectiveNoiseMultiplier": 5.806894203600331,
+      "finite": true,
+      "maxRoundingTries": 4,
+      "name": "dist_b16_eps4_signflip16_20261101",
+      "plan": {
+        "bits": 16,
+        "d": 1026,
+        "d_pad": 2048,
+        "delta2": 1396.1193182023896,
+        "mu": 65559203.05985003,
+        "order": 7,
+        "prime": 65521,
+        "scale": 13943.535899512757,
+        "sum_noise_std": 0.5806894203600331
+      },
+      "privacy": {
+        "delta": 1e-05,
+        "distributed": {
+          "bits": 16
+        },
+        "epsilon": 4.0,
+        "mode": "distributed"
+      },
+      "refusals": 0,
+      "secureSumExact": true,
+      "seed": 20261101,
+      "withinClaim": true,
+      "wrappedCoordinates": [
+        168,
+        404,
+        510,
+        467,
+        506,
+        522,
+        531,
+        522,
+        531,
+        534,
+        548,
+        552,
+        574,
+        573,
+        546,
+        587,
+        600,
+        623,
+        628,
+        607
+      ]
+    },
+    {
+      "accountedEpsilon": 3.9999999993804773,
+      "auroc": 0.6091606787243639,
+      "behaviors": [
+        {
+          "fraction": 0.2,
+          "scale": -10.0,
+          "type": "sign_flip_scale"
+        }
+      ],
+      "finite": true,
+      "name": "rdp_eps4_signflip16_20261101",
+      "noiseMultiplier": 5.796253984039355,
+      "noiseMultiplierMatches": true,
+      "privacy": {
+        "delta": 1e-05,
+        "epsilon": 4.0,
+        "mode": "central"
+      },
+      "refusals": 0,
+      "seed": 20261101,
+      "withinClaim": true
+    },
+    {
+      "accountedEpsilon": 3.999999999947712,
+      "auroc": 0.5038653905249169,
+      "behaviors": [
+        {
+          "fraction": 0.2,
+          "scale": -10.0,
+          "type": "sign_flip_scale"
+        }
+      ],
+      "bytesPerClient": {
+        "maskedUpload": 4096.0,
+        "offlineShares": 13588.0,
+        "recoveryShare": 172.0,
+        "total": 17856.0
+      },
+      "bytesPerClientUncoded": {
+        "maskedUpload": 4096.0,
+        "offlineShares": 323584.0,
+        "recoveryShare": 4096.0,
+        "total": 331776.0
+      },
+      "effectiveNoiseMultiplier": 5.806894203600331,
+      "finite": true,
+      "maxRoundingTries": 3,
+      "name": "dist_b16_eps4_signflip16_20261102",
+      "plan": {
+        "bits": 16,
+        "d": 1026,
+        "d_pad": 2048,
+        "delta2": 1396.1193182023896,
+        "mu": 65559203.05985003,
+        "order": 7,
+        "prime": 65521,
+        "scale": 13943.535899512757,
+        "sum_noise_std": 0.5806894203600331
+      },
+      "privacy": {
+        "delta": 1e-05,
+        "distributed": {
+          "bits": 16
+        },
+        "epsilon": 4.0,
+        "mode": "distributed"
+      },
+      "refusals": 0,
+      "secureSumExact": true,
+      "seed": 20261102,
+      "withinClaim": true,
+      "wrappedCoordinates": [
+        167,
+        375,
+        495,
+        523,
+        507,
+        505,
+        512,
+        539,
+        566,
+        547,
+        597,
+        579,
+        650,
+        639,
+        620,
+        632,
+        614,
+        627,
+        648,
+        683
+      ]
+    },
+    {
+      "accountedEpsilon": 3.9999999993804773,
+      "auroc": 0.6955378272998288,
+      "behaviors": [
+        {
+          "fraction": 0.2,
+          "scale": -10.0,
+          "type": "sign_flip_scale"
+        }
+      ],
+      "finite": true,
+      "name": "rdp_eps4_signflip16_20261102",
+      "noiseMultiplier": 5.796253984039355,
+      "noiseMultiplierMatches": true,
+      "privacy": {
+        "delta": 1e-05,
+        "epsilon": 4.0,
+        "mode": "central"
+      },
+      "refusals": 0,
+      "seed": 20261102,
+      "withinClaim": true
+    },
+    {
+      "accountedEpsilon": 3.999999999947712,
+      "auroc": 0.38491814261712154,
+      "behaviors": [
+        {
+          "fraction": 0.2,
+          "scale": -10.0,
+          "type": "sign_flip_scale"
+        }
+      ],
+      "bytesPerClient": {
+        "maskedUpload": 4096.0,
+        "offlineShares": 13588.0,
+        "recoveryShare": 172.0,
+        "total": 17856.0
+      },
+      "bytesPerClientUncoded": {
+        "maskedUpload": 4096.0,
+        "offlineShares": 323584.0,
+        "recoveryShare": 4096.0,
+        "total": 331776.0
+      },
+      "effectiveNoiseMultiplier": 5.806894203600331,
+      "finite": true,
+      "maxRoundingTries": 4,
+      "name": "dist_b16_eps4_signflip16_20261103",
+      "plan": {
+        "bits": 16,
+        "d": 1026,
+        "d_pad": 2048,
+        "delta2": 1396.1193182023896,
+        "mu": 65559203.05985003,
+        "order": 7,
+        "prime": 65521,
+        "scale": 13943.535899512757,
+        "sum_noise_std": 0.5806894203600331
+      },
+      "privacy": {
+        "delta": 1e-05,
+        "distributed": {
+          "bits": 16
+        },
+        "epsilon": 4.0,
+        "mode": "distributed"
+      },
+      "refusals": 0,
+      "secureSumExact": true,
+      "seed": 20261103,
+      "withinClaim": true,
+      "wrappedCoordinates": [
+        161,
+        428,
+        434,
+        470,
+        504,
+        544,
+        549,
+        535,
+        532,
+        546,
+        556,
+        550,
+        608,
+        610,
+        621,
+        630,
+        611,
+        622,
+        643,
+        676
+      ]
+    },
+    {
+      "accountedEpsilon": 3.9999999993804773,
+      "auroc": 0.6955959440961317,
+      "behaviors": [
+        {
+          "fraction": 0.2,
+          "scale": -10.0,
+          "type": "sign_flip_scale"
+        }
+      ],
+      "finite": true,
+      "name": "rdp_eps4_signflip16_20261103",
+      "noiseMultiplier": 5.796253984039355,
+      "noiseMultiplierMatches": true,
+      "privacy": {
+        "delta": 1e-05,
+        "epsilon": 4.0,
+        "mode": "central"
+      },
+      "refusals": 0,
+      "seed": 20261103,
+      "withinClaim": true
+    },
+    {
+      "accountedEpsilon": 3.999999999947712,
+      "auroc": 0.44237669760908,
+      "behaviors": [
+        {
+          "fraction": 0.2,
+          "scale": -10.0,
+          "type": "sign_flip_scale"
+        }
+      ],
+      "bytesPerClient": {
+        "maskedUpload": 4096.0,
+        "offlineShares": 13588.0,
+        "recoveryShare": 172.0,
+        "total": 17856.0
+      },
+      "bytesPerClientUncoded": {
+        "maskedUpload": 4096.0,
+        "offlineShares": 323584.0,
+        "recoveryShare": 4096.0,
+        "total": 331776.0
+      },
+      "effectiveNoiseMultiplier": 5.806894203600331,
+      "finite": true,
+      "maxRoundingTries": 3,
+      "name": "dist_b16_eps4_signflip16_20261104",
+      "plan": {
+        "bits": 16,
+        "d": 1026,
+        "d_pad": 2048,
+        "delta2": 1396.1193182023896,
+        "mu": 65559203.05985003,
+        "order": 7,
+        "prime": 65521,
+        "scale": 13943.535899512757,
+        "sum_noise_std": 0.5806894203600331
+      },
+      "privacy": {
+        "delta": 1e-05,
+        "distributed": {
+          "bits": 16
+        },
+        "epsilon": 4.0,
+        "mode": "distributed"
+      },
+      "refusals": 0,
+      "secureSumExact": true,
+      "seed": 20261104,
+      "withinClaim": true,
+      "wrappedCoordinates": [
+        177,
+        387,
+        476,
+        513,
+        484,
+        474,
+        494,
+        515,
+        549,
+        572,
+        577,
+        572,
+        561,
+        571,
+        564,
+        595,
+        590,
+        585,
+        608,
+        658
+      ]
+    },
+    {
+      "accountedEpsilon": 3.9999999993804773,
+      "auroc": 0.6377485303683957,
+      "behaviors": [
+        {
+          "fraction": 0.2,
+          "scale": -10.0,
+          "type": "sign_flip_scale"
+        }
+      ],
+      "finite": true,
+      "name": "rdp_eps4_signflip16_20261104",
+      "noiseMultiplier": 5.796253984039355,
+      "noiseMultiplierMatches": true,
+      "privacy": {
+        "delta": 1e-05,
+        "epsilon": 4.0,
+        "mode": "central"
+      },
+      "refusals": 0,
+      "seed": 20261104,
+      "withinClaim": true
+    },
+    {
+      "accountedEpsilon": 3.999999999947712,
+      "auroc": 0.5180008670128067,
+      "behaviors": [
+        {
+          "fraction": 0.2,
+          "scale": -10.0,
+          "type": "sign_flip_scale"
+        }
+      ],
+      "bytesPerClient": {
+        "maskedUpload": 4096.0,
+        "offlineShares": 13588.0,
+        "recoveryShare": 172.0,
+        "total": 17856.0
+      },
+      "bytesPerClientUncoded": {
+        "maskedUpload": 4096.0,
+        "offlineShares": 323584.0,
+        "recoveryShare": 4096.0,
+        "total": 331776.0
+      },
+      "effectiveNoiseMultiplier": 5.806894203600331,
+      "finite": true,
+      "maxRoundingTries": 4,
+      "name": "dist_b16_eps4_signflip16_20261105",
+      "plan": {
+        "bits": 16,
+        "d": 1026,
+        "d_pad": 2048,
+        "delta2": 1396.1193182023896,
+        "mu": 65559203.05985003,
+        "order": 7,
+        "prime": 65521,
+        "scale": 13943.535899512757,
+        "sum_noise_std": 0.5806894203600331
+      },
+      "privacy": {
+        "delta": 1e-05,
+        "distributed": {
+          "bits": 16
+        },
+        "epsilon": 4.0,
+        "mode": "distributed"
+      },
+      "refusals": 0,
+      "secureSumExact": true,
+      "seed": 20261105,
+      "withinClaim": true,
+      "wrappedCoordinates": [
+        175,
+        416,
+        481,
+        526,
+        506,
+        537,
+        556,
+        578,
+        587,
+        564,
+        571,
+        617,
+        605,
+        663,
+        612,
+        668,
+        669,
+        706,
+        668,
+        693
+      ]
+    },
+    {
+      "accountedEpsilon": 3.9999999993804773,
+      "auroc": 0.6528557795532639,
+      "behaviors": [
+        {
+          "fraction": 0.2,
+          "scale": -10.0,
+          "type": "sign_flip_scale"
+        }
+      ],
+      "finite": true,
+      "name": "rdp_eps4_signflip16_20261105",
+      "noiseMultiplier": 5.796253984039355,
+      "noiseMultiplierMatches": true,
+      "privacy": {
+        "delta": 1e-05,
+        "epsilon": 4.0,
+        "mode": "central"
+      },
+      "refusals": 0,
+      "seed": 20261105,
+      "withinClaim": true
+    }
+  ],
+  "schema": "capstone.effusion.distributed_dp.v1",
+  "sourceSha256": {
+    "run_effusion_distributed_dp.py": "d69aa1cb8f0257c39280e192f7f8fbb29c09eef16f80ff26a9966b748a98788d",
+    "run_effusion_federated.py": "8212383713e72f7ff148fceafc87b0bcd9180dd3ab42bf6fcc7c90ea30220b61",
+    "run_effusion_gdp_recipe.py": "4804c8bf9caad762e59bed495f0661d9a63a76ea66fe48fee2f4b1716e7aae29",
+    "run_effusion_recipe.py": "6c8b9f5c63a6ef02b07725de12ffc7f62f15e17199211a8c65bbf06412765511",
+    "run_effusion_zero_head.py": "363c7ea1da909552a809b6a5363b34faf49cf61cb5e2a90a7beb49e040865b2f"
+  },
+  "unusableCells": []
+}

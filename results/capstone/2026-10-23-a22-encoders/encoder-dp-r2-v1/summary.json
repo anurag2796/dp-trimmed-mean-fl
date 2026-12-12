@@ -1,0 +1,395 @@
+{
+  "contrasts": {
+    "auroc|R2|clean": {
+      "interval95": [
+        0.7954005800815116,
+        0.834560433797927
+      ],
+      "point": 0.8158354800796573
+    },
+    "auroc|R2|eps1": {
+      "interval95": [
+        0.5814554324021697,
+        0.6216727763179019
+      ],
+      "point": 0.6006389355596972
+    },
+    "auroc|R2|eps4": {
+      "interval95": [
+        0.7225752421200542,
+        0.7635801353667802
+      ],
+      "point": 0.743055392041441
+    },
+    "auroc|R2|eps8": {
+      "interval95": [
+        0.7668805434906371,
+        0.807048994723206
+      ],
+      "point": 0.7874888754973601
+    },
+    "dpCostMinusR0dpCost|R2|eps1": {
+      "interval95": [
+        -0.023402197764474258,
+        0.013474974357349474
+      ],
+      "point": -0.005509335103941737
+    },
+    "dpCostMinusR0dpCost|R2|eps4": {
+      "interval95": [
+        -0.011942504448127991,
+        0.006028887374685936
+      ],
+      "point": -0.003268870249388378
+    },
+    "dpCostMinusR0dpCost|R2|eps8": {
+      "interval95": [
+        -0.00564743060413205,
+        0.0037505765999366913
+      ],
+      "point": -0.0011321675719252022
+    },
+    "dpCost|R2|eps1": {
+      "interval95": [
+        0.19753587499921477,
+        0.233078443405387
+      ],
+      "point": 0.21519654451996031
+    },
+    "dpCost|R2|eps4": {
+      "interval95": [
+        0.06437017851950787,
+        0.08188646232732036
+      ],
+      "point": 0.07278008803821641
+    },
+    "dpCost|R2|eps8": {
+      "interval95": [
+        0.024141943769604705,
+        0.032856012477309786
+      ],
+      "point": 0.02834660458229734
+    },
+    "minusR0|R2|clean": {
+      "interval95": [
+        -0.002204898547251484,
+        0.019452402237605273
+      ],
+      "point": 0.008470523061143865
+    },
+    "minusR0|R2|eps1": {
+      "interval95": [
+        -0.004157274506451248,
+        0.031238445489086022
+      ],
+      "point": 0.013979858165085601
+    },
+    "minusR0|R2|eps4": {
+      "interval95": [
+        -0.0006638776285470704,
+        0.024097058012125
+      ],
+      "point": 0.011739393310532243
+    },
+    "minusR0|R2|eps8": {
+      "interval95": [
+        -0.0010975455155298759,
+        0.02116645227184213
+      ],
+      "point": 0.009602690633069066
+    }
+  },
+  "elapsedSeconds": 370.0,
+  "engineSourceSha256": "b756907766c05e9f7c3cb0a726872de1eaba8111b8595d347043a63d760c7f0b",
+  "inputs": {
+    "a17SummarySha256": "54d584fcc0dd92f7ba86d4edb530f433e02c08cb965f7e80208a068f8f3fc225",
+    "encoderGateSha256": "f7bf0f4966a709f13b20fb3096fb8b7b07cdc505d29f329c0684b2bb4846d706",
+    "labelInputs": {
+      "cacheReportSha256": "6c9e6969c6fd762156ef2246323fbdbc5e9cb272c9910a8b1c9b691ab33783fd",
+      "inputManifestSha256": {
+        "train": "12de31ecb189ad0f4589cb940c8713bf53df19e5d5f56edf1241695c0e9e61ab",
+        "validation": "7b043be0e8620c8fd2c35c760898167cc4dc330fb1139edc18a3936718ac4786"
+      },
+      "lockManifestSha256": {
+        "holdout": "e55f703f6038426659261866b2dc067e98cbc0b673a235dde6639f1ff77e6647",
+        "selection": "af8c98bb994fc6c7400496bd0d6e66a96d2ba42b8b6e9728b6e75462bab3770e"
+      },
+      "lockSha256": "083aa7ce95e40af7bdc00d27d396b0ac5954e7f6ebd444200ce97651baccc794"
+    }
+  },
+  "protocol": "effusion-baseline-protocol-v1 amendment A22 (DP follow-up)",
+  "representations": [
+    "R2"
+  ],
+  "runs": [
+    {
+      "auroc": 0.8157880887006979,
+      "epsilon": null,
+      "exactEpsilon": null,
+      "finite": true,
+      "name": "R2_T20_clean_20261101",
+      "noiseToSignalLastRound": null,
+      "r0": "zero_T20_clean_20261101",
+      "refusals": 0,
+      "representation": "R2",
+      "seed": 20261101,
+      "width": 768
+    },
+    {
+      "auroc": 0.816045623431096,
+      "epsilon": null,
+      "exactEpsilon": null,
+      "finite": true,
+      "name": "R2_T20_clean_20261102",
+      "noiseToSignalLastRound": null,
+      "r0": "zero_T20_clean_20261102",
+      "refusals": 0,
+      "representation": "R2",
+      "seed": 20261102,
+      "width": 768
+    },
+    {
+      "auroc": 0.8161811877177508,
+      "epsilon": null,
+      "exactEpsilon": null,
+      "finite": true,
+      "name": "R2_T20_clean_20261103",
+      "noiseToSignalLastRound": null,
+      "r0": "zero_T20_clean_20261103",
+      "refusals": 0,
+      "representation": "R2",
+      "seed": 20261103,
+      "width": 768
+    },
+    {
+      "auroc": 0.8156959249400375,
+      "epsilon": null,
+      "exactEpsilon": null,
+      "finite": true,
+      "name": "R2_T20_clean_20261104",
+      "noiseToSignalLastRound": null,
+      "r0": "zero_T20_clean_20261104",
+      "refusals": 0,
+      "representation": "R2",
+      "seed": 20261104,
+      "width": 768
+    },
+    {
+      "auroc": 0.815466575608705,
+      "epsilon": null,
+      "exactEpsilon": null,
+      "finite": true,
+      "name": "R2_T20_clean_20261105",
+      "noiseToSignalLastRound": null,
+      "r0": "zero_T20_clean_20261105",
+      "refusals": 0,
+      "representation": "R2",
+      "seed": 20261105,
+      "width": 768
+    },
+    {
+      "auroc": 0.7872668344155197,
+      "epsilon": 8.0,
+      "exactEpsilon": 7.999999995343387,
+      "finite": true,
+      "name": "R2_T20_eps8_20261101",
+      "noiseToSignalLastRound": 4.105666814676322,
+      "r0": "zero_T20_eps8_20261101",
+      "refusals": 0,
+      "representation": "R2",
+      "seed": 20261101,
+      "width": 768
+    },
+    {
+      "auroc": 0.7875873497942715,
+      "epsilon": 8.0,
+      "exactEpsilon": 7.999999995343387,
+      "finite": true,
+      "name": "R2_T20_eps8_20261102",
+      "noiseToSignalLastRound": 4.1448164898682105,
+      "r0": "zero_T20_eps8_20261102",
+      "refusals": 0,
+      "representation": "R2",
+      "seed": 20261102,
+      "width": 768
+    },
+    {
+      "auroc": 0.7862756063103368,
+      "epsilon": 8.0,
+      "exactEpsilon": 7.999999995343387,
+      "finite": true,
+      "name": "R2_T20_eps8_20261103",
+      "noiseToSignalLastRound": 4.049947828686544,
+      "r0": "zero_T20_eps8_20261103",
+      "refusals": 0,
+      "representation": "R2",
+      "seed": 20261103,
+      "width": 768
+    },
+    {
+      "auroc": 0.7873099855132039,
+      "epsilon": 8.0,
+      "exactEpsilon": 7.999999995343387,
+      "finite": true,
+      "name": "R2_T20_eps8_20261104",
+      "noiseToSignalLastRound": 4.127275491780308,
+      "r0": "zero_T20_eps8_20261104",
+      "refusals": 0,
+      "representation": "R2",
+      "seed": 20261104,
+      "width": 768
+    },
+    {
+      "auroc": 0.7890046014534686,
+      "epsilon": 8.0,
+      "exactEpsilon": 7.999999995343387,
+      "finite": true,
+      "name": "R2_T20_eps8_20261105",
+      "noiseToSignalLastRound": 4.102021339937818,
+      "r0": "zero_T20_eps8_20261105",
+      "refusals": 0,
+      "representation": "R2",
+      "seed": 20261105,
+      "width": 768
+    },
+    {
+      "auroc": 0.7304652735929251,
+      "epsilon": 4.0,
+      "exactEpsilon": 3.9999999997671694,
+      "finite": true,
+      "name": "R2_T20_eps4_20261101",
+      "noiseToSignalLastRound": 7.068694284145344,
+      "r0": "zero_T20_eps4_20261101",
+      "refusals": 0,
+      "representation": "R2",
+      "seed": 20261101,
+      "width": 768
+    },
+    {
+      "auroc": 0.7513186027624684,
+      "epsilon": 4.0,
+      "exactEpsilon": 3.9999999997671694,
+      "finite": true,
+      "name": "R2_T20_eps4_20261102",
+      "noiseToSignalLastRound": 7.241530404680026,
+      "r0": "zero_T20_eps4_20261102",
+      "refusals": 0,
+      "representation": "R2",
+      "seed": 20261102,
+      "width": 768
+    },
+    {
+      "auroc": 0.7336382511284136,
+      "epsilon": 4.0,
+      "exactEpsilon": 3.9999999997671694,
+      "finite": true,
+      "name": "R2_T20_eps4_20261103",
+      "noiseToSignalLastRound": 6.925381564865528,
+      "r0": "zero_T20_eps4_20261103",
+      "refusals": 0,
+      "representation": "R2",
+      "seed": 20261103,
+      "width": 768
+    },
+    {
+      "auroc": 0.7509487005782745,
+      "epsilon": 4.0,
+      "exactEpsilon": 3.9999999997671694,
+      "finite": true,
+      "name": "R2_T20_eps4_20261104",
+      "noiseToSignalLastRound": 7.1416419143389405,
+      "r0": "zero_T20_eps4_20261104",
+      "refusals": 0,
+      "representation": "R2",
+      "seed": 20261104,
+      "width": 768
+    },
+    {
+      "auroc": 0.7489061321451235,
+      "epsilon": 4.0,
+      "exactEpsilon": 3.9999999997671694,
+      "finite": true,
+      "name": "R2_T20_eps4_20261105",
+      "noiseToSignalLastRound": 7.071775317089778,
+      "r0": "zero_T20_eps4_20261105",
+      "refusals": 0,
+      "representation": "R2",
+      "seed": 20261105,
+      "width": 768
+    },
+    {
+      "auroc": 0.5548661218487227,
+      "epsilon": 1.0,
+      "exactEpsilon": 0.999999999825377,
+      "finite": true,
+      "name": "R2_T20_eps1_20261101",
+      "noiseToSignalLastRound": 20.249834829521838,
+      "r0": "zero_T20_eps1_20261101",
+      "refusals": 0,
+      "representation": "R2",
+      "seed": 20261101,
+      "width": 768
+    },
+    {
+      "auroc": 0.650506539012583,
+      "epsilon": 1.0,
+      "exactEpsilon": 0.999999999825377,
+      "finite": true,
+      "name": "R2_T20_eps1_20261102",
+      "noiseToSignalLastRound": 21.169312580161453,
+      "r0": "zero_T20_eps1_20261102",
+      "refusals": 0,
+      "representation": "R2",
+      "seed": 20261102,
+      "width": 768
+    },
+    {
+      "auroc": 0.5641241524426016,
+      "epsilon": 1.0,
+      "exactEpsilon": 0.999999999825377,
+      "finite": true,
+      "name": "R2_T20_eps1_20261103",
+      "noiseToSignalLastRound": 19.64475170490994,
+      "r0": "zero_T20_eps1_20261103",
+      "refusals": 0,
+      "representation": "R2",
+      "seed": 20261103,
+      "width": 768
+    },
+    {
+      "auroc": 0.6282708781472863,
+      "epsilon": 1.0,
+      "exactEpsilon": 0.999999999825377,
+      "finite": true,
+      "name": "R2_T20_eps1_20261104",
+      "noiseToSignalLastRound": 20.472226714349084,
+      "r0": "zero_T20_eps1_20261104",
+      "refusals": 0,
+      "representation": "R2",
+      "seed": 20261104,
+      "width": 768
+    },
+    {
+      "auroc": 0.605426986347292,
+      "epsilon": 1.0,
+      "exactEpsilon": 0.999999999825377,
+      "finite": true,
+      "name": "R2_T20_eps1_20261105",
+      "noiseToSignalLastRound": 20.56558406233695,
+      "r0": "zero_T20_eps1_20261105",
+      "refusals": 0,
+      "representation": "R2",
+      "seed": 20261105,
+      "width": 768
+    }
+  ],
+  "schema": "capstone.effusion.encoder_dp.v1",
+  "sourceSha256": {
+    "run_effusion_encoder_dp.py": "8cb1342b72e111009ae181efe5fe063caccfb518655a0ba002611f69670fda60",
+    "run_effusion_encoder_gate.py": "908087d689716b2f4a047b9fbe6e752f74862f71a61a56882441b616b54b47a3",
+    "run_effusion_federated.py": "8212383713e72f7ff148fceafc87b0bcd9180dd3ab42bf6fcc7c90ea30220b61",
+    "run_effusion_gdp_recipe.py": "4804c8bf9caad762e59bed495f0661d9a63a76ea66fe48fee2f4b1716e7aae29",
+    "run_effusion_zero_head.py": "363c7ea1da909552a809b6a5363b34faf49cf61cb5e2a90a7beb49e040865b2f"
+  },
+  "unusableCells": []
+}

@@ -1,0 +1,252 @@
+{
+  "experiment": "FedML defense and Central DP composition verification",
+  "target_repository": "FedML-AI/FedML",
+  "pinned_commit": "03e11dfee69a458a9820ec4e05b531a5f935eb2b",
+  "timestamp_utc": "2026-11-16T09:40:43Z",
+  "meta": {
+    "harness": "research/benchmarks/fedml_composition_check.py",
+    "git_root_commit": "REDACTED",
+    "git_root_short": "REDACTED",
+    "git_root_dirty": false,
+    "platform": "macOS-arm64",
+    "python": "3.12.7",
+    "torch": "2.9.1"
+  },
+  "stubs_used": [
+    {
+      "module": "scipy.special",
+      "reason": "Host macOS arm64 Python 3.12 SciPy binary has broken _spropack dynamic library. rdp_analysis.py only imports scipy.special to call special.binom(alpha, i). Stubbed with exact integer math.comb(int(alpha), int(i))."
+    },
+    {
+      "module": "fedml.core.Context",
+      "reason": "Runtime MLOps context container, not used for defense/DP mathematical aggregation."
+    },
+    {
+      "module": "fedml.core.contribution.contribution_assessor_manager",
+      "reason": "Shapley/contribution assessment subsystem, not needed for core aggregation."
+    },
+    {
+      "module": "fedml.core.security.fedml_attacker",
+      "reason": "Attack module singleton; stubbed as inactive (no attack active during defense test)."
+    },
+    {
+      "module": "fedml.core.fhe.fhe_agg",
+      "reason": "Homomorphic encryption module singleton; stubbed as inactive (fhe_enabled=False)."
+    }
+  ],
+  "implementation_findings": {
+    "defense_module": "fedml.core.security.defense.coordinate_wise_trimmed_mean_defense",
+    "utils_module": "fedml.core.security.common.utils",
+    "compute_a_score_quote": "def compute_a_score(local_sample_number):\n    # todo: change to coordinate-wise score\n    return local_sample_number",
+    "trimmed_mean_quote": "def trimmed_mean(model_list, trimmed_num):\n    temp_model_list = []\n    for i in range(0, len(model_list)):\n        local_sample_num, client_grad = model_list[i]\n        temp_model_list.append(\n            (\n                local_sample_num,\n                client_grad,\n                compute_a_score(local_sample_num),\n            )\n        )\n    temp_model_list.sort(key=lambda grad: grad[2])  # sort by coordinate-wise scores\n    temp_model_list = temp_model_list[trimmed_num: len(model_list) - trimmed_num]\n    model_list = [(t[0], t[1]) for t in temp_model_list]\n    return model_list",
+    "trimming_nature": "Per-client trimming based on client sample count local_sample_num (index-based when sample counts are equal), NOT per-coordinate trimming.",
+    "documented_dp_guarantee": "not found (no stated epsilon-delta guarantee for defense + DP composition in docs/README)",
+    "documented_default_sensitivity_source": "python/examples/federate/privacy/mqtt_s3_fedavg_cdp_mnist_lr_example/config/fedml_config.yaml: dp_args.sensitivity: 1"
+  },
+  "parameters": {
+    "num_clients": 20,
+    "dim": 10,
+    "clip_norm": 2.0,
+    "beta": 0.2,
+    "k_trimmed": 4,
+    "kept_clients": 12,
+    "claimed_nominal_sensitivity": 0.2,
+    "true_reference_sensitivity": 0.3333333333333333,
+    "sensitivity_inflation_ratio": 1.6666666666666665,
+    "seeds": [
+      42,
+      101,
+      102,
+      103,
+      104,
+      105
+    ],
+    "random_trials_per_seed": 50
+  },
+  "witness_results_target_b_intended_coordinate_wise": {
+    "42": {
+      "falsified": true,
+      "max_observed_distance": 0.3333333432674408,
+      "claimed_sensitivity": 0.2,
+      "breach_factor": 1.666666716337204,
+      "witness_notes": "structured trimming boundary k=4",
+      "iterations_run": 72
+    },
+    "101": {
+      "falsified": true,
+      "max_observed_distance": 0.3333333432674408,
+      "claimed_sensitivity": 0.2,
+      "breach_factor": 1.666666716337204,
+      "witness_notes": "structured trimming boundary k=4",
+      "iterations_run": 72
+    },
+    "102": {
+      "falsified": true,
+      "max_observed_distance": 0.3333333432674408,
+      "claimed_sensitivity": 0.2,
+      "breach_factor": 1.666666716337204,
+      "witness_notes": "structured trimming boundary k=4",
+      "iterations_run": 72
+    },
+    "103": {
+      "falsified": true,
+      "max_observed_distance": 0.3333333432674408,
+      "claimed_sensitivity": 0.2,
+      "breach_factor": 1.666666716337204,
+      "witness_notes": "structured trimming boundary k=4",
+      "iterations_run": 72
+    },
+    "104": {
+      "falsified": true,
+      "max_observed_distance": 0.3333333432674408,
+      "claimed_sensitivity": 0.2,
+      "breach_factor": 1.666666716337204,
+      "witness_notes": "structured trimming boundary k=4",
+      "iterations_run": 72
+    },
+    "105": {
+      "falsified": true,
+      "max_observed_distance": 0.3333333432674408,
+      "claimed_sensitivity": 0.2,
+      "breach_factor": 1.666666716337204,
+      "witness_notes": "structured trimming boundary k=4",
+      "iterations_run": 72
+    }
+  },
+  "witness_results_target_a_verbatim_kept_client": {
+    "42": {
+      "falsified": true,
+      "max_observed_distance": 0.3333333730697632,
+      "claimed_sensitivity": 0.2,
+      "breach_factor": 1.666666865348816,
+      "witness_notes": "structured coordinate spread",
+      "iterations_run": 72
+    },
+    "101": {
+      "falsified": true,
+      "max_observed_distance": 0.3333333730697632,
+      "claimed_sensitivity": 0.2,
+      "breach_factor": 1.666666865348816,
+      "witness_notes": "structured coordinate spread",
+      "iterations_run": 72
+    },
+    "102": {
+      "falsified": true,
+      "max_observed_distance": 0.3333333730697632,
+      "claimed_sensitivity": 0.2,
+      "breach_factor": 1.666666865348816,
+      "witness_notes": "structured coordinate spread",
+      "iterations_run": 72
+    },
+    "103": {
+      "falsified": true,
+      "max_observed_distance": 0.3333333730697632,
+      "claimed_sensitivity": 0.2,
+      "breach_factor": 1.666666865348816,
+      "witness_notes": "structured coordinate spread",
+      "iterations_run": 72
+    },
+    "104": {
+      "falsified": true,
+      "max_observed_distance": 0.3333333730697632,
+      "claimed_sensitivity": 0.2,
+      "breach_factor": 1.666666865348816,
+      "witness_notes": "structured coordinate spread",
+      "iterations_run": 72
+    },
+    "105": {
+      "falsified": true,
+      "max_observed_distance": 0.3333333730697632,
+      "claimed_sensitivity": 0.2,
+      "breach_factor": 1.666666865348816,
+      "witness_notes": "structured coordinate spread",
+      "iterations_run": 72
+    }
+  },
+  "witness_results_target_a_verbatim_raw_client0": {
+    "42": {
+      "falsified": false,
+      "max_observed_distance": 0.0,
+      "claimed_sensitivity": 0.2,
+      "breach_factor": 0.0,
+      "witness_notes": "none",
+      "iterations_run": 72
+    },
+    "101": {
+      "falsified": false,
+      "max_observed_distance": 0.0,
+      "claimed_sensitivity": 0.2,
+      "breach_factor": 0.0,
+      "witness_notes": "none",
+      "iterations_run": 72
+    },
+    "102": {
+      "falsified": false,
+      "max_observed_distance": 0.0,
+      "claimed_sensitivity": 0.2,
+      "breach_factor": 0.0,
+      "witness_notes": "none",
+      "iterations_run": 72
+    },
+    "103": {
+      "falsified": false,
+      "max_observed_distance": 0.0,
+      "claimed_sensitivity": 0.2,
+      "breach_factor": 0.0,
+      "witness_notes": "none",
+      "iterations_run": 72
+    },
+    "104": {
+      "falsified": false,
+      "max_observed_distance": 0.0,
+      "claimed_sensitivity": 0.2,
+      "breach_factor": 0.0,
+      "witness_notes": "none",
+      "iterations_run": 72
+    },
+    "105": {
+      "falsified": false,
+      "max_observed_distance": 0.0,
+      "claimed_sensitivity": 0.2,
+      "breach_factor": 0.0,
+      "witness_notes": "none",
+      "iterations_run": 72
+    }
+  },
+  "accountant_evaluation": {
+    "parameters": {
+      "target_epsilon": 0.5,
+      "delta": 0.0001,
+      "clip_norm": 1.0,
+      "num_clients": 20,
+      "beta": 0.2,
+      "k_trimmed": 4,
+      "kept_clients": 12
+    },
+    "sensitivities": {
+      "fedml_assumed_nominal": 0.1,
+      "true_defense_sensitivity": 0.16666666666666666,
+      "sensitivity_inflation_factor": 1.6666666666666665
+    },
+    "noise_scales": {
+      "sigma_fedml_parameter_space": 0.8687224607797541,
+      "normalized_multiplier_assumed": 8.68722460779754,
+      "effective_multiplier_actual": 5.212334764678525
+    },
+    "accountant_results": {
+      "reported_epsilon": 0.3651406966490198,
+      "reported_optimal_alpha": 31.0,
+      "true_epsilon": 0.6437089191806727,
+      "true_optimal_alpha": 19.0,
+      "epsilon_understatement_factor": 1.7629065318879478,
+      "unnormalized_scale_bug_epsilon": 4.930476298103206,
+      "unnormalized_scale_bug_alpha": 4.4
+    }
+  },
+  "verdict": {
+    "under_noising_confirmed": true,
+    "sensitivity_breach_factor": 1.6666666666666665,
+    "epsilon_understatement_factor": 1.7629065318879478,
+    "summary": "Under-noising confirmed. FedML's defense discards 2k clients without adjusting noise scale or args.sensitivity, resulting in a 1.6667x sensitivity breach over nominal 2C/N. The RDP accountant reports epsilon=0.3651 while the actual effective privacy cost is epsilon=0.6437 (a 1.7629x understatement). Furthermore, FedML's trimmed_mean implementation trims per-client by sample count (compute_a_score returns local_sample_number) rather than coordinate-wise."
+  }
+}

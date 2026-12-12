@@ -1,0 +1,271 @@
+{
+  "experiment": "ComposedStrategy: sensitivity used for noise vs distance between neighbouring noise-free aggregates",
+  "meta": {
+    "harness": "research/benchmarks/probe_composed_strategy_noise_sizing.py",
+    "source_under_test": "REDACTED",
+    "repo_head": "REDACTED",
+    "repo_dirty": false,
+    "torch": "2.9.1",
+    "clip_norm": 1.0,
+    "dimension": 4,
+    "noise_multiplier": 1.0,
+    "randomness": "none (deterministic cohorts)",
+    "fedlearn_module": "fedlearn/server/composed_strategy",
+    "fedlearn_file": "[REDACTED_HOME]/code/[REDACTED_PLATFORM]/framework/src/fedlearn/__init__.py",
+    "timestamp_utc": "2026-11-15T23:32:49Z"
+  },
+  "cases": [
+    {
+      "case": "add_remove_mean_no_fixed_denominator",
+      "what": "mean over the reporting cohort under add/remove adjacency",
+      "constructor_arguments": {
+        "rule": "mean",
+        "adjacency": "add_remove"
+      },
+      "outcome": "refused_by_constructor",
+      "message": "central DP under add_remove adjacency requires fixed_denominator: a mean over the clients that reported moves by 2C/(n+1) when one client is added, twice the C/n the claim assumes"
+    },
+    {
+      "case": "add_remove_trimmed_mean_no_fixed_denominator",
+      "what": "trimmed mean over the reporting cohort under add/remove adjacency",
+      "constructor_arguments": {
+        "rule": "trimmed_mean",
+        "rule_params": {
+          "trim_ratio": 0.2
+        },
+        "adjacency": "add_remove"
+      },
+      "outcome": "refused_by_constructor",
+      "message": "central DP needs a registered sensitivity claim: ('trimmed_mean', 'add_remove') is not in GLOBAL_SENSITIVITY_REGISTRY (admitted: ('mean', 'trimmed_mean', 'centered_clip'))"
+    },
+    {
+      "case": "fixed_denominator_trimmed_mean",
+      "what": "noise sized to C/D while the trimmed mean divides by the clients kept",
+      "constructor_arguments": {
+        "rule": "trimmed_mean",
+        "rule_params": {
+          "trim_ratio": 0.2
+        },
+        "adjacency": "add_remove",
+        "fixed_denominator": 50.0
+      },
+      "outcome": "refused_by_constructor",
+      "message": "central DP needs a registered sensitivity claim: ('trimmed_mean', 'add_remove') is not in GLOBAL_SENSITIVITY_REGISTRY (admitted: ('mean', 'trimmed_mean', 'centered_clip'))"
+    },
+    {
+      "case": "fixed_denominator_centered_clip",
+      "what": "noise sized to tau/D while centred clipping divides by the reporting cohort",
+      "constructor_arguments": {
+        "rule": "centered_clip",
+        "rule_params": {
+          "tau": 0.5,
+          "iterations": 1
+        },
+        "adjacency": "add_remove",
+        "fixed_denominator": 50.0
+      },
+      "outcome": "accepted",
+      "cells": [
+        {
+          "neighbours": "50 reporting, one client at +C added",
+          "outcome": "released",
+          "noise_sized_to": 0.01,
+          "aggregate_moved_by": 0.009999990463256836,
+          "ratio": 0.9999990463256836
+        },
+        {
+          "neighbours": "35 reporting, one client at +C added",
+          "outcome": "released",
+          "noise_sized_to": 0.01,
+          "aggregate_moved_by": 0.009999990463256836,
+          "ratio": 0.9999990463256836
+        },
+        {
+          "neighbours": "50 reporting, mixed-owner neighbour (multi-coordinate newcomer added)",
+          "outcome": "released",
+          "noise_sized_to": 0.01,
+          "aggregate_moved_by": 0.009999999776482582,
+          "ratio": 0.9999999776482582
+        },
+        {
+          "neighbours": "35 reporting, mixed-owner neighbour (multi-coordinate newcomer added)",
+          "outcome": "released",
+          "noise_sized_to": 0.01,
+          "aggregate_moved_by": 0.009999999776482582,
+          "ratio": 0.9999999776482582
+        }
+      ]
+    },
+    {
+      "case": "fixed_denominator_mean_add_remove",
+      "what": "the admitted Poisson path",
+      "constructor_arguments": {
+        "rule": "mean",
+        "adjacency": "add_remove",
+        "fixed_denominator": 50.0
+      },
+      "outcome": "accepted",
+      "cells": [
+        {
+          "neighbours": "35 reporting, one client at +C added",
+          "outcome": "released",
+          "noise_sized_to": 0.02,
+          "aggregate_moved_by": 0.019999980926513672,
+          "ratio": 0.9999990463256836
+        },
+        {
+          "neighbours": "50 reporting, one client at +C added",
+          "outcome": "released",
+          "noise_sized_to": 0.02,
+          "aggregate_moved_by": 0.019999980926513672,
+          "ratio": 0.9999990463256836
+        },
+        {
+          "neighbours": "66 reporting, one client at +C added",
+          "outcome": "released",
+          "noise_sized_to": 0.02,
+          "aggregate_moved_by": 0.020000100135803223,
+          "ratio": 1.0000050067901611
+        },
+        {
+          "neighbours": "50 reporting, mixed-owner neighbour (multi-coordinate newcomer added)",
+          "outcome": "released",
+          "noise_sized_to": 0.02,
+          "aggregate_moved_by": 0.019999999552965164,
+          "ratio": 0.9999999776482582
+        }
+      ]
+    },
+    {
+      "case": "fixed_denominator_mean_add_remove_fractional_d",
+      "what": "the admitted Poisson path with non-integer D=12.5",
+      "constructor_arguments": {
+        "rule": "mean",
+        "adjacency": "add_remove",
+        "fixed_denominator": 12.5
+      },
+      "outcome": "accepted",
+      "cells": [
+        {
+          "neighbours": "10 reporting, one client at +C added",
+          "outcome": "released",
+          "noise_sized_to": 0.08,
+          "aggregate_moved_by": 0.07999998331069946,
+          "ratio": 0.9999997913837433
+        },
+        {
+          "neighbours": "12 reporting, one client at +C added",
+          "outcome": "released",
+          "noise_sized_to": 0.08,
+          "aggregate_moved_by": 0.07999998331069946,
+          "ratio": 0.9999997913837433
+        },
+        {
+          "neighbours": "10 reporting, mixed-owner neighbour (multi-coordinate newcomer added)",
+          "outcome": "released",
+          "noise_sized_to": 0.08,
+          "aggregate_moved_by": 0.07999999821186066,
+          "ratio": 0.9999999776482582
+        }
+      ]
+    },
+    {
+      "case": "public_cohort_larger_than_reporting_cohort",
+      "what": "noise sized to 2C/public_cohort, mean over the 8 that reported",
+      "constructor_arguments": {
+        "rule": "mean",
+        "adjacency": "replace_one",
+        "public_cohort": 100
+      },
+      "outcome": "accepted",
+      "cells": [
+        {
+          "neighbours": "8 reporting, one client moved from +C to -C",
+          "outcome": "round_refused",
+          "message": "round 0: 8 clients reported but public_cohort=100; noise sized to the public cohort would not cover a mean over the clients that reported"
+        }
+      ]
+    },
+    {
+      "case": "public_cohort_equal_to_reporting_cohort",
+      "what": "the admitted use of public_cohort",
+      "constructor_arguments": {
+        "rule": "mean",
+        "adjacency": "replace_one",
+        "public_cohort": 8
+      },
+      "outcome": "accepted",
+      "cells": [
+        {
+          "neighbours": "8 reporting, one client moved from +C to -C",
+          "outcome": "released",
+          "noise_sized_to": 0.25,
+          "aggregate_moved_by": 0.25,
+          "ratio": 1.0
+        },
+        {
+          "neighbours": "8 reporting, mixed-owner neighbour (client 0 moved multi-coordinate)",
+          "outcome": "released",
+          "noise_sized_to": 0.25,
+          "aggregate_moved_by": 0.21650634706020355,
+          "ratio": 0.8660253882408142
+        }
+      ]
+    },
+    {
+      "case": "public_cohort_trimmed_mean",
+      "what": "the admitted robust rule under replace_one adjacency",
+      "constructor_arguments": {
+        "rule": "trimmed_mean",
+        "rule_params": {
+          "trim_ratio": 0.2
+        },
+        "adjacency": "replace_one",
+        "public_cohort": 10
+      },
+      "outcome": "accepted",
+      "cells": [
+        {
+          "neighbours": "10 reporting, trimming boundary (one client moved from +C to -C across window, k=2)",
+          "outcome": "released",
+          "noise_sized_to": 0.3333333333333333,
+          "aggregate_moved_by": 0.3333333432674408,
+          "ratio": 1.0000000298023224
+        },
+        {
+          "neighbours": "10 reporting, mixed-owner neighbour (client 0 moved multi-coordinate)",
+          "outcome": "released",
+          "noise_sized_to": 0.3333333333333333,
+          "aggregate_moved_by": 0.1666666716337204,
+          "ratio": 0.5000000149011612
+        }
+      ]
+    }
+  ],
+  "poisson_empty_cohort": [
+    {
+      "num_clients": 20,
+      "q": 0.05,
+      "expected_cohort": 1.0,
+      "probability_of_empty_cohort": 0.3584859224085419,
+      "empty_cohorts_returned_in_20000_draws": 7181,
+      "mean_cohort_returned": 0.99205
+    },
+    {
+      "num_clients": 100,
+      "q": 0.01,
+      "expected_cohort": 1.0,
+      "probability_of_empty_cohort": 0.3660323412732292,
+      "empty_cohorts_returned_in_20000_draws": 7378,
+      "mean_cohort_returned": 0.99755
+    },
+    {
+      "num_clients": 1000,
+      "q": 0.05,
+      "expected_cohort": 50.0,
+      "probability_of_empty_cohort": 5.2918227477448005e-23,
+      "empty_cohorts_returned_in_20000_draws": 0,
+      "mean_cohort_returned": 50.02245
+    }
+  ]
+}

@@ -1,0 +1,584 @@
+{
+  "c4": {
+    "study": "c4",
+    "sigma_reference": "noise std of the mean at N=160, eps=1 (0.0693)",
+    "configs": [
+      {
+        "n": 80,
+        "eps": 1.0,
+        "file": "results/capstone/2026-11-16-c4-price-map/c4_ipm_n80_eps1.json",
+        "record_sha256": "018872ca24ce2bed9d4d6053c07c66bd277c8863c3491cc172554494f08ecf27",
+        "seeds": 40,
+        "noise_std_mean": 0.13863576045303602,
+        "noise_std_trimmed": 0.23105960075506002,
+        "D_mean": -1.0202974999999985,
+        "D_median": -0.7478999999999978,
+        "D_negative_seeds": 29,
+        "clean_cost": -4.738249999999999,
+        "damage_avoided": 3.7179525000000013,
+        "attacked_below_60": {
+          "Q10": 11,
+          "Q11": 14
+        }
+      },
+      {
+        "n": 80,
+        "eps": 2.0,
+        "file": "results/capstone/2026-11-16-c4-price-map/c4_ipm_n80_eps2.json",
+        "record_sha256": "d7cbdb848d58e342c1d14c4b7fd43f11677eb3b840590b4d8d345052186f5bd3",
+        "seeds": 40,
+        "noise_std_mean": 0.0706906447974626,
+        "noise_std_trimmed": 0.11781774132910434,
+        "D_mean": -1.6613250000000022,
+        "D_median": -1.4956999999999994,
+        "D_negative_seeds": 28,
+        "clean_cost": -2.9967975000000022,
+        "damage_avoided": 1.3354725,
+        "attacked_below_60": {
+          "Q10": 3,
+          "Q11": 6
+        }
+      },
+      {
+        "n": 160,
+        "eps": 1.0,
+        "file": "results/capstone/2026-11-16-c4-price-map/c4_ipm_n160_eps1.json",
+        "record_sha256": "9c4da35aca00466d0c250ee47f9082c7abaeb4f2324ccbcecce1c5beaa238791",
+        "seeds": 40,
+        "noise_std_mean": 0.06931788022651801,
+        "noise_std_trimmed": 0.11552980037753001,
+        "D_mean": -2.3504249999999995,
+        "D_median": -1.2819999999999965,
+        "D_negative_seeds": 24,
+        "clean_cost": -3.274575,
+        "damage_avoided": 0.9241500000000007,
+        "attacked_below_60": {
+          "Q10": 9,
+          "Q11": 12
+        }
+      },
+      {
+        "n": 80,
+        "eps": 4.0,
+        "file": "results/capstone/2026-11-16-c4-price-map/c4_ipm_n80_eps4.json",
+        "record_sha256": "f6653e50a0f64463aee5bd70e6b06721c9def5313383113145c8b57a7399a919",
+        "seeds": 40,
+        "noise_std_mean": 0.03665872897048333,
+        "noise_std_trimmed": 0.06109788161747221,
+        "D_mean": 0.14957000000000065,
+        "D_median": 0.2137000000000029,
+        "D_negative_seeds": 17,
+        "clean_cost": -0.8066299999999995,
+        "damage_avoided": 0.9562000000000002,
+        "attacked_below_60": {
+          "Q10": 0,
+          "Q11": 0
+        }
+      },
+      {
+        "n": 160,
+        "eps": 2.0,
+        "file": "results/capstone/2026-11-16-c4-price-map/c4_ipm_n160_eps2.json",
+        "record_sha256": "34e44710e9b9c1bba6ca309e22be44e3f9adb30b5fca648fa0486c47c343cfde",
+        "seeds": 40,
+        "noise_std_mean": 0.0353453223987313,
+        "noise_std_trimmed": 0.05890887066455217,
+        "D_mean": 0.05875500000000269,
+        "D_median": 0.32050000000000267,
+        "D_negative_seeds": 17,
+        "clean_cost": -0.9188024999999996,
+        "damage_avoided": 0.9775575000000023,
+        "attacked_below_60": {
+          "Q10": 1,
+          "Q11": 0
+        }
+      },
+      {
+        "n": 320,
+        "eps": 1.0,
+        "file": "results/capstone/2026-11-16-c4-price-map/c4_ipm_n320_eps1.json",
+        "record_sha256": "ec04620f7a20a6f55cbc4423ae4e21538261bfaa9591a8c3ce5b1cdaab66f351",
+        "seeds": 40,
+        "noise_std_mean": 0.034658940113259006,
+        "noise_std_trimmed": 0.057764900188765005,
+        "D_mean": -1.2873974999999993,
+        "D_median": 0.0,
+        "D_negative_seeds": 19,
+        "clean_cost": -2.0512875000000017,
+        "damage_avoided": 0.7638900000000023,
+        "attacked_below_60": {
+          "Q10": 2,
+          "Q11": 1
+        }
+      },
+      {
+        "n": 80,
+        "eps": 8.0,
+        "file": "results/capstone/2026-11-16-c4-price-map/c4_ipm_n80_eps8.json",
+        "record_sha256": "f12f1759bbda9e21322e22edf17b598a44d7eacb22235287e35894519358bd91",
+        "seeds": 40,
+        "noise_std_mean": 0.01952614509143232,
+        "noise_std_trimmed": 0.0325435751523872,
+        "D_mean": 0.042740000000001645,
+        "D_median": 0.0,
+        "D_negative_seeds": 18,
+        "clean_cost": -0.4006474999999998,
+        "damage_avoided": 0.4433875000000015,
+        "attacked_below_60": {
+          "Q10": 0,
+          "Q11": 0
+        }
+      },
+      {
+        "n": 160,
+        "eps": 4.0,
+        "file": "results/capstone/2026-11-16-c4-price-map/c4_ipm_n160_eps4.json",
+        "record_sha256": "a10ef91783f3b198f196b7075cede26b92cbda00b142da07819906efd6d6edd9",
+        "seeds": 40,
+        "noise_std_mean": 0.018329364485241664,
+        "noise_std_trimmed": 0.030548940808736106,
+        "D_mean": 0.8226450000000025,
+        "D_median": 0.854699999999994,
+        "D_negative_seeds": 12,
+        "clean_cost": -0.6677374999999998,
+        "damage_avoided": 1.4903825000000022,
+        "attacked_below_60": {
+          "Q10": 0,
+          "Q11": 0
+        }
+      },
+      {
+        "n": 320,
+        "eps": 2.0,
+        "file": "results/capstone/2026-11-16-c4-price-map/c4_ipm_n320_eps2.json",
+        "record_sha256": "b47b84e1a9bfb2c50c8d45ddd89b1696775f51e8d801dd685952fd975bace31f",
+        "seeds": 40,
+        "noise_std_mean": 0.01767266119936565,
+        "noise_std_trimmed": 0.029454435332276086,
+        "D_mean": -0.16559749999999945,
+        "D_median": 0.854699999999994,
+        "D_negative_seeds": 15,
+        "clean_cost": -0.2403850000000002,
+        "damage_avoided": 0.07478750000000076,
+        "attacked_below_60": {
+          "Q10": 0,
+          "Q11": 0
+        }
+      },
+      {
+        "n": 160,
+        "eps": 8.0,
+        "file": "results/capstone/2026-11-16-c4-price-map/c4_ipm_n160_eps8.json",
+        "record_sha256": "8a8513dbe89cc59b2d0fb285199c5612b2e3fd611c2228089812ace340a000f5",
+        "seeds": 40,
+        "noise_std_mean": 0.00976307254571616,
+        "noise_std_trimmed": 0.0162717875761936,
+        "D_mean": 1.127139999999999,
+        "D_median": 0.8547000000000082,
+        "D_negative_seeds": 9,
+        "clean_cost": -0.27777499999999977,
+        "damage_avoided": 1.4049149999999986,
+        "attacked_below_60": {
+          "Q10": 0,
+          "Q11": 0
+        }
+      },
+      {
+        "n": 320,
+        "eps": 4.0,
+        "file": "results/capstone/2026-11-16-c4-price-map/c4_ipm_n320_eps4.json",
+        "record_sha256": "fd22eefedabbed19d90907dd94ea119c8b4f2478959f9cf223c2cd014508b1b0",
+        "seeds": 40,
+        "noise_std_mean": 0.009164682242620832,
+        "noise_std_trimmed": 0.015274470404368053,
+        "D_mean": 1.2553450000000002,
+        "D_median": 1.2820500000000052,
+        "D_negative_seeds": 5,
+        "clean_cost": 0.25107249999999937,
+        "damage_avoided": 1.0042725000000008,
+        "attacked_below_60": {
+          "Q10": 0,
+          "Q11": 0
+        }
+      },
+      {
+        "n": 320,
+        "eps": 8.0,
+        "file": "results/capstone/2026-11-16-c4-price-map/c4_ipm_n320_eps8.json",
+        "record_sha256": "dd1e9e99ca7ae5b706e96043123a3d99e2222cfec0ad7b2c1509e140e7b6dcd2",
+        "seeds": 40,
+        "noise_std_mean": 0.00488153627285808,
+        "noise_std_trimmed": 0.0081358937880968,
+        "D_mean": 1.4957225000000005,
+        "D_median": 1.2820500000000052,
+        "D_negative_seeds": 8,
+        "clean_cost": 0.16559999999999953,
+        "damage_avoided": 1.330122500000001,
+        "attacked_below_60": {
+          "Q10": 0,
+          "Q11": 0
+        }
+      }
+    ],
+    "fits": {
+      "D ~ log2(sigma)": {
+        "coef": [
+          -1.2043993239789081,
+          -0.7530787414141284
+        ],
+        "ci95": [
+          [
+            -1.6332115491981298,
+            -0.7755870987596865
+          ],
+          [
+            -0.9344055017483535,
+            -0.5717519810799034
+          ]
+        ],
+        "r2": 0.10487569258607787
+      },
+      "D ~ log2(sigma) + log2(sigma)^2": {
+        "coef": [
+          -1.1932031744094078,
+          -0.6159602319380572,
+          0.0483536611817877
+        ],
+        "ci95": [
+          [
+            -1.619151613400547,
+            -0.7672547354182686
+          ],
+          [
+            -0.9830528515036357,
+            -0.24886761237247856
+          ],
+          [
+            -0.06288341062991101,
+            0.15959073299348642
+          ]
+        ],
+        "r2": 0.1058419855188032
+      },
+      "D ~ log2(sigma) + log2(sigma)^2 + log2(N/80)": {
+        "coef": [
+          -0.9842942960150363,
+          -0.7792939194717766,
+          0.050128387758434256,
+          -0.4492028782329517
+        ],
+        "ci95": [
+          [
+            -1.3917118053063438,
+            -0.5768767867237287
+          ],
+          [
+            -1.1401502405154982,
+            -0.418437598428055
+          ],
+          [
+            -0.06131395046782746,
+            0.16157072598469596
+          ],
+          [
+            -0.8974501744365838,
+            -0.0009555820293195572
+          ]
+        ],
+        "r2": 0.1145845391248298
+      }
+    },
+    "n_points": 480
+  },
+  "c9": {
+    "study": "c9",
+    "sigma_reference": "noise std of the mean at N=160, eps=1 (0.0693)",
+    "configs": [
+      {
+        "n": 80,
+        "eps": 1.0,
+        "file": "results/capstone/2026-11-18-c9-fixed-volume/c9_fixedvol_ipm_n80_eps1.json",
+        "record_sha256": "5a3a6e3642ad2db1a326dfe343d545d47c1a268158eb5f8b77a40e39e10374e2",
+        "seeds": 40,
+        "noise_std_mean": 0.13863576045303602,
+        "noise_std_trimmed": 0.23105960075506002,
+        "D_mean": -1.0950799999999994,
+        "D_median": -0.6409999999999947,
+        "D_negative_seeds": 24,
+        "clean_cost": -5.614307500000001,
+        "damage_avoided": 4.519227500000002,
+        "attacked_below_60": {
+          "Q10": 23,
+          "Q11": 22
+        }
+      },
+      {
+        "n": 80,
+        "eps": 2.0,
+        "file": "results/capstone/2026-11-18-c9-fixed-volume/c9_fixedvol_ipm_n80_eps2.json",
+        "record_sha256": "6929fce17dd533aa9ff501e93f4de3eac5eabeb0ce4a257f1e306c0105e41ec0",
+        "seeds": 40,
+        "noise_std_mean": 0.0706906447974626,
+        "noise_std_trimmed": 0.11781774132910434,
+        "D_mean": -2.8151675000000007,
+        "D_median": -2.6709499999999977,
+        "D_negative_seeds": 36,
+        "clean_cost": -4.278840000000001,
+        "damage_avoided": 1.4636724999999993,
+        "attacked_below_60": {
+          "Q10": 9,
+          "Q11": 14
+        }
+      },
+      {
+        "n": 160,
+        "eps": 1.0,
+        "file": "results/capstone/2026-11-18-c9-fixed-volume/c9_fixedvol_ipm_n160_eps1.json",
+        "record_sha256": "33987838255c371fe9f8011aaf945a8641358102b601071e77bd5010d88d55ef",
+        "seeds": 40,
+        "noise_std_mean": 0.06931788022651801,
+        "noise_std_trimmed": 0.11552980037753001,
+        "D_mean": -3.279910000000001,
+        "D_median": -2.6710000000000065,
+        "D_negative_seeds": 35,
+        "clean_cost": -2.5854675000000027,
+        "damage_avoided": -0.694442499999998,
+        "attacked_below_60": {
+          "Q10": 2,
+          "Q11": 8
+        }
+      },
+      {
+        "n": 80,
+        "eps": 4.0,
+        "file": "results/capstone/2026-11-18-c9-fixed-volume/c9_fixedvol_ipm_n80_eps4.json",
+        "record_sha256": "c7ae21d2e9e00fcde35770a12ecf977835a25bd776a8530e9b7ed53388ee41b4",
+        "seeds": 40,
+        "noise_std_mean": 0.03665872897048333,
+        "noise_std_trimmed": 0.06109788161747221,
+        "D_mean": -0.8333375000000005,
+        "D_median": -0.427349999999997,
+        "D_negative_seeds": 22,
+        "clean_cost": -1.5865424999999995,
+        "damage_avoided": 0.7532049999999989,
+        "attacked_below_60": {
+          "Q10": 0,
+          "Q11": 0
+        }
+      },
+      {
+        "n": 160,
+        "eps": 2.0,
+        "file": "results/capstone/2026-11-18-c9-fixed-volume/c9_fixedvol_ipm_n160_eps2.json",
+        "record_sha256": "091308475708c1581072de65c834970f71c6035b9db6ce4c635abff6dd2254f4",
+        "seeds": 40,
+        "noise_std_mean": 0.0353453223987313,
+        "noise_std_trimmed": 0.05890887066455217,
+        "D_mean": -1.0630325000000007,
+        "D_median": -0.5341999999999913,
+        "D_negative_seeds": 21,
+        "clean_cost": -1.3888824999999998,
+        "damage_avoided": 0.3258499999999991,
+        "attacked_below_60": {
+          "Q10": 0,
+          "Q11": 0
+        }
+      },
+      {
+        "n": 320,
+        "eps": 1.0,
+        "file": "results/capstone/2026-11-18-c9-fixed-volume/c9_fixedvol_ipm_n320_eps1.json",
+        "record_sha256": "0d292206c89831276443f359c1881d135cbc2a3af4a1cd679602503f5abd6435",
+        "seeds": 40,
+        "noise_std_mean": 0.034658940113259006,
+        "noise_std_trimmed": 0.057764900188765005,
+        "D_mean": -0.30448499999999845,
+        "D_median": 0.5342000000000056,
+        "D_negative_seeds": 18,
+        "clean_cost": -1.3461525000000005,
+        "damage_avoided": 1.0416675000000022,
+        "attacked_below_60": {
+          "Q10": 1,
+          "Q11": 1
+        }
+      },
+      {
+        "n": 80,
+        "eps": 8.0,
+        "file": "results/capstone/2026-11-18-c9-fixed-volume/c9_fixedvol_ipm_n80_eps8.json",
+        "record_sha256": "52f6c1354f54b1aa96731f05e1e5d9baadcc7c912dc91cd37164c5f8227716ec",
+        "seeds": 40,
+        "noise_std_mean": 0.01952614509143232,
+        "noise_std_trimmed": 0.0325435751523872,
+        "D_mean": 0.8493550000000034,
+        "D_median": 0.6410499999999999,
+        "D_negative_seeds": 13,
+        "clean_cost": -0.38461500000000265,
+        "damage_avoided": 1.233970000000006,
+        "attacked_below_60": {
+          "Q10": 0,
+          "Q11": 0
+        }
+      },
+      {
+        "n": 160,
+        "eps": 4.0,
+        "file": "results/capstone/2026-11-18-c9-fixed-volume/c9_fixedvol_ipm_n160_eps4.json",
+        "record_sha256": "8218893feb8b2d9eb1d55ff15d99f3e9c0b8bebbc884c7b2f467c528ca3836c1",
+        "seeds": 40,
+        "noise_std_mean": 0.018329364485241664,
+        "noise_std_trimmed": 0.030548940808736106,
+        "D_mean": 0.9134600000000003,
+        "D_median": 1.068399999999997,
+        "D_negative_seeds": 13,
+        "clean_cost": -0.3739250000000009,
+        "damage_avoided": 1.2873850000000011,
+        "attacked_below_60": {
+          "Q10": 0,
+          "Q11": 0
+        }
+      },
+      {
+        "n": 320,
+        "eps": 2.0,
+        "file": "results/capstone/2026-11-18-c9-fixed-volume/c9_fixedvol_ipm_n320_eps2.json",
+        "record_sha256": "971045438153477241e152cf92f3fbf0d30d4419266c542bd2973fad76eaba2e",
+        "seeds": 40,
+        "noise_std_mean": 0.01767266119936565,
+        "noise_std_trimmed": 0.029454435332276086,
+        "D_mean": 1.2286349999999984,
+        "D_median": 1.282049999999991,
+        "D_negative_seeds": 8,
+        "clean_cost": 0.06943250000000205,
+        "damage_avoided": 1.1592024999999964,
+        "attacked_below_60": {
+          "Q10": 0,
+          "Q11": 0
+        }
+      },
+      {
+        "n": 160,
+        "eps": 8.0,
+        "file": "results/capstone/2026-11-18-c9-fixed-volume/c9_fixedvol_ipm_n160_eps8.json",
+        "record_sha256": "ba07766dd68e68bead7268c87815ad4c6e5680eb67823655eaf468b58e5fe07a",
+        "seeds": 40,
+        "noise_std_mean": 0.00976307254571616,
+        "noise_std_trimmed": 0.0162717875761936,
+        "D_mean": 0.6036349999999974,
+        "D_median": 0.8547000000000011,
+        "D_negative_seeds": 10,
+        "clean_cost": 0.39530500000000013,
+        "damage_avoided": 0.2083299999999973,
+        "attacked_below_60": {
+          "Q10": 0,
+          "Q11": 0
+        }
+      },
+      {
+        "n": 320,
+        "eps": 4.0,
+        "file": "results/capstone/2026-11-18-c9-fixed-volume/c9_fixedvol_ipm_n320_eps4.json",
+        "record_sha256": "12a2dc4e62cd8de23308b5506a90093ac9d2fa74a0cad8e88913f2c40150053b",
+        "seeds": 40,
+        "noise_std_mean": 0.009164682242620832,
+        "noise_std_trimmed": 0.015274470404368053,
+        "D_mean": 1.3568299999999982,
+        "D_median": 1.4957499999999868,
+        "D_negative_seeds": 7,
+        "clean_cost": 0.048082499999998515,
+        "damage_avoided": 1.3087474999999997,
+        "attacked_below_60": {
+          "Q10": 0,
+          "Q11": 0
+        }
+      },
+      {
+        "n": 320,
+        "eps": 8.0,
+        "file": "results/capstone/2026-11-18-c9-fixed-volume/c9_fixedvol_ipm_n320_eps8.json",
+        "record_sha256": "e4ba912b59906e89c7ce7e4d57df7b4cbee39b030eb9d92411c7c8723ee8f9e7",
+        "seeds": 40,
+        "noise_std_mean": 0.00488153627285808,
+        "noise_std_trimmed": 0.0081358937880968,
+        "D_mean": 1.5010524999999995,
+        "D_median": 1.816199999999995,
+        "D_negative_seeds": 9,
+        "clean_cost": 0.048072500000000316,
+        "damage_avoided": 1.452979999999999,
+        "attacked_below_60": {
+          "Q10": 0,
+          "Q11": 0
+        }
+      }
+    ],
+    "fits": {
+      "D ~ log2(sigma)": {
+        "coef": [
+          -1.612132884507399,
+          -0.9563850926208108
+        ],
+        "ci95": [
+          [
+            -2.025272594072543,
+            -1.1989931749422549
+          ],
+          [
+            -1.1400389074252006,
+            -0.772731277816421
+          ]
+        ],
+        "r2": 0.15166266980238885
+      },
+      "D ~ log2(sigma) + log2(sigma)^2": {
+        "coef": [
+          -1.614096408644984,
+          -0.9804322439557311,
+          -0.008480020768011895
+        ],
+        "ci95": [
+          [
+            -2.0295732751235303,
+            -1.1986195421664378
+          ],
+          [
+            -1.4062405320938483,
+            -0.554623955817614
+          ],
+          [
+            -0.13471620923447203,
+            0.11775616769844822
+          ]
+        ],
+        "r2": 0.1516893176995694
+      },
+      "D ~ log2(sigma) + log2(sigma)^2 + log2(N/80)": {
+        "coef": [
+          -1.6165869122133705,
+          -0.978485064234278,
+          -0.008501178140095773,
+          0.005355164317414042
+        ],
+        "ci95": [
+          [
+            -2.0615793954905195,
+            -1.1715944289362215
+          ],
+          [
+            -1.424664909255938,
+            -0.5323052192126179
+          ],
+          [
+            -0.13517817361013776,
+            0.11817581732994623
+          ],
+          [
+            -0.4542673934300497,
+            0.4649777220648778
+          ]
+        ],
+        "r2": 0.15169043178342512
+      }
+    },
+    "n_points": 480
+  }
+}

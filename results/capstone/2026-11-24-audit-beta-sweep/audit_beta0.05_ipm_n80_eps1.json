@@ -1,0 +1,1933 @@
+{
+  "source_config": "benchmarks/configs/audit-beta/audit_beta0.05_ipm_n80_eps1.json",
+  "config_sha256": "f6ded51022215ddb492633a98bf704ffa3452a57fa89f9b7f39b3a16f0686941",
+  "features_sha256": "31ff0447c90a68e59e1c1f5de8ef9d7d25bf7729320cc4f5fb4a9d4071d46dcd",
+  "registration_commit": "rev35",
+  "platform_revision": "rev38",
+  "clients": 80,
+  "trim_ratio": 0.05,
+  "attack": "ipm",
+  "reps": 40,
+  "rows": [
+    {
+      "pair": 0,
+      "cell": "Q00",
+      "attacked": false,
+      "accuracy": 0.805556
+    },
+    {
+      "pair": 0,
+      "cell": "Q00",
+      "attacked": true,
+      "accuracy": 0.805556
+    },
+    {
+      "pair": 0,
+      "cell": "Q01",
+      "attacked": false,
+      "accuracy": 0.807692
+    },
+    {
+      "pair": 0,
+      "cell": "Q01",
+      "attacked": true,
+      "accuracy": 0.807692
+    },
+    {
+      "pair": 0,
+      "cell": "Q10",
+      "attacked": false,
+      "accuracy": 0.673077
+    },
+    {
+      "pair": 0,
+      "cell": "Q10",
+      "attacked": true,
+      "accuracy": 0.65812
+    },
+    {
+      "pair": 0,
+      "cell": "Q11",
+      "attacked": false,
+      "accuracy": 0.65812
+    },
+    {
+      "pair": 0,
+      "cell": "Q11",
+      "attacked": true,
+      "accuracy": 0.653846
+    },
+    {
+      "pair": 1,
+      "cell": "Q00",
+      "attacked": false,
+      "accuracy": 0.809829
+    },
+    {
+      "pair": 1,
+      "cell": "Q00",
+      "attacked": true,
+      "accuracy": 0.818376
+    },
+    {
+      "pair": 1,
+      "cell": "Q01",
+      "attacked": false,
+      "accuracy": 0.809829
+    },
+    {
+      "pair": 1,
+      "cell": "Q01",
+      "attacked": true,
+      "accuracy": 0.816239
+    },
+    {
+      "pair": 1,
+      "cell": "Q10",
+      "attacked": false,
+      "accuracy": 0.784188
+    },
+    {
+      "pair": 1,
+      "cell": "Q10",
+      "attacked": true,
+      "accuracy": 0.764957
+    },
+    {
+      "pair": 1,
+      "cell": "Q11",
+      "attacked": false,
+      "accuracy": 0.777778
+    },
+    {
+      "pair": 1,
+      "cell": "Q11",
+      "attacked": true,
+      "accuracy": 0.762821
+    },
+    {
+      "pair": 2,
+      "cell": "Q00",
+      "attacked": false,
+      "accuracy": 0.811966
+    },
+    {
+      "pair": 2,
+      "cell": "Q00",
+      "attacked": true,
+      "accuracy": 0.792735
+    },
+    {
+      "pair": 2,
+      "cell": "Q01",
+      "attacked": false,
+      "accuracy": 0.807692
+    },
+    {
+      "pair": 2,
+      "cell": "Q01",
+      "attacked": true,
+      "accuracy": 0.82265
+    },
+    {
+      "pair": 2,
+      "cell": "Q10",
+      "attacked": false,
+      "accuracy": 0.726496
+    },
+    {
+      "pair": 2,
+      "cell": "Q10",
+      "attacked": true,
+      "accuracy": 0.685897
+    },
+    {
+      "pair": 2,
+      "cell": "Q11",
+      "attacked": false,
+      "accuracy": 0.713675
+    },
+    {
+      "pair": 2,
+      "cell": "Q11",
+      "attacked": true,
+      "accuracy": 0.675214
+    },
+    {
+      "pair": 3,
+      "cell": "Q00",
+      "attacked": false,
+      "accuracy": 0.792735
+    },
+    {
+      "pair": 3,
+      "cell": "Q00",
+      "attacked": true,
+      "accuracy": 0.797009
+    },
+    {
+      "pair": 3,
+      "cell": "Q01",
+      "attacked": false,
+      "accuracy": 0.790598
+    },
+    {
+      "pair": 3,
+      "cell": "Q01",
+      "attacked": true,
+      "accuracy": 0.790598
+    },
+    {
+      "pair": 3,
+      "cell": "Q10",
+      "attacked": false,
+      "accuracy": 0.811966
+    },
+    {
+      "pair": 3,
+      "cell": "Q10",
+      "attacked": true,
+      "accuracy": 0.809829
+    },
+    {
+      "pair": 3,
+      "cell": "Q11",
+      "attacked": false,
+      "accuracy": 0.811966
+    },
+    {
+      "pair": 3,
+      "cell": "Q11",
+      "attacked": true,
+      "accuracy": 0.799145
+    },
+    {
+      "pair": 4,
+      "cell": "Q00",
+      "attacked": false,
+      "accuracy": 0.788462
+    },
+    {
+      "pair": 4,
+      "cell": "Q00",
+      "attacked": true,
+      "accuracy": 0.797009
+    },
+    {
+      "pair": 4,
+      "cell": "Q01",
+      "attacked": false,
+      "accuracy": 0.794872
+    },
+    {
+      "pair": 4,
+      "cell": "Q01",
+      "attacked": true,
+      "accuracy": 0.790598
+    },
+    {
+      "pair": 4,
+      "cell": "Q10",
+      "attacked": false,
+      "accuracy": 0.818376
+    },
+    {
+      "pair": 4,
+      "cell": "Q10",
+      "attacked": true,
+      "accuracy": 0.814103
+    },
+    {
+      "pair": 4,
+      "cell": "Q11",
+      "attacked": false,
+      "accuracy": 0.820513
+    },
+    {
+      "pair": 4,
+      "cell": "Q11",
+      "attacked": true,
+      "accuracy": 0.811966
+    },
+    {
+      "pair": 5,
+      "cell": "Q00",
+      "attacked": false,
+      "accuracy": 0.777778
+    },
+    {
+      "pair": 5,
+      "cell": "Q00",
+      "attacked": true,
+      "accuracy": 0.782051
+    },
+    {
+      "pair": 5,
+      "cell": "Q01",
+      "attacked": false,
+      "accuracy": 0.790598
+    },
+    {
+      "pair": 5,
+      "cell": "Q01",
+      "attacked": true,
+      "accuracy": 0.782051
+    },
+    {
+      "pair": 5,
+      "cell": "Q10",
+      "attacked": false,
+      "accuracy": 0.82906
+    },
+    {
+      "pair": 5,
+      "cell": "Q10",
+      "attacked": true,
+      "accuracy": 0.805556
+    },
+    {
+      "pair": 5,
+      "cell": "Q11",
+      "attacked": false,
+      "accuracy": 0.824786
+    },
+    {
+      "pair": 5,
+      "cell": "Q11",
+      "attacked": true,
+      "accuracy": 0.799145
+    },
+    {
+      "pair": 6,
+      "cell": "Q00",
+      "attacked": false,
+      "accuracy": 0.788462
+    },
+    {
+      "pair": 6,
+      "cell": "Q00",
+      "attacked": true,
+      "accuracy": 0.784188
+    },
+    {
+      "pair": 6,
+      "cell": "Q01",
+      "attacked": false,
+      "accuracy": 0.790598
+    },
+    {
+      "pair": 6,
+      "cell": "Q01",
+      "attacked": true,
+      "accuracy": 0.801282
+    },
+    {
+      "pair": 6,
+      "cell": "Q10",
+      "attacked": false,
+      "accuracy": 0.673077
+    },
+    {
+      "pair": 6,
+      "cell": "Q10",
+      "attacked": true,
+      "accuracy": 0.514957
+    },
+    {
+      "pair": 6,
+      "cell": "Q11",
+      "attacked": false,
+      "accuracy": 0.645299
+    },
+    {
+      "pair": 6,
+      "cell": "Q11",
+      "attacked": true,
+      "accuracy": 0.510684
+    },
+    {
+      "pair": 7,
+      "cell": "Q00",
+      "attacked": false,
+      "accuracy": 0.816239
+    },
+    {
+      "pair": 7,
+      "cell": "Q00",
+      "attacked": true,
+      "accuracy": 0.811966
+    },
+    {
+      "pair": 7,
+      "cell": "Q01",
+      "attacked": false,
+      "accuracy": 0.824786
+    },
+    {
+      "pair": 7,
+      "cell": "Q01",
+      "attacked": true,
+      "accuracy": 0.807692
+    },
+    {
+      "pair": 7,
+      "cell": "Q10",
+      "attacked": false,
+      "accuracy": 0.767094
+    },
+    {
+      "pair": 7,
+      "cell": "Q10",
+      "attacked": true,
+      "accuracy": 0.728632
+    },
+    {
+      "pair": 7,
+      "cell": "Q11",
+      "attacked": false,
+      "accuracy": 0.75641
+    },
+    {
+      "pair": 7,
+      "cell": "Q11",
+      "attacked": true,
+      "accuracy": 0.713675
+    },
+    {
+      "pair": 8,
+      "cell": "Q00",
+      "attacked": false,
+      "accuracy": 0.811966
+    },
+    {
+      "pair": 8,
+      "cell": "Q00",
+      "attacked": true,
+      "accuracy": 0.797009
+    },
+    {
+      "pair": 8,
+      "cell": "Q01",
+      "attacked": false,
+      "accuracy": 0.803419
+    },
+    {
+      "pair": 8,
+      "cell": "Q01",
+      "attacked": true,
+      "accuracy": 0.790598
+    },
+    {
+      "pair": 8,
+      "cell": "Q10",
+      "attacked": false,
+      "accuracy": 0.707265
+    },
+    {
+      "pair": 8,
+      "cell": "Q10",
+      "attacked": true,
+      "accuracy": 0.641026
+    },
+    {
+      "pair": 8,
+      "cell": "Q11",
+      "attacked": false,
+      "accuracy": 0.681624
+    },
+    {
+      "pair": 8,
+      "cell": "Q11",
+      "attacked": true,
+      "accuracy": 0.634615
+    },
+    {
+      "pair": 9,
+      "cell": "Q00",
+      "attacked": false,
+      "accuracy": 0.807692
+    },
+    {
+      "pair": 9,
+      "cell": "Q00",
+      "attacked": true,
+      "accuracy": 0.797009
+    },
+    {
+      "pair": 9,
+      "cell": "Q01",
+      "attacked": false,
+      "accuracy": 0.799145
+    },
+    {
+      "pair": 9,
+      "cell": "Q01",
+      "attacked": true,
+      "accuracy": 0.784188
+    },
+    {
+      "pair": 9,
+      "cell": "Q10",
+      "attacked": false,
+      "accuracy": 0.715812
+    },
+    {
+      "pair": 9,
+      "cell": "Q10",
+      "attacked": true,
+      "accuracy": 0.66453
+    },
+    {
+      "pair": 9,
+      "cell": "Q11",
+      "attacked": false,
+      "accuracy": 0.715812
+    },
+    {
+      "pair": 9,
+      "cell": "Q11",
+      "attacked": true,
+      "accuracy": 0.662393
+    },
+    {
+      "pair": 10,
+      "cell": "Q00",
+      "attacked": false,
+      "accuracy": 0.811966
+    },
+    {
+      "pair": 10,
+      "cell": "Q00",
+      "attacked": true,
+      "accuracy": 0.816239
+    },
+    {
+      "pair": 10,
+      "cell": "Q01",
+      "attacked": false,
+      "accuracy": 0.811966
+    },
+    {
+      "pair": 10,
+      "cell": "Q01",
+      "attacked": true,
+      "accuracy": 0.816239
+    },
+    {
+      "pair": 10,
+      "cell": "Q10",
+      "attacked": false,
+      "accuracy": 0.801282
+    },
+    {
+      "pair": 10,
+      "cell": "Q10",
+      "attacked": true,
+      "accuracy": 0.752137
+    },
+    {
+      "pair": 10,
+      "cell": "Q11",
+      "attacked": false,
+      "accuracy": 0.779915
+    },
+    {
+      "pair": 10,
+      "cell": "Q11",
+      "attacked": true,
+      "accuracy": 0.75
+    },
+    {
+      "pair": 11,
+      "cell": "Q00",
+      "attacked": false,
+      "accuracy": 0.790598
+    },
+    {
+      "pair": 11,
+      "cell": "Q00",
+      "attacked": true,
+      "accuracy": 0.790598
+    },
+    {
+      "pair": 11,
+      "cell": "Q01",
+      "attacked": false,
+      "accuracy": 0.794872
+    },
+    {
+      "pair": 11,
+      "cell": "Q01",
+      "attacked": true,
+      "accuracy": 0.792735
+    },
+    {
+      "pair": 11,
+      "cell": "Q10",
+      "attacked": false,
+      "accuracy": 0.681624
+    },
+    {
+      "pair": 11,
+      "cell": "Q10",
+      "attacked": true,
+      "accuracy": 0.626068
+    },
+    {
+      "pair": 11,
+      "cell": "Q11",
+      "attacked": false,
+      "accuracy": 0.685897
+    },
+    {
+      "pair": 11,
+      "cell": "Q11",
+      "attacked": true,
+      "accuracy": 0.617521
+    },
+    {
+      "pair": 12,
+      "cell": "Q00",
+      "attacked": false,
+      "accuracy": 0.803419
+    },
+    {
+      "pair": 12,
+      "cell": "Q00",
+      "attacked": true,
+      "accuracy": 0.732906
+    },
+    {
+      "pair": 12,
+      "cell": "Q01",
+      "attacked": false,
+      "accuracy": 0.803419
+    },
+    {
+      "pair": 12,
+      "cell": "Q01",
+      "attacked": true,
+      "accuracy": 0.711538
+    },
+    {
+      "pair": 12,
+      "cell": "Q10",
+      "attacked": false,
+      "accuracy": 0.784188
+    },
+    {
+      "pair": 12,
+      "cell": "Q10",
+      "attacked": true,
+      "accuracy": 0.709402
+    },
+    {
+      "pair": 12,
+      "cell": "Q11",
+      "attacked": false,
+      "accuracy": 0.784188
+    },
+    {
+      "pair": 12,
+      "cell": "Q11",
+      "attacked": true,
+      "accuracy": 0.711538
+    },
+    {
+      "pair": 13,
+      "cell": "Q00",
+      "attacked": false,
+      "accuracy": 0.816239
+    },
+    {
+      "pair": 13,
+      "cell": "Q00",
+      "attacked": true,
+      "accuracy": 0.811966
+    },
+    {
+      "pair": 13,
+      "cell": "Q01",
+      "attacked": false,
+      "accuracy": 0.820513
+    },
+    {
+      "pair": 13,
+      "cell": "Q01",
+      "attacked": true,
+      "accuracy": 0.814103
+    },
+    {
+      "pair": 13,
+      "cell": "Q10",
+      "attacked": false,
+      "accuracy": 0.713675
+    },
+    {
+      "pair": 13,
+      "cell": "Q10",
+      "attacked": true,
+      "accuracy": 0.675214
+    },
+    {
+      "pair": 13,
+      "cell": "Q11",
+      "attacked": false,
+      "accuracy": 0.705128
+    },
+    {
+      "pair": 13,
+      "cell": "Q11",
+      "attacked": true,
+      "accuracy": 0.668803
+    },
+    {
+      "pair": 14,
+      "cell": "Q00",
+      "attacked": false,
+      "accuracy": 0.82906
+    },
+    {
+      "pair": 14,
+      "cell": "Q00",
+      "attacked": true,
+      "accuracy": 0.826923
+    },
+    {
+      "pair": 14,
+      "cell": "Q01",
+      "attacked": false,
+      "accuracy": 0.82906
+    },
+    {
+      "pair": 14,
+      "cell": "Q01",
+      "attacked": true,
+      "accuracy": 0.82906
+    },
+    {
+      "pair": 14,
+      "cell": "Q10",
+      "attacked": false,
+      "accuracy": 0.775641
+    },
+    {
+      "pair": 14,
+      "cell": "Q10",
+      "attacked": true,
+      "accuracy": 0.724359
+    },
+    {
+      "pair": 14,
+      "cell": "Q11",
+      "attacked": false,
+      "accuracy": 0.752137
+    },
+    {
+      "pair": 14,
+      "cell": "Q11",
+      "attacked": true,
+      "accuracy": 0.713675
+    },
+    {
+      "pair": 15,
+      "cell": "Q00",
+      "attacked": false,
+      "accuracy": 0.801282
+    },
+    {
+      "pair": 15,
+      "cell": "Q00",
+      "attacked": true,
+      "accuracy": 0.801282
+    },
+    {
+      "pair": 15,
+      "cell": "Q01",
+      "attacked": false,
+      "accuracy": 0.801282
+    },
+    {
+      "pair": 15,
+      "cell": "Q01",
+      "attacked": true,
+      "accuracy": 0.801282
+    },
+    {
+      "pair": 15,
+      "cell": "Q10",
+      "attacked": false,
+      "accuracy": 0.764957
+    },
+    {
+      "pair": 15,
+      "cell": "Q10",
+      "attacked": true,
+      "accuracy": 0.745726
+    },
+    {
+      "pair": 15,
+      "cell": "Q11",
+      "attacked": false,
+      "accuracy": 0.769231
+    },
+    {
+      "pair": 15,
+      "cell": "Q11",
+      "attacked": true,
+      "accuracy": 0.730769
+    },
+    {
+      "pair": 16,
+      "cell": "Q00",
+      "attacked": false,
+      "accuracy": 0.784188
+    },
+    {
+      "pair": 16,
+      "cell": "Q00",
+      "attacked": true,
+      "accuracy": 0.799145
+    },
+    {
+      "pair": 16,
+      "cell": "Q01",
+      "attacked": false,
+      "accuracy": 0.797009
+    },
+    {
+      "pair": 16,
+      "cell": "Q01",
+      "attacked": true,
+      "accuracy": 0.799145
+    },
+    {
+      "pair": 16,
+      "cell": "Q10",
+      "attacked": false,
+      "accuracy": 0.818376
+    },
+    {
+      "pair": 16,
+      "cell": "Q10",
+      "attacked": true,
+      "accuracy": 0.797009
+    },
+    {
+      "pair": 16,
+      "cell": "Q11",
+      "attacked": false,
+      "accuracy": 0.809829
+    },
+    {
+      "pair": 16,
+      "cell": "Q11",
+      "attacked": true,
+      "accuracy": 0.790598
+    },
+    {
+      "pair": 17,
+      "cell": "Q00",
+      "attacked": false,
+      "accuracy": 0.792735
+    },
+    {
+      "pair": 17,
+      "cell": "Q00",
+      "attacked": true,
+      "accuracy": 0.769231
+    },
+    {
+      "pair": 17,
+      "cell": "Q01",
+      "attacked": false,
+      "accuracy": 0.790598
+    },
+    {
+      "pair": 17,
+      "cell": "Q01",
+      "attacked": true,
+      "accuracy": 0.771368
+    },
+    {
+      "pair": 17,
+      "cell": "Q10",
+      "attacked": false,
+      "accuracy": 0.764957
+    },
+    {
+      "pair": 17,
+      "cell": "Q10",
+      "attacked": true,
+      "accuracy": 0.75
+    },
+    {
+      "pair": 17,
+      "cell": "Q11",
+      "attacked": false,
+      "accuracy": 0.762821
+    },
+    {
+      "pair": 17,
+      "cell": "Q11",
+      "attacked": true,
+      "accuracy": 0.741453
+    },
+    {
+      "pair": 18,
+      "cell": "Q00",
+      "attacked": false,
+      "accuracy": 0.814103
+    },
+    {
+      "pair": 18,
+      "cell": "Q00",
+      "attacked": true,
+      "accuracy": 0.820513
+    },
+    {
+      "pair": 18,
+      "cell": "Q01",
+      "attacked": false,
+      "accuracy": 0.809829
+    },
+    {
+      "pair": 18,
+      "cell": "Q01",
+      "attacked": true,
+      "accuracy": 0.816239
+    },
+    {
+      "pair": 18,
+      "cell": "Q10",
+      "attacked": false,
+      "accuracy": 0.767094
+    },
+    {
+      "pair": 18,
+      "cell": "Q10",
+      "attacked": true,
+      "accuracy": 0.747863
+    },
+    {
+      "pair": 18,
+      "cell": "Q11",
+      "attacked": false,
+      "accuracy": 0.754274
+    },
+    {
+      "pair": 18,
+      "cell": "Q11",
+      "attacked": true,
+      "accuracy": 0.752137
+    },
+    {
+      "pair": 19,
+      "cell": "Q00",
+      "attacked": false,
+      "accuracy": 0.820513
+    },
+    {
+      "pair": 19,
+      "cell": "Q00",
+      "attacked": true,
+      "accuracy": 0.811966
+    },
+    {
+      "pair": 19,
+      "cell": "Q01",
+      "attacked": false,
+      "accuracy": 0.820513
+    },
+    {
+      "pair": 19,
+      "cell": "Q01",
+      "attacked": true,
+      "accuracy": 0.820513
+    },
+    {
+      "pair": 19,
+      "cell": "Q10",
+      "attacked": false,
+      "accuracy": 0.760684
+    },
+    {
+      "pair": 19,
+      "cell": "Q10",
+      "attacked": true,
+      "accuracy": 0.74359
+    },
+    {
+      "pair": 19,
+      "cell": "Q11",
+      "attacked": false,
+      "accuracy": 0.75
+    },
+    {
+      "pair": 19,
+      "cell": "Q11",
+      "attacked": true,
+      "accuracy": 0.741453
+    },
+    {
+      "pair": 20,
+      "cell": "Q00",
+      "attacked": false,
+      "accuracy": 0.811966
+    },
+    {
+      "pair": 20,
+      "cell": "Q00",
+      "attacked": true,
+      "accuracy": 0.816239
+    },
+    {
+      "pair": 20,
+      "cell": "Q01",
+      "attacked": false,
+      "accuracy": 0.811966
+    },
+    {
+      "pair": 20,
+      "cell": "Q01",
+      "attacked": true,
+      "accuracy": 0.820513
+    },
+    {
+      "pair": 20,
+      "cell": "Q10",
+      "attacked": false,
+      "accuracy": 0.707265
+    },
+    {
+      "pair": 20,
+      "cell": "Q10",
+      "attacked": true,
+      "accuracy": 0.660256
+    },
+    {
+      "pair": 20,
+      "cell": "Q11",
+      "attacked": false,
+      "accuracy": 0.692308
+    },
+    {
+      "pair": 20,
+      "cell": "Q11",
+      "attacked": true,
+      "accuracy": 0.653846
+    },
+    {
+      "pair": 21,
+      "cell": "Q00",
+      "attacked": false,
+      "accuracy": 0.801282
+    },
+    {
+      "pair": 21,
+      "cell": "Q00",
+      "attacked": true,
+      "accuracy": 0.801282
+    },
+    {
+      "pair": 21,
+      "cell": "Q01",
+      "attacked": false,
+      "accuracy": 0.799145
+    },
+    {
+      "pair": 21,
+      "cell": "Q01",
+      "attacked": true,
+      "accuracy": 0.805556
+    },
+    {
+      "pair": 21,
+      "cell": "Q10",
+      "attacked": false,
+      "accuracy": 0.82265
+    },
+    {
+      "pair": 21,
+      "cell": "Q10",
+      "attacked": true,
+      "accuracy": 0.811966
+    },
+    {
+      "pair": 21,
+      "cell": "Q11",
+      "attacked": false,
+      "accuracy": 0.816239
+    },
+    {
+      "pair": 21,
+      "cell": "Q11",
+      "attacked": true,
+      "accuracy": 0.820513
+    },
+    {
+      "pair": 22,
+      "cell": "Q00",
+      "attacked": false,
+      "accuracy": 0.820513
+    },
+    {
+      "pair": 22,
+      "cell": "Q00",
+      "attacked": true,
+      "accuracy": 0.816239
+    },
+    {
+      "pair": 22,
+      "cell": "Q01",
+      "attacked": false,
+      "accuracy": 0.818376
+    },
+    {
+      "pair": 22,
+      "cell": "Q01",
+      "attacked": true,
+      "accuracy": 0.816239
+    },
+    {
+      "pair": 22,
+      "cell": "Q10",
+      "attacked": false,
+      "accuracy": 0.715812
+    },
+    {
+      "pair": 22,
+      "cell": "Q10",
+      "attacked": true,
+      "accuracy": 0.679487
+    },
+    {
+      "pair": 22,
+      "cell": "Q11",
+      "attacked": false,
+      "accuracy": 0.694444
+    },
+    {
+      "pair": 22,
+      "cell": "Q11",
+      "attacked": true,
+      "accuracy": 0.67735
+    },
+    {
+      "pair": 23,
+      "cell": "Q00",
+      "attacked": false,
+      "accuracy": 0.788462
+    },
+    {
+      "pair": 23,
+      "cell": "Q00",
+      "attacked": true,
+      "accuracy": 0.786325
+    },
+    {
+      "pair": 23,
+      "cell": "Q01",
+      "attacked": false,
+      "accuracy": 0.777778
+    },
+    {
+      "pair": 23,
+      "cell": "Q01",
+      "attacked": true,
+      "accuracy": 0.790598
+    },
+    {
+      "pair": 23,
+      "cell": "Q10",
+      "attacked": false,
+      "accuracy": 0.717949
+    },
+    {
+      "pair": 23,
+      "cell": "Q10",
+      "attacked": true,
+      "accuracy": 0.673077
+    },
+    {
+      "pair": 23,
+      "cell": "Q11",
+      "attacked": false,
+      "accuracy": 0.698718
+    },
+    {
+      "pair": 23,
+      "cell": "Q11",
+      "attacked": true,
+      "accuracy": 0.662393
+    },
+    {
+      "pair": 24,
+      "cell": "Q00",
+      "attacked": false,
+      "accuracy": 0.790598
+    },
+    {
+      "pair": 24,
+      "cell": "Q00",
+      "attacked": true,
+      "accuracy": 0.794872
+    },
+    {
+      "pair": 24,
+      "cell": "Q01",
+      "attacked": false,
+      "accuracy": 0.794872
+    },
+    {
+      "pair": 24,
+      "cell": "Q01",
+      "attacked": true,
+      "accuracy": 0.792735
+    },
+    {
+      "pair": 24,
+      "cell": "Q10",
+      "attacked": false,
+      "accuracy": 0.745726
+    },
+    {
+      "pair": 24,
+      "cell": "Q10",
+      "attacked": true,
+      "accuracy": 0.769231
+    },
+    {
+      "pair": 24,
+      "cell": "Q11",
+      "attacked": false,
+      "accuracy": 0.726496
+    },
+    {
+      "pair": 24,
+      "cell": "Q11",
+      "attacked": true,
+      "accuracy": 0.75641
+    },
+    {
+      "pair": 25,
+      "cell": "Q00",
+      "attacked": false,
+      "accuracy": 0.820513
+    },
+    {
+      "pair": 25,
+      "cell": "Q00",
+      "attacked": true,
+      "accuracy": 0.82265
+    },
+    {
+      "pair": 25,
+      "cell": "Q01",
+      "attacked": false,
+      "accuracy": 0.820513
+    },
+    {
+      "pair": 25,
+      "cell": "Q01",
+      "attacked": true,
+      "accuracy": 0.818376
+    },
+    {
+      "pair": 25,
+      "cell": "Q10",
+      "attacked": false,
+      "accuracy": 0.747863
+    },
+    {
+      "pair": 25,
+      "cell": "Q10",
+      "attacked": true,
+      "accuracy": 0.651709
+    },
+    {
+      "pair": 25,
+      "cell": "Q11",
+      "attacked": false,
+      "accuracy": 0.764957
+    },
+    {
+      "pair": 25,
+      "cell": "Q11",
+      "attacked": true,
+      "accuracy": 0.666667
+    },
+    {
+      "pair": 26,
+      "cell": "Q00",
+      "attacked": false,
+      "accuracy": 0.807692
+    },
+    {
+      "pair": 26,
+      "cell": "Q00",
+      "attacked": true,
+      "accuracy": 0.782051
+    },
+    {
+      "pair": 26,
+      "cell": "Q01",
+      "attacked": false,
+      "accuracy": 0.775641
+    },
+    {
+      "pair": 26,
+      "cell": "Q01",
+      "attacked": true,
+      "accuracy": 0.782051
+    },
+    {
+      "pair": 26,
+      "cell": "Q10",
+      "attacked": false,
+      "accuracy": 0.675214
+    },
+    {
+      "pair": 26,
+      "cell": "Q10",
+      "attacked": true,
+      "accuracy": 0.65812
+    },
+    {
+      "pair": 26,
+      "cell": "Q11",
+      "attacked": false,
+      "accuracy": 0.673077
+    },
+    {
+      "pair": 26,
+      "cell": "Q11",
+      "attacked": true,
+      "accuracy": 0.651709
+    },
+    {
+      "pair": 27,
+      "cell": "Q00",
+      "attacked": false,
+      "accuracy": 0.790598
+    },
+    {
+      "pair": 27,
+      "cell": "Q00",
+      "attacked": true,
+      "accuracy": 0.792735
+    },
+    {
+      "pair": 27,
+      "cell": "Q01",
+      "attacked": false,
+      "accuracy": 0.788462
+    },
+    {
+      "pair": 27,
+      "cell": "Q01",
+      "attacked": true,
+      "accuracy": 0.792735
+    },
+    {
+      "pair": 27,
+      "cell": "Q10",
+      "attacked": false,
+      "accuracy": 0.782051
+    },
+    {
+      "pair": 27,
+      "cell": "Q10",
+      "attacked": true,
+      "accuracy": 0.764957
+    },
+    {
+      "pair": 27,
+      "cell": "Q11",
+      "attacked": false,
+      "accuracy": 0.777778
+    },
+    {
+      "pair": 27,
+      "cell": "Q11",
+      "attacked": true,
+      "accuracy": 0.752137
+    },
+    {
+      "pair": 28,
+      "cell": "Q00",
+      "attacked": false,
+      "accuracy": 0.809829
+    },
+    {
+      "pair": 28,
+      "cell": "Q00",
+      "attacked": true,
+      "accuracy": 0.801282
+    },
+    {
+      "pair": 28,
+      "cell": "Q01",
+      "attacked": false,
+      "accuracy": 0.807692
+    },
+    {
+      "pair": 28,
+      "cell": "Q01",
+      "attacked": true,
+      "accuracy": 0.803419
+    },
+    {
+      "pair": 28,
+      "cell": "Q10",
+      "attacked": false,
+      "accuracy": 0.788462
+    },
+    {
+      "pair": 28,
+      "cell": "Q10",
+      "attacked": true,
+      "accuracy": 0.767094
+    },
+    {
+      "pair": 28,
+      "cell": "Q11",
+      "attacked": false,
+      "accuracy": 0.799145
+    },
+    {
+      "pair": 28,
+      "cell": "Q11",
+      "attacked": true,
+      "accuracy": 0.769231
+    },
+    {
+      "pair": 29,
+      "cell": "Q00",
+      "attacked": false,
+      "accuracy": 0.788462
+    },
+    {
+      "pair": 29,
+      "cell": "Q00",
+      "attacked": true,
+      "accuracy": 0.773504
+    },
+    {
+      "pair": 29,
+      "cell": "Q01",
+      "attacked": false,
+      "accuracy": 0.779915
+    },
+    {
+      "pair": 29,
+      "cell": "Q01",
+      "attacked": true,
+      "accuracy": 0.784188
+    },
+    {
+      "pair": 29,
+      "cell": "Q10",
+      "attacked": false,
+      "accuracy": 0.694444
+    },
+    {
+      "pair": 29,
+      "cell": "Q10",
+      "attacked": true,
+      "accuracy": 0.655983
+    },
+    {
+      "pair": 29,
+      "cell": "Q11",
+      "attacked": false,
+      "accuracy": 0.688034
+    },
+    {
+      "pair": 29,
+      "cell": "Q11",
+      "attacked": true,
+      "accuracy": 0.655983
+    },
+    {
+      "pair": 30,
+      "cell": "Q00",
+      "attacked": false,
+      "accuracy": 0.816239
+    },
+    {
+      "pair": 30,
+      "cell": "Q00",
+      "attacked": true,
+      "accuracy": 0.794872
+    },
+    {
+      "pair": 30,
+      "cell": "Q01",
+      "attacked": false,
+      "accuracy": 0.814103
+    },
+    {
+      "pair": 30,
+      "cell": "Q01",
+      "attacked": true,
+      "accuracy": 0.797009
+    },
+    {
+      "pair": 30,
+      "cell": "Q10",
+      "attacked": false,
+      "accuracy": 0.754274
+    },
+    {
+      "pair": 30,
+      "cell": "Q10",
+      "attacked": true,
+      "accuracy": 0.730769
+    },
+    {
+      "pair": 30,
+      "cell": "Q11",
+      "attacked": false,
+      "accuracy": 0.754274
+    },
+    {
+      "pair": 30,
+      "cell": "Q11",
+      "attacked": true,
+      "accuracy": 0.730769
+    },
+    {
+      "pair": 31,
+      "cell": "Q00",
+      "attacked": false,
+      "accuracy": 0.811966
+    },
+    {
+      "pair": 31,
+      "cell": "Q00",
+      "attacked": true,
+      "accuracy": 0.816239
+    },
+    {
+      "pair": 31,
+      "cell": "Q01",
+      "attacked": false,
+      "accuracy": 0.811966
+    },
+    {
+      "pair": 31,
+      "cell": "Q01",
+      "attacked": true,
+      "accuracy": 0.799145
+    },
+    {
+      "pair": 31,
+      "cell": "Q10",
+      "attacked": false,
+      "accuracy": 0.797009
+    },
+    {
+      "pair": 31,
+      "cell": "Q10",
+      "attacked": true,
+      "accuracy": 0.792735
+    },
+    {
+      "pair": 31,
+      "cell": "Q11",
+      "attacked": false,
+      "accuracy": 0.794872
+    },
+    {
+      "pair": 31,
+      "cell": "Q11",
+      "attacked": true,
+      "accuracy": 0.790598
+    },
+    {
+      "pair": 32,
+      "cell": "Q00",
+      "attacked": false,
+      "accuracy": 0.75
+    },
+    {
+      "pair": 32,
+      "cell": "Q00",
+      "attacked": true,
+      "accuracy": 0.777778
+    },
+    {
+      "pair": 32,
+      "cell": "Q01",
+      "attacked": false,
+      "accuracy": 0.777778
+    },
+    {
+      "pair": 32,
+      "cell": "Q01",
+      "attacked": true,
+      "accuracy": 0.771368
+    },
+    {
+      "pair": 32,
+      "cell": "Q10",
+      "attacked": false,
+      "accuracy": 0.814103
+    },
+    {
+      "pair": 32,
+      "cell": "Q10",
+      "attacked": true,
+      "accuracy": 0.784188
+    },
+    {
+      "pair": 32,
+      "cell": "Q11",
+      "attacked": false,
+      "accuracy": 0.807692
+    },
+    {
+      "pair": 32,
+      "cell": "Q11",
+      "attacked": true,
+      "accuracy": 0.775641
+    },
+    {
+      "pair": 33,
+      "cell": "Q00",
+      "attacked": false,
+      "accuracy": 0.820513
+    },
+    {
+      "pair": 33,
+      "cell": "Q00",
+      "attacked": true,
+      "accuracy": 0.752137
+    },
+    {
+      "pair": 33,
+      "cell": "Q01",
+      "attacked": false,
+      "accuracy": 0.820513
+    },
+    {
+      "pair": 33,
+      "cell": "Q01",
+      "attacked": true,
+      "accuracy": 0.767094
+    },
+    {
+      "pair": 33,
+      "cell": "Q10",
+      "attacked": false,
+      "accuracy": 0.83547
+    },
+    {
+      "pair": 33,
+      "cell": "Q10",
+      "attacked": true,
+      "accuracy": 0.784188
+    },
+    {
+      "pair": 33,
+      "cell": "Q11",
+      "attacked": false,
+      "accuracy": 0.82265
+    },
+    {
+      "pair": 33,
+      "cell": "Q11",
+      "attacked": true,
+      "accuracy": 0.760684
+    },
+    {
+      "pair": 34,
+      "cell": "Q00",
+      "attacked": false,
+      "accuracy": 0.814103
+    },
+    {
+      "pair": 34,
+      "cell": "Q00",
+      "attacked": true,
+      "accuracy": 0.82265
+    },
+    {
+      "pair": 34,
+      "cell": "Q01",
+      "attacked": false,
+      "accuracy": 0.811966
+    },
+    {
+      "pair": 34,
+      "cell": "Q01",
+      "attacked": true,
+      "accuracy": 0.814103
+    },
+    {
+      "pair": 34,
+      "cell": "Q10",
+      "attacked": false,
+      "accuracy": 0.777778
+    },
+    {
+      "pair": 34,
+      "cell": "Q10",
+      "attacked": true,
+      "accuracy": 0.767094
+    },
+    {
+      "pair": 34,
+      "cell": "Q11",
+      "attacked": false,
+      "accuracy": 0.773504
+    },
+    {
+      "pair": 34,
+      "cell": "Q11",
+      "attacked": true,
+      "accuracy": 0.769231
+    },
+    {
+      "pair": 35,
+      "cell": "Q00",
+      "attacked": false,
+      "accuracy": 0.726496
+    },
+    {
+      "pair": 35,
+      "cell": "Q00",
+      "attacked": true,
+      "accuracy": 0.775641
+    },
+    {
+      "pair": 35,
+      "cell": "Q01",
+      "attacked": false,
+      "accuracy": 0.728632
+    },
+    {
+      "pair": 35,
+      "cell": "Q01",
+      "attacked": true,
+      "accuracy": 0.775641
+    },
+    {
+      "pair": 35,
+      "cell": "Q10",
+      "attacked": false,
+      "accuracy": 0.782051
+    },
+    {
+      "pair": 35,
+      "cell": "Q10",
+      "attacked": true,
+      "accuracy": 0.767094
+    },
+    {
+      "pair": 35,
+      "cell": "Q11",
+      "attacked": false,
+      "accuracy": 0.784188
+    },
+    {
+      "pair": 35,
+      "cell": "Q11",
+      "attacked": true,
+      "accuracy": 0.75641
+    },
+    {
+      "pair": 36,
+      "cell": "Q00",
+      "attacked": false,
+      "accuracy": 0.807692
+    },
+    {
+      "pair": 36,
+      "cell": "Q00",
+      "attacked": true,
+      "accuracy": 0.805556
+    },
+    {
+      "pair": 36,
+      "cell": "Q01",
+      "attacked": false,
+      "accuracy": 0.801282
+    },
+    {
+      "pair": 36,
+      "cell": "Q01",
+      "attacked": true,
+      "accuracy": 0.803419
+    },
+    {
+      "pair": 36,
+      "cell": "Q10",
+      "attacked": false,
+      "accuracy": 0.553419
+    },
+    {
+      "pair": 36,
+      "cell": "Q10",
+      "attacked": true,
+      "accuracy": 0.5
+    },
+    {
+      "pair": 36,
+      "cell": "Q11",
+      "attacked": false,
+      "accuracy": 0.525641
+    },
+    {
+      "pair": 36,
+      "cell": "Q11",
+      "attacked": true,
+      "accuracy": 0.497863
+    },
+    {
+      "pair": 37,
+      "cell": "Q00",
+      "attacked": false,
+      "accuracy": 0.786325
+    },
+    {
+      "pair": 37,
+      "cell": "Q00",
+      "attacked": true,
+      "accuracy": 0.786325
+    },
+    {
+      "pair": 37,
+      "cell": "Q01",
+      "attacked": false,
+      "accuracy": 0.794872
+    },
+    {
+      "pair": 37,
+      "cell": "Q01",
+      "attacked": true,
+      "accuracy": 0.790598
+    },
+    {
+      "pair": 37,
+      "cell": "Q10",
+      "attacked": false,
+      "accuracy": 0.797009
+    },
+    {
+      "pair": 37,
+      "cell": "Q10",
+      "attacked": true,
+      "accuracy": 0.779915
+    },
+    {
+      "pair": 37,
+      "cell": "Q11",
+      "attacked": false,
+      "accuracy": 0.788462
+    },
+    {
+      "pair": 37,
+      "cell": "Q11",
+      "attacked": true,
+      "accuracy": 0.773504
+    },
+    {
+      "pair": 38,
+      "cell": "Q00",
+      "attacked": false,
+      "accuracy": 0.74359
+    },
+    {
+      "pair": 38,
+      "cell": "Q00",
+      "attacked": true,
+      "accuracy": 0.75
+    },
+    {
+      "pair": 38,
+      "cell": "Q01",
+      "attacked": false,
+      "accuracy": 0.741453
+    },
+    {
+      "pair": 38,
+      "cell": "Q01",
+      "attacked": true,
+      "accuracy": 0.786325
+    },
+    {
+      "pair": 38,
+      "cell": "Q10",
+      "attacked": false,
+      "accuracy": 0.717949
+    },
+    {
+      "pair": 38,
+      "cell": "Q10",
+      "attacked": true,
+      "accuracy": 0.645299
+    },
+    {
+      "pair": 38,
+      "cell": "Q11",
+      "attacked": false,
+      "accuracy": 0.717949
+    },
+    {
+      "pair": 38,
+      "cell": "Q11",
+      "attacked": true,
+      "accuracy": 0.634615
+    },
+    {
+      "pair": 39,
+      "cell": "Q00",
+      "attacked": false,
+      "accuracy": 0.788462
+    },
+    {
+      "pair": 39,
+      "cell": "Q00",
+      "attacked": true,
+      "accuracy": 0.797009
+    },
+    {
+      "pair": 39,
+      "cell": "Q01",
+      "attacked": false,
+      "accuracy": 0.777778
+    },
+    {
+      "pair": 39,
+      "cell": "Q01",
+      "attacked": true,
+      "accuracy": 0.820513
+    },
+    {
+      "pair": 39,
+      "cell": "Q10",
+      "attacked": false,
+      "accuracy": 0.651709
+    },
+    {
+      "pair": 39,
+      "cell": "Q10",
+      "attacked": true,
+      "accuracy": 0.649573
+    },
+    {
+      "pair": 39,
+      "cell": "Q11",
+      "attacked": false,
+      "accuracy": 0.655983
+    },
+    {
+      "pair": 39,
+      "cell": "Q11",
+      "attacked": true,
+      "accuracy": 0.649573
+    }
+  ]
+}

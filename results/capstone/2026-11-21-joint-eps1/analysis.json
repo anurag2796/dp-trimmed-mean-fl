@@ -1,0 +1,3640 @@
+{
+  "analysis_id": "joint_eps1_reanalysis",
+  "total_registered_tests": 55,
+  "joint_holm_55": {
+    "family_size": 55,
+    "tally": {
+      "pays": 2,
+      "costs": 33,
+      "unresolved": 20,
+      "total": 55
+    },
+    "alpha": 0.05,
+    "results": [
+      {
+        "test_id": "c1_main_n80_eps1",
+        "raw_p": 0.155980029575288,
+        "holm_p": 1.0,
+        "holm_label": "unresolved"
+      },
+      {
+        "test_id": "c4_ipm_n80_eps1",
+        "raw_p": 0.0033608843443100334,
+        "holm_p": 0.06721768688620067,
+        "holm_label": "unresolved"
+      },
+      {
+        "test_id": "c4_ipm_n160_eps1",
+        "raw_p": 0.002302802187893249,
+        "holm_p": 0.04835884594575823,
+        "holm_label": "trimming costs"
+      },
+      {
+        "test_id": "c4_ipm_n320_eps1",
+        "raw_p": 0.06646715865027009,
+        "holm_p": 0.6646715865027009,
+        "holm_label": "unresolved"
+      },
+      {
+        "test_id": "c5_alie_n80_eps1",
+        "raw_p": 1.5331291791653712e-11,
+        "holm_p": 7.97227173165993e-10,
+        "holm_label": "trimming costs"
+      },
+      {
+        "test_id": "c5_minmax_n80_eps1",
+        "raw_p": 7.335310137079887e-11,
+        "holm_p": 3.4475957644275468e-09,
+        "holm_label": "trimming costs"
+      },
+      {
+        "test_id": "c5_fangtrim_n80_eps1",
+        "raw_p": 1.3522516439934407e-13,
+        "holm_p": 7.30215887756458e-12,
+        "holm_label": "trimming costs"
+      },
+      {
+        "test_id": "c6_clip0.4_fang_n80_eps1",
+        "raw_p": 6.79476475085039e-11,
+        "holm_p": 3.2614870804081875e-09,
+        "holm_label": "trimming costs"
+      },
+      {
+        "test_id": "c6_clip0.4_ipm_n80_eps1",
+        "raw_p": 0.0054338748358597755,
+        "holm_p": 0.10057657129223352,
+        "holm_label": "unresolved"
+      },
+      {
+        "test_id": "c6_clip2_fang_n80_eps1",
+        "raw_p": 8.586464872450961e-13,
+        "holm_p": 4.550826382399009e-11,
+        "holm_label": "trimming costs"
+      },
+      {
+        "test_id": "c6_clip2_ipm_n80_eps1",
+        "raw_p": 2.443097455517851e-05,
+        "holm_p": 0.0009283770330967833,
+        "holm_label": "trimming costs"
+      },
+      {
+        "test_id": "c6_clip8_fang_n80_eps1",
+        "raw_p": 4.232170169871097e-11,
+        "holm_p": 2.1160850849355484e-09,
+        "holm_label": "trimming costs"
+      },
+      {
+        "test_id": "c6_clip8_ipm_n80_eps1",
+        "raw_p": 0.005372804218250815,
+        "holm_p": 0.10057657129223352,
+        "holm_label": "unresolved"
+      },
+      {
+        "test_id": "c7_ipm_frac0.1_n80_eps1",
+        "raw_p": 5.7614801818317574e-11,
+        "holm_p": 2.823125289097561e-09,
+        "holm_label": "trimming costs"
+      },
+      {
+        "test_id": "c7_ipm_frac0.3_n80_eps1",
+        "raw_p": 0.0006165269447193644,
+        "holm_p": 0.01664622750742284,
+        "holm_label": "trimming costs"
+      },
+      {
+        "test_id": "c7_signflip_frac0.1_n80_eps1",
+        "raw_p": 1.9373391779708982e-11,
+        "holm_p": 9.88042980765158e-10,
+        "holm_label": "trimming costs"
+      },
+      {
+        "test_id": "c7_signflip_frac0.3_n80_eps1",
+        "raw_p": 4.551213332648629e-06,
+        "holm_p": 0.00018204853330594517,
+        "holm_label": "trimming costs"
+      },
+      {
+        "test_id": "c8_dirichlet_a0.1_ipm_n80_eps1",
+        "raw_p": 0.09078678780069649,
+        "holm_p": 0.8170810902062684,
+        "holm_label": "unresolved"
+      },
+      {
+        "test_id": "c8_dirichlet_a0.5_ipm_n80_eps1",
+        "raw_p": 0.819527435881215,
+        "holm_p": 1.0,
+        "holm_label": "unresolved"
+      },
+      {
+        "test_id": "c8_dirichlet_a1_ipm_n80_eps1",
+        "raw_p": 0.00010914660859406844,
+        "holm_p": 0.003274398257822053,
+        "holm_label": "trimming costs"
+      },
+      {
+        "test_id": "c9_fixedvol_ipm_n80_eps1",
+        "raw_p": 0.00828282883472653,
+        "holm_p": 0.13252526135562448,
+        "holm_label": "unresolved"
+      },
+      {
+        "test_id": "c9_fixedvol_ipm_n160_eps1",
+        "raw_p": 3.367619427763202e-08,
+        "holm_p": 1.448076353938177e-06,
+        "holm_label": "trimming costs"
+      },
+      {
+        "test_id": "c9_fixedvol_ipm_n320_eps1",
+        "raw_p": 0.6296152705246714,
+        "holm_p": 1.0,
+        "holm_label": "unresolved"
+      },
+      {
+        "test_id": "c10_signflip_repeat_n80_eps1",
+        "raw_p": 8.708077621610855e-05,
+        "holm_p": 0.0027865848389154735,
+        "holm_label": "trimming costs"
+      },
+      {
+        "test_id": "c10_cifar_repeat_n80_eps1",
+        "raw_p": 0.0,
+        "holm_p": 0.0,
+        "holm_label": "trimming costs"
+      },
+      {
+        "test_id": "c11_ipm_T16_n80_eps1",
+        "raw_p": 0.4570425559583162,
+        "holm_p": 1.0,
+        "holm_label": "unresolved"
+      },
+      {
+        "test_id": "c11_ipm_T32_n80_eps1",
+        "raw_p": 0.017253339908924303,
+        "holm_p": 0.25880009863386455,
+        "holm_label": "unresolved"
+      },
+      {
+        "test_id": "c13_n80_eps1",
+        "raw_p": 3.044177173938678e-05,
+        "holm_p": 0.0011263455543573109,
+        "holm_label": "trimming costs"
+      },
+      {
+        "test_id": "c13_n160_eps1",
+        "raw_p": 5.045458825847504e-06,
+        "holm_p": 0.00019677289420805266,
+        "holm_label": "trimming costs"
+      },
+      {
+        "test_id": "c14_n80_eps1",
+        "raw_p": 2.1176180586834903e-08,
+        "holm_p": 9.529281264075706e-07,
+        "holm_label": "trimming costs"
+      },
+      {
+        "test_id": "c15d_ipm4_n80_eps1",
+        "raw_p": 6.712198267710967e-05,
+        "holm_p": 0.002282147411021729,
+        "holm_label": "trimming costs"
+      },
+      {
+        "test_id": "c15d_ipm10_n80_eps1",
+        "raw_p": 6.712198267710967e-05,
+        "holm_p": 0.002282147411021729,
+        "holm_label": "trimming costs"
+      },
+      {
+        "test_id": "c15d_signflip10_n80_eps1",
+        "raw_p": 2.703029530648493e-06,
+        "holm_p": 0.00011082421075658822,
+        "holm_label": "trimming costs"
+      },
+      {
+        "test_id": "c16_pgd_frac0.2_n80_eps1",
+        "raw_p": 0.04441877149372986,
+        "holm_p": 0.48860648643102844,
+        "holm_label": "unresolved"
+      },
+      {
+        "test_id": "c16_pgd_frac0.3_n80_eps1",
+        "raw_p": 0.020614705350224805,
+        "holm_p": 0.28860587490314726,
+        "holm_label": "unresolved"
+      },
+      {
+        "test_id": "c17_pgd_frac0.2_n80_eps1",
+        "raw_p": 0.9560824162247452,
+        "holm_p": 1.0,
+        "holm_label": "unresolved"
+      },
+      {
+        "test_id": "c17_pgd_frac0.3_n80_eps1",
+        "raw_p": 0.0350848211380963,
+        "holm_p": 0.4210178536571556,
+        "holm_label": "unresolved"
+      },
+      {
+        "test_id": "c18_pgd_frac0.2_n160_eps1",
+        "raw_p": 0.0019272283731248674,
+        "holm_p": 0.04239902420874708,
+        "holm_label": "trimming pays"
+      },
+      {
+        "test_id": "c18_pgd_frac0.2_n320_eps1",
+        "raw_p": 9.285159601279958e-05,
+        "holm_p": 0.002878399476396787,
+        "holm_label": "trimming pays"
+      },
+      {
+        "test_id": "c18_pgd_frac0.2_n640_eps1",
+        "raw_p": 0.00012705146926794697,
+        "holm_p": 0.003684492608770462,
+        "holm_label": "trimming costs"
+      },
+      {
+        "test_id": "c19_ipm_n160_eps1",
+        "raw_p": 0.1712119655084019,
+        "holm_p": 1.0,
+        "holm_label": "unresolved"
+      },
+      {
+        "test_id": "c19_ipm_n320_eps1",
+        "raw_p": 0.39404056694059175,
+        "holm_p": 1.0,
+        "holm_label": "unresolved"
+      },
+      {
+        "test_id": "c19_ipm_n640_eps1",
+        "raw_p": 0.2907521929496819,
+        "holm_p": 1.0,
+        "holm_label": "unresolved"
+      },
+      {
+        "test_id": "c19_signflip_n160_eps1",
+        "raw_p": 0.0004309166489866456,
+        "holm_p": 0.012065666171626077,
+        "holm_label": "trimming costs"
+      },
+      {
+        "test_id": "c19_signflip_n320_eps1",
+        "raw_p": 0.023777515981145303,
+        "holm_p": 0.30910770775488894,
+        "holm_label": "unresolved"
+      },
+      {
+        "test_id": "c19_signflip_n640_eps1",
+        "raw_p": 0.0007633201768788567,
+        "holm_p": 0.019083004421971417,
+        "holm_label": "trimming costs"
+      },
+      {
+        "test_id": "c19_alie_n160_eps1",
+        "raw_p": 4.6738034239490744e-05,
+        "holm_p": 0.0016825692326216668,
+        "holm_label": "trimming costs"
+      },
+      {
+        "test_id": "c19_alie_n320_eps1",
+        "raw_p": 0.005293503752222817,
+        "holm_p": 0.10057657129223352,
+        "holm_label": "unresolved"
+      },
+      {
+        "test_id": "c19_alie_n640_eps1",
+        "raw_p": 0.0007849854635606501,
+        "holm_p": 0.019083004421971417,
+        "holm_label": "trimming costs"
+      },
+      {
+        "test_id": "c19_minmax_n160_eps1",
+        "raw_p": 1.4791662454882726e-06,
+        "holm_p": 6.212498231050745e-05,
+        "holm_label": "trimming costs"
+      },
+      {
+        "test_id": "c19_minmax_n320_eps1",
+        "raw_p": 0.000715345799208178,
+        "holm_p": 0.018598990779412627,
+        "holm_label": "trimming costs"
+      },
+      {
+        "test_id": "c19_minmax_n640_eps1",
+        "raw_p": 0.0014036489836803945,
+        "holm_p": 0.03228392662464907,
+        "holm_label": "trimming costs"
+      },
+      {
+        "test_id": "c19_fangtrim_n160_eps1",
+        "raw_p": 1.8617956065725139e-09,
+        "holm_p": 8.564259790233564e-08,
+        "holm_label": "trimming costs"
+      },
+      {
+        "test_id": "c19_fangtrim_n320_eps1",
+        "raw_p": 2.3009849359212353e-08,
+        "holm_p": 1.0124333718053435e-06,
+        "holm_label": "trimming costs"
+      },
+      {
+        "test_id": "c19_fangtrim_n640_eps1",
+        "raw_p": 6.178378589138944e-05,
+        "holm_p": 0.0021624325061986305,
+        "holm_label": "trimming costs"
+      }
+    ]
+  },
+  "joint_bh_55": {
+    "family_size": 55,
+    "tally": {
+      "pays": 4,
+      "costs": 40,
+      "unresolved": 11,
+      "total": 55
+    },
+    "fdr": 0.05,
+    "results": [
+      {
+        "test_id": "c1_main_n80_eps1",
+        "raw_p": 0.155980029575288,
+        "bh_q": 0.17872711722168416,
+        "bh_label": "unresolved"
+      },
+      {
+        "test_id": "c4_ipm_n80_eps1",
+        "raw_p": 0.0033608843443100334,
+        "bh_q": 0.005134684414918106,
+        "bh_label": "trimming costs"
+      },
+      {
+        "test_id": "c4_ipm_n160_eps1",
+        "raw_p": 0.002302802187893249,
+        "bh_q": 0.0036186891524036774,
+        "bh_label": "trimming costs"
+      },
+      {
+        "test_id": "c4_ipm_n320_eps1",
+        "raw_p": 0.06646715865027009,
+        "bh_q": 0.07947160273401858,
+        "bh_label": "unresolved"
+      },
+      {
+        "test_id": "c5_alie_n80_eps1",
+        "raw_p": 1.5331291791653712e-11,
+        "bh_q": 2.1080526213523854e-10,
+        "bh_label": "trimming costs"
+      },
+      {
+        "test_id": "c5_minmax_n80_eps1",
+        "raw_p": 7.335310137079887e-11,
+        "bh_q": 4.482689528215486e-10,
+        "bh_label": "trimming costs"
+      },
+      {
+        "test_id": "c5_fangtrim_n80_eps1",
+        "raw_p": 1.3522516439934407e-13,
+        "bh_q": 3.718692020981962e-12,
+        "bh_label": "trimming costs"
+      },
+      {
+        "test_id": "c6_clip0.4_fang_n80_eps1",
+        "raw_p": 6.79476475085039e-11,
+        "bh_q": 4.482689528215486e-10,
+        "bh_label": "trimming costs"
+      },
+      {
+        "test_id": "c6_clip0.4_ipm_n80_eps1",
+        "raw_p": 0.0054338748358597755,
+        "bh_q": 0.007663156819802248,
+        "bh_label": "trimming costs"
+      },
+      {
+        "test_id": "c6_clip2_fang_n80_eps1",
+        "raw_p": 8.586464872450961e-13,
+        "bh_q": 1.5741852266160095e-11,
+        "bh_label": "trimming costs"
+      },
+      {
+        "test_id": "c6_clip2_ipm_n80_eps1",
+        "raw_p": 2.443097455517851e-05,
+        "bh_q": 7.46502000297121e-05,
+        "bh_label": "trimming costs"
+      },
+      {
+        "test_id": "c6_clip8_fang_n80_eps1",
+        "raw_p": 4.232170169871097e-11,
+        "bh_q": 3.8794893223818383e-10,
+        "bh_label": "trimming costs"
+      },
+      {
+        "test_id": "c6_clip8_ipm_n80_eps1",
+        "raw_p": 0.005372804218250815,
+        "bh_q": 0.007663156819802248,
+        "bh_label": "trimming costs"
+      },
+      {
+        "test_id": "c7_ipm_frac0.1_n80_eps1",
+        "raw_p": 5.7614801818317574e-11,
+        "bh_q": 4.482689528215486e-10,
+        "bh_label": "trimming costs"
+      },
+      {
+        "test_id": "c7_ipm_frac0.3_n80_eps1",
+        "raw_p": 0.0006165269447193644,
+        "bh_q": 0.0011692752399850015,
+        "bh_label": "trimming costs"
+      },
+      {
+        "test_id": "c7_signflip_frac0.1_n80_eps1",
+        "raw_p": 1.9373391779708982e-11,
+        "bh_q": 2.131073095767988e-10,
+        "bh_label": "trimming costs"
+      },
+      {
+        "test_id": "c7_signflip_frac0.3_n80_eps1",
+        "raw_p": 4.551213332648629e-06,
+        "bh_q": 1.5644795830979663e-05,
+        "bh_label": "trimming costs"
+      },
+      {
+        "test_id": "c8_dirichlet_a0.1_ipm_n80_eps1",
+        "raw_p": 0.09078678780069649,
+        "bh_q": 0.10623985806464482,
+        "bh_label": "unresolved"
+      },
+      {
+        "test_id": "c8_dirichlet_a0.5_ipm_n80_eps1",
+        "raw_p": 0.819527435881215,
+        "bh_q": 0.8347038698790153,
+        "bh_label": "unresolved"
+      },
+      {
+        "test_id": "c8_dirichlet_a1_ipm_n80_eps1",
+        "raw_p": 0.00010914660859406844,
+        "bh_q": 0.00023088705664129863,
+        "bh_label": "trimming costs"
+      },
+      {
+        "test_id": "c9_fixedvol_ipm_n80_eps1",
+        "raw_p": 0.00828282883472653,
+        "bh_q": 0.011388889647748979,
+        "bh_label": "trimming costs"
+      },
+      {
+        "test_id": "c9_fixedvol_ipm_n160_eps1",
+        "raw_p": 3.367619427763202e-08,
+        "bh_q": 1.424762065592124e-07,
+        "bh_label": "trimming costs"
+      },
+      {
+        "test_id": "c9_fixedvol_ipm_n320_eps1",
+        "raw_p": 0.6296152705246714,
+        "bh_q": 0.6533743373369231,
+        "bh_label": "unresolved"
+      },
+      {
+        "test_id": "c10_signflip_repeat_n80_eps1",
+        "raw_p": 8.708077621610855e-05,
+        "bh_q": 0.0001995601121619154,
+        "bh_label": "trimming costs"
+      },
+      {
+        "test_id": "c10_cifar_repeat_n80_eps1",
+        "raw_p": 0.0,
+        "bh_q": 0.0,
+        "bh_label": "trimming costs"
+      },
+      {
+        "test_id": "c11_ipm_T16_n80_eps1",
+        "raw_p": 0.4570425559583162,
+        "bh_q": 0.48341039572514216,
+        "bh_label": "unresolved"
+      },
+      {
+        "test_id": "c11_ipm_T32_n80_eps1",
+        "raw_p": 0.017253339908924303,
+        "bh_q": 0.02314472426806919,
+        "bh_label": "trimming costs"
+      },
+      {
+        "test_id": "c13_n80_eps1",
+        "raw_p": 3.044177173938678e-05,
+        "bh_q": 8.812091819296173e-05,
+        "bh_label": "trimming costs"
+      },
+      {
+        "test_id": "c13_n160_eps1",
+        "raw_p": 5.045458825847504e-06,
+        "bh_q": 1.6323543260094868e-05,
+        "bh_label": "trimming costs"
+      },
+      {
+        "test_id": "c14_n80_eps1",
+        "raw_p": 2.1176180586834903e-08,
+        "bh_q": 1.054618095630566e-07,
+        "bh_label": "trimming costs"
+      },
+      {
+        "test_id": "c15d_ipm4_n80_eps1",
+        "raw_p": 6.712198267710967e-05,
+        "bh_q": 0.00016050908901047966,
+        "bh_label": "trimming costs"
+      },
+      {
+        "test_id": "c15d_ipm10_n80_eps1",
+        "raw_p": 6.712198267710967e-05,
+        "bh_q": 0.00016050908901047966,
+        "bh_label": "trimming costs"
+      },
+      {
+        "test_id": "c15d_signflip10_n80_eps1",
+        "raw_p": 2.703029530648493e-06,
+        "bh_q": 9.911108279044473e-06,
+        "bh_label": "trimming costs"
+      },
+      {
+        "test_id": "c16_pgd_frac0.2_n80_eps1",
+        "raw_p": 0.04441877149372986,
+        "bh_q": 0.05428960960344761,
+        "bh_label": "unresolved"
+      },
+      {
+        "test_id": "c16_pgd_frac0.3_n80_eps1",
+        "raw_p": 0.020614705350224805,
+        "bh_q": 0.026995447482437245,
+        "bh_label": "trimming pays"
+      },
+      {
+        "test_id": "c17_pgd_frac0.2_n80_eps1",
+        "raw_p": 0.9560824162247452,
+        "bh_q": 0.9560824162247452,
+        "bh_label": "unresolved"
+      },
+      {
+        "test_id": "c17_pgd_frac0.3_n80_eps1",
+        "raw_p": 0.0350848211380963,
+        "bh_q": 0.043856026422620376,
+        "bh_label": "trimming pays"
+      },
+      {
+        "test_id": "c18_pgd_frac0.2_n160_eps1",
+        "raw_p": 0.0019272283731248674,
+        "bh_q": 0.003117575309466697,
+        "bh_label": "trimming pays"
+      },
+      {
+        "test_id": "c18_pgd_frac0.2_n320_eps1",
+        "raw_p": 9.285159601279958e-05,
+        "bh_q": 0.00020427351122815908,
+        "bh_label": "trimming pays"
+      },
+      {
+        "test_id": "c18_pgd_frac0.2_n640_eps1",
+        "raw_p": 0.00012705146926794697,
+        "bh_q": 0.0002588085485087809,
+        "bh_label": "trimming costs"
+      },
+      {
+        "test_id": "c19_ipm_n160_eps1",
+        "raw_p": 0.1712119655084019,
+        "bh_q": 0.19217669597881845,
+        "bh_label": "unresolved"
+      },
+      {
+        "test_id": "c19_ipm_n320_eps1",
+        "raw_p": 0.39404056694059175,
+        "bh_q": 0.4249457094457362,
+        "bh_label": "unresolved"
+      },
+      {
+        "test_id": "c19_ipm_n640_eps1",
+        "raw_p": 0.2907521929496819,
+        "bh_q": 0.3198274122446501,
+        "bh_label": "unresolved"
+      },
+      {
+        "test_id": "c19_signflip_n160_eps1",
+        "raw_p": 0.0004309166489866456,
+        "bh_q": 0.0008464434176523396,
+        "bh_label": "trimming costs"
+      },
+      {
+        "test_id": "c19_signflip_n320_eps1",
+        "raw_p": 0.023777515981145303,
+        "bh_q": 0.030413101836348645,
+        "bh_label": "trimming costs"
+      },
+      {
+        "test_id": "c19_signflip_n640_eps1",
+        "raw_p": 0.0007633201768788567,
+        "bh_q": 0.0013491937654948674,
+        "bh_label": "trimming costs"
+      },
+      {
+        "test_id": "c19_alie_n160_eps1",
+        "raw_p": 4.6738034239490744e-05,
+        "bh_q": 0.00012852959415859955,
+        "bh_label": "trimming costs"
+      },
+      {
+        "test_id": "c19_alie_n320_eps1",
+        "raw_p": 0.005293503752222817,
+        "bh_q": 0.007663156819802248,
+        "bh_label": "trimming costs"
+      },
+      {
+        "test_id": "c19_alie_n640_eps1",
+        "raw_p": 0.0007849854635606501,
+        "bh_q": 0.0013491937654948674,
+        "bh_label": "trimming costs"
+      },
+      {
+        "test_id": "c19_minmax_n160_eps1",
+        "raw_p": 1.4791662454882726e-06,
+        "bh_q": 5.811010250132499e-06,
+        "bh_label": "trimming costs"
+      },
+      {
+        "test_id": "c19_minmax_n320_eps1",
+        "raw_p": 0.000715345799208178,
+        "bh_q": 0.0013114672985483262,
+        "bh_label": "trimming costs"
+      },
+      {
+        "test_id": "c19_minmax_n640_eps1",
+        "raw_p": 0.0014036489836803945,
+        "bh_q": 0.0023394149728006575,
+        "bh_label": "trimming costs"
+      },
+      {
+        "test_id": "c19_fangtrim_n160_eps1",
+        "raw_p": 1.8617956065725139e-09,
+        "bh_q": 1.0239875836148826e-08,
+        "bh_label": "trimming costs"
+      },
+      {
+        "test_id": "c19_fangtrim_n320_eps1",
+        "raw_p": 2.3009849359212353e-08,
+        "bh_q": 1.054618095630566e-07,
+        "bh_label": "trimming costs"
+      },
+      {
+        "test_id": "c19_fangtrim_n640_eps1",
+        "raw_p": 6.178378589138944e-05,
+        "bh_q": 0.00016050908901047966,
+        "bh_label": "trimming costs"
+      }
+    ]
+  },
+  "sensitivity_merged": {
+    "merged_test_count": 47,
+    "merged_groups": [
+      {
+        "repeat_key": "adaptive_pgd_frac0.2_n80_eps1",
+        "source_tests": [
+          "c16_pgd_frac0.2_n80_eps1",
+          "c17_pgd_frac0.2_n80_eps1"
+        ],
+        "studies": [
+          "c16",
+          "c17"
+        ],
+        "total_seeds": 120,
+        "pooled_mean": -0.7573351079372136,
+        "pooled_ci95": [
+          -1.954837032442922,
+          0.44016681656849477
+        ],
+        "pooled_pval": 0.21290722726093803
+      },
+      {
+        "repeat_key": "adaptive_pgd_frac0.3_n80_eps1",
+        "source_tests": [
+          "c16_pgd_frac0.3_n80_eps1",
+          "c17_pgd_frac0.3_n80_eps1"
+        ],
+        "studies": [
+          "c16",
+          "c17"
+        ],
+        "total_seeds": 120,
+        "pooled_mean": 1.7960861120028748,
+        "pooled_ci95": [
+          0.6304339449742062,
+          2.961738279031543
+        ],
+        "pooled_pval": 0.002815016706548601
+      },
+      {
+        "repeat_key": "fang_kermany_n80_clip0.4_eps1",
+        "source_tests": [
+          "c5_fangtrim_n80_eps1",
+          "c6_clip0.4_fang_n80_eps1"
+        ],
+        "studies": [
+          "c5",
+          "c6"
+        ],
+        "total_seeds": 80,
+        "pooled_mean": -4.555389266393621,
+        "pooled_ci95": [
+          -5.195581037211412,
+          -3.9151974955758293
+        ],
+        "pooled_pval": 0.0
+      },
+      {
+        "repeat_key": "ipm_kermany_n160_clip0.4_eps1",
+        "source_tests": [
+          "c4_ipm_n160_eps1",
+          "c19_ipm_n160_eps1"
+        ],
+        "studies": [
+          "c4",
+          "c19"
+        ],
+        "total_seeds": 80,
+        "pooled_mean": -1.1644925427496162,
+        "pooled_ci95": [
+          -1.9497737338661196,
+          -0.3792113516331128
+        ],
+        "pooled_pval": 0.004166356767904222
+      },
+      {
+        "repeat_key": "ipm_kermany_n320_clip0.4_eps1",
+        "source_tests": [
+          "c4_ipm_n320_eps1",
+          "c19_ipm_n320_eps1"
+        ],
+        "studies": [
+          "c4",
+          "c19"
+        ],
+        "total_seeds": 80,
+        "pooled_mean": -0.8190388790522264,
+        "pooled_ci95": [
+          -1.6898885254858982,
+          0.0518107673814453
+        ],
+        "pooled_pval": 0.06489859181425106
+      },
+      {
+        "repeat_key": "ipm_kermany_n80_clip0.4_eps1",
+        "source_tests": [
+          "c4_ipm_n80_eps1",
+          "c6_clip0.4_ipm_n80_eps1",
+          "c15d_ipm4_n80_eps1"
+        ],
+        "studies": [
+          "c4",
+          "c6",
+          "c15"
+        ],
+        "total_seeds": 120,
+        "pooled_mean": -1.2052908178764872,
+        "pooled_ci95": [
+          -1.5985346716322857,
+          -0.8120469641206887
+        ],
+        "pooled_pval": 1.6245718992280445e-08
+      },
+      {
+        "repeat_key": "tuned_ipm_kermany_n80_clip0.8_eps1",
+        "source_tests": [
+          "c13_n80_eps1",
+          "c14_n80_eps1"
+        ],
+        "studies": [
+          "c13",
+          "c14"
+        ],
+        "total_seeds": 80,
+        "pooled_mean": -2.2429832835990307,
+        "pooled_ci95": [
+          -2.7731110910091967,
+          -1.7128554761888646
+        ],
+        "pooled_pval": 1.4210854715202004e-12
+      }
+    ],
+    "exclusions": [
+      {
+        "test_id": "c1_main_n80_eps1",
+        "study": "c1",
+        "candidate_pool_with": [
+          "c4_ipm_n80_eps1",
+          "c6_clip0.4_ipm_n80_eps1",
+          "c15d_ipm4_n80_eps1"
+        ],
+        "reason": "Excluded from pooling: legacy harness (capstone_matched_study.py), older seed schema (seed_base 5000, 20 reps), omitted attack_scale metadata field (records ipm_epsilon: 4.0), and unhashed feature paths."
+      },
+      {
+        "test_id": "c10_signflip_repeat_n80_eps1",
+        "study": "c10",
+        "candidate_pool_with": null,
+        "reason": "Excluded from pooling: repeats exploratory C3 sign-flip run which is unregistered and outside the 55 canonical tests."
+      },
+      {
+        "test_id": "c10_cifar_repeat_n80_eps1",
+        "study": "c10",
+        "candidate_pool_with": null,
+        "reason": "Excluded from pooling: repeats exploratory C3 CIFAR-10 run which is unregistered and outside the 55 canonical tests."
+      }
+    ],
+    "holm_tally": {
+      "pays": 3,
+      "costs": 30,
+      "unresolved": 14,
+      "total": 47
+    },
+    "bh_tally": {
+      "pays": 3,
+      "costs": 36,
+      "unresolved": 8,
+      "total": 47
+    },
+    "units": [
+      {
+        "unit_id": "pooled_adaptive_pgd_frac0.2_n80_eps1",
+        "is_pooled": true,
+        "source_test_ids": [
+          "c16_pgd_frac0.2_n80_eps1",
+          "c17_pgd_frac0.2_n80_eps1"
+        ],
+        "attack_category": "adaptive",
+        "stats": {
+          "mean": -0.7573351079372136,
+          "se": 0.6047158035696131,
+          "sd": 6.624329729898803,
+          "n": 120,
+          "df": 118,
+          "t_stat": -1.2523818684193384,
+          "ci95": [
+            -1.954837032442922,
+            0.44016681656849477
+          ],
+          "p_val": 0.21290722726093803,
+          "pooled_k": 2
+        },
+        "holm_p": 1.0,
+        "holm_label": "unresolved",
+        "bh_q": 0.23271255072707178,
+        "bh_label": "unresolved"
+      },
+      {
+        "unit_id": "pooled_adaptive_pgd_frac0.3_n80_eps1",
+        "is_pooled": true,
+        "source_test_ids": [
+          "c16_pgd_frac0.3_n80_eps1",
+          "c17_pgd_frac0.3_n80_eps1"
+        ],
+        "attack_category": "adaptive",
+        "stats": {
+          "mean": 1.7960861120028748,
+          "se": 0.5886322789488277,
+          "sd": 6.448143545118926,
+          "n": 120,
+          "df": 118,
+          "t_stat": 3.0512871553872363,
+          "ci95": [
+            0.6304339449742062,
+            2.961738279031543
+          ],
+          "p_val": 0.002815016706548601,
+          "pooled_k": 2
+        },
+        "holm_p": 0.042225250598229014,
+        "holm_label": "trimming pays",
+        "bh_q": 0.004009266218417704,
+        "bh_label": "trimming pays"
+      },
+      {
+        "unit_id": "pooled_fang_kermany_n80_clip0.4_eps1",
+        "is_pooled": true,
+        "source_test_ids": [
+          "c5_fangtrim_n80_eps1",
+          "c6_clip0.4_fang_n80_eps1"
+        ],
+        "attack_category": "standard",
+        "stats": {
+          "mean": -4.555389266393621,
+          "se": 0.3215675281376156,
+          "sd": 2.8761874090891393,
+          "n": 80,
+          "df": 78,
+          "t_stat": -14.166197976445343,
+          "ci95": [
+            -5.195581037211412,
+            -3.9151974955758293
+          ],
+          "p_val": 0.0,
+          "pooled_k": 2
+        },
+        "holm_p": 0.0,
+        "holm_label": "trimming costs",
+        "bh_q": 0.0,
+        "bh_label": "trimming costs"
+      },
+      {
+        "unit_id": "pooled_ipm_kermany_n160_clip0.4_eps1",
+        "is_pooled": true,
+        "source_test_ids": [
+          "c4_ipm_n160_eps1",
+          "c19_ipm_n160_eps1"
+        ],
+        "attack_category": "standard",
+        "stats": {
+          "mean": -1.1644925427496162,
+          "se": 0.3944457630214802,
+          "sd": 3.5280301582112106,
+          "n": 80,
+          "df": 78,
+          "t_stat": -2.952224746514014,
+          "ci95": [
+            -1.9497737338661196,
+            -0.3792113516331128
+          ],
+          "p_val": 0.004166356767904222,
+          "pooled_k": 2
+        },
+        "holm_p": 0.05832899475065911,
+        "holm_label": "unresolved",
+        "bh_q": 0.005759375532102895,
+        "bh_label": "trimming costs"
+      },
+      {
+        "unit_id": "pooled_ipm_kermany_n320_clip0.4_eps1",
+        "is_pooled": true,
+        "source_test_ids": [
+          "c4_ipm_n320_eps1",
+          "c19_ipm_n320_eps1"
+        ],
+        "attack_category": "standard",
+        "stats": {
+          "mean": -0.8190388790522264,
+          "se": 0.43742669142008545,
+          "sd": 3.9124632687525405,
+          "n": 80,
+          "df": 78,
+          "t_stat": -1.8724026108083498,
+          "ci95": [
+            -1.6898885254858982,
+            0.0518107673814453
+          ],
+          "p_val": 0.06489859181425106,
+          "pooled_k": 2
+        },
+        "holm_p": 0.5191887345140085,
+        "holm_label": "unresolved",
+        "bh_q": 0.076255845381745,
+        "bh_label": "unresolved"
+      },
+      {
+        "unit_id": "pooled_ipm_kermany_n80_clip0.4_eps1",
+        "is_pooled": true,
+        "source_test_ids": [
+          "c4_ipm_n80_eps1",
+          "c6_clip0.4_ipm_n80_eps1",
+          "c15d_ipm4_n80_eps1"
+        ],
+        "attack_category": "standard",
+        "stats": {
+          "mean": -1.2052908178764872,
+          "se": 0.19856311978021038,
+          "sd": 2.1751499958444294,
+          "n": 120,
+          "df": 117,
+          "t_stat": -6.070063862869521,
+          "ci95": [
+            -1.5985346716322857,
+            -0.8120469641206887
+          ],
+          "p_val": 1.6245718992280445e-08,
+          "pooled_k": 3
+        },
+        "holm_p": 6.010916027143764e-07,
+        "holm_label": "trimming costs",
+        "bh_q": 6.941352660338007e-08,
+        "bh_label": "trimming costs"
+      },
+      {
+        "unit_id": "pooled_tuned_ipm_kermany_n80_clip0.8_eps1",
+        "is_pooled": true,
+        "source_test_ids": [
+          "c13_n80_eps1",
+          "c14_n80_eps1"
+        ],
+        "attack_category": "standard",
+        "stats": {
+          "mean": -2.2429832835990307,
+          "se": 0.26628253657202955,
+          "sd": 2.3817034119845277,
+          "n": 80,
+          "df": 78,
+          "t_stat": -8.423321005102048,
+          "ci95": [
+            -2.7731110910091967,
+            -1.7128554761888646
+          ],
+          "p_val": 1.4210854715202004e-12,
+          "pooled_k": 2
+        },
+        "holm_p": 6.252776074688882e-11,
+        "holm_label": "trimming costs",
+        "bh_q": 1.6697754290362354e-11,
+        "bh_label": "trimming costs"
+      },
+      {
+        "unit_id": "c1_main_n80_eps1",
+        "is_pooled": false,
+        "source_test_ids": [
+          "c1_main_n80_eps1"
+        ],
+        "attack_category": "standard",
+        "stats": {
+          "mean": -0.7264949999999998,
+          "sd": 2.199273001046386,
+          "se": 0.49177239314196847,
+          "n": 20,
+          "df": 19,
+          "t_stat": -1.4772992752976069,
+          "ci95": [
+            -1.7557864481400784,
+            0.302796448140079
+          ],
+          "p_val": 0.155980029575288
+        },
+        "holm_p": 0.935880177451728,
+        "holm_label": "unresolved",
+        "bh_q": 0.17454908071520325,
+        "bh_label": "unresolved"
+      },
+      {
+        "unit_id": "c5_alie_n80_eps1",
+        "is_pooled": false,
+        "source_test_ids": [
+          "c5_alie_n80_eps1"
+        ],
+        "attack_category": "standard",
+        "stats": {
+          "mean": -4.87713,
+          "sd": 3.2896268589894233,
+          "se": 0.5201356763236064,
+          "n": 40,
+          "df": 39,
+          "t_stat": -9.376649635864734,
+          "ci95": [
+            -5.929203709686937,
+            -3.8250562903130634
+          ],
+          "p_val": 1.5331291791653712e-11
+        },
+        "holm_p": 6.592455470411096e-10,
+        "holm_label": "trimming costs",
+        "bh_q": 1.441141428415449e-10,
+        "bh_label": "trimming costs"
+      },
+      {
+        "unit_id": "c5_minmax_n80_eps1",
+        "is_pooled": false,
+        "source_test_ids": [
+          "c5_minmax_n80_eps1"
+        ],
+        "attack_category": "standard",
+        "stats": {
+          "mean": -6.447642499999999,
+          "sd": 4.610296995766442,
+          "se": 0.7289519598226806,
+          "n": 40,
+          "df": 39,
+          "t_stat": -8.84508562343176,
+          "ci95": [
+            -7.922087010276335,
+            -4.973197989723663
+          ],
+          "p_val": 7.335310137079887e-11
+        },
+        "holm_p": 2.860770953461156e-09,
+        "holm_label": "trimming costs",
+        "bh_q": 3.830661960475052e-10,
+        "bh_label": "trimming costs"
+      },
+      {
+        "unit_id": "c6_clip2_fang_n80_eps1",
+        "is_pooled": false,
+        "source_test_ids": [
+          "c6_clip2_fang_n80_eps1"
+        ],
+        "attack_category": "standard",
+        "stats": {
+          "mean": -4.866457500000001,
+          "sd": 2.9625455241238754,
+          "se": 0.4684195764084377,
+          "n": 40,
+          "df": 39,
+          "t_stat": -10.389099314151425,
+          "ci95": [
+            -5.813925523968813,
+            -3.9189894760311894
+          ],
+          "p_val": 8.586464872450961e-13
+        },
+        "holm_p": 3.863909192602932e-11,
+        "holm_label": "trimming costs",
+        "bh_q": 1.3452128300173172e-11,
+        "bh_label": "trimming costs"
+      },
+      {
+        "unit_id": "c6_clip2_ipm_n80_eps1",
+        "is_pooled": false,
+        "source_test_ids": [
+          "c6_clip2_ipm_n80_eps1"
+        ],
+        "attack_category": "standard",
+        "stats": {
+          "mean": -1.7307725,
+          "sd": 2.2864453830645464,
+          "se": 0.36151875780300735,
+          "n": 40,
+          "df": 39,
+          "t_stat": -4.787504002608637,
+          "ci95": [
+            -2.4620132088311113,
+            -0.999531791168889
+          ],
+          "p_val": 2.443097455517851e-05
+        },
+        "holm_p": 0.0007329292366553553,
+        "holm_label": "trimming costs",
+        "bh_q": 6.379198911629944e-05,
+        "bh_label": "trimming costs"
+      },
+      {
+        "unit_id": "c6_clip8_fang_n80_eps1",
+        "is_pooled": false,
+        "source_test_ids": [
+          "c6_clip8_fang_n80_eps1"
+        ],
+        "attack_category": "standard",
+        "stats": {
+          "mean": -3.8888825,
+          "sd": 2.7235974364505013,
+          "se": 0.43063856642896436,
+          "n": 40,
+          "df": 39,
+          "t_stat": -9.03050214997752,
+          "ci95": [
+            -4.759931218133513,
+            -3.017833781866487
+          ],
+          "p_val": 4.232170169871097e-11
+        },
+        "holm_p": 1.7351897696471497e-09,
+        "holm_label": "trimming costs",
+        "bh_q": 2.841599971199165e-10,
+        "bh_label": "trimming costs"
+      },
+      {
+        "unit_id": "c6_clip8_ipm_n80_eps1",
+        "is_pooled": false,
+        "source_test_ids": [
+          "c6_clip8_ipm_n80_eps1"
+        ],
+        "attack_category": "standard",
+        "stats": {
+          "mean": -1.0523500000000001,
+          "sd": 2.257374711518921,
+          "se": 0.3569222810432662,
+          "n": 40,
+          "df": 39,
+          "t_stat": -2.9484009710013988,
+          "ci95": [
+            -1.7742934570250228,
+            -0.3304065429749775
+          ],
+          "p_val": 0.005372804218250815
+        },
+        "holm_p": 0.06881554877889662,
+        "holm_label": "unresolved",
+        "bh_q": 0.007014494396049675,
+        "bh_label": "trimming costs"
+      },
+      {
+        "unit_id": "c7_ipm_frac0.1_n80_eps1",
+        "is_pooled": false,
+        "source_test_ids": [
+          "c7_ipm_frac0.1_n80_eps1"
+        ],
+        "attack_category": "standard",
+        "stats": {
+          "mean": -3.9957275,
+          "sd": 2.8310847687213276,
+          "se": 0.44763380590852087,
+          "n": 40,
+          "df": 39,
+          "t_stat": -8.926330959053109,
+          "ci95": [
+            -4.901152334712662,
+            -3.0903026652873384
+          ],
+          "p_val": 5.7614801818317574e-11
+        },
+        "holm_p": 2.304592072732703e-09,
+        "holm_label": "trimming costs",
+        "bh_q": 3.3848696068261575e-10,
+        "bh_label": "trimming costs"
+      },
+      {
+        "unit_id": "c7_ipm_frac0.3_n80_eps1",
+        "is_pooled": false,
+        "source_test_ids": [
+          "c7_ipm_frac0.3_n80_eps1"
+        ],
+        "attack_category": "standard",
+        "stats": {
+          "mean": -1.714739999999999,
+          "sd": 2.9111273502959336,
+          "se": 0.46028964928729993,
+          "n": 40,
+          "df": 39,
+          "t_stat": -3.72534990229534,
+          "ci95": [
+            -2.645763694200325,
+            -0.7837163057996733
+          ],
+          "p_val": 0.0006165269447193644
+        },
+        "holm_p": 0.012947065839106653,
+        "holm_label": "trimming costs",
+        "bh_q": 0.001073213570437412,
+        "bh_label": "trimming costs"
+      },
+      {
+        "unit_id": "c7_signflip_frac0.1_n80_eps1",
+        "is_pooled": false,
+        "source_test_ids": [
+          "c7_signflip_frac0.1_n80_eps1"
+        ],
+        "attack_category": "standard",
+        "stats": {
+          "mean": -3.664532500000001,
+          "sd": 2.4930593259613416,
+          "se": 0.39418729059809937,
+          "n": 40,
+          "df": 39,
+          "t_stat": -9.296424789444163,
+          "ci95": [
+            -4.461851553486667,
+            -2.8672134465133343
+          ],
+          "p_val": 1.9373391779708982e-11
+        },
+        "holm_p": 8.136824547477772e-10,
+        "holm_label": "trimming costs",
+        "bh_q": 1.5175823560772034e-10,
+        "bh_label": "trimming costs"
+      },
+      {
+        "unit_id": "c7_signflip_frac0.3_n80_eps1",
+        "is_pooled": false,
+        "source_test_ids": [
+          "c7_signflip_frac0.3_n80_eps1"
+        ],
+        "attack_category": "standard",
+        "stats": {
+          "mean": -1.6292750000000011,
+          "sd": 1.9371404033873996,
+          "se": 0.3062887911120768,
+          "n": 40,
+          "df": 39,
+          "t_stat": -5.319407850624931,
+          "ci95": [
+            -2.2488025566914343,
+            -1.009747443308568
+          ],
+          "p_val": 4.551213332648629e-06
+        },
+        "holm_p": 0.00014563882664475614,
+        "holm_label": "trimming costs",
+        "bh_q": 1.3369189164655348e-05,
+        "bh_label": "trimming costs"
+      },
+      {
+        "unit_id": "c8_dirichlet_a0.1_ipm_n80_eps1",
+        "is_pooled": false,
+        "source_test_ids": [
+          "c8_dirichlet_a0.1_ipm_n80_eps1"
+        ],
+        "attack_category": "standard",
+        "stats": {
+          "mean": -0.7104650000000012,
+          "sd": 2.5910782258723377,
+          "se": 0.40968543947124053,
+          "n": 40,
+          "df": 39,
+          "t_stat": -1.734171956213433,
+          "ci95": [
+            -1.5391320184897486,
+            0.1182020184897461
+          ],
+          "p_val": 0.09078678780069649
+        },
+        "holm_p": 0.6355075146048754,
+        "holm_label": "unresolved",
+        "bh_q": 0.10407265918616426,
+        "bh_label": "unresolved"
+      },
+      {
+        "unit_id": "c8_dirichlet_a0.5_ipm_n80_eps1",
+        "is_pooled": false,
+        "source_test_ids": [
+          "c8_dirichlet_a0.5_ipm_n80_eps1"
+        ],
+        "attack_category": "standard",
+        "stats": {
+          "mean": -0.11751999999999914,
+          "sd": 3.235830874728492,
+          "se": 0.5116297843618507,
+          "n": 40,
+          "df": 39,
+          "t_stat": -0.22969733895883396,
+          "ci95": [
+            -1.1523889192490795,
+            0.9173489192490811
+          ],
+          "p_val": 0.819527435881215
+        },
+        "holm_p": 1.0,
+        "holm_label": "unresolved",
+        "bh_q": 0.819527435881215,
+        "bh_label": "unresolved"
+      },
+      {
+        "unit_id": "c8_dirichlet_a1_ipm_n80_eps1",
+        "is_pooled": false,
+        "source_test_ids": [
+          "c8_dirichlet_a1_ipm_n80_eps1"
+        ],
+        "attack_category": "standard",
+        "stats": {
+          "mean": -1.2233049999999999,
+          "sd": 1.797523167562265,
+          "se": 0.28421336782086265,
+          "n": 40,
+          "df": 39,
+          "t_stat": -4.304178263603135,
+          "ci95": [
+            -1.798180798444326,
+            -0.6484292015556735
+          ],
+          "p_val": 0.00010914660859406844
+        },
+        "holm_p": 0.0026195186062576425,
+        "holm_label": "trimming costs",
+        "bh_q": 0.00021374544183005068,
+        "bh_label": "trimming costs"
+      },
+      {
+        "unit_id": "c9_fixedvol_ipm_n80_eps1",
+        "is_pooled": false,
+        "source_test_ids": [
+          "c9_fixedvol_ipm_n80_eps1"
+        ],
+        "attack_category": "standard",
+        "stats": {
+          "mean": -1.0950799999999996,
+          "sd": 2.489590525408773,
+          "se": 0.393638825073351,
+          "n": 40,
+          "df": 39,
+          "t_stat": -2.781941033880338,
+          "ci95": [
+            -1.8912896772498047,
+            -0.29887032275019454
+          ],
+          "p_val": 0.00828282883472653
+        },
+        "holm_p": 0.09111111718199183,
+        "holm_label": "unresolved",
+        "bh_q": 0.010521431222490456,
+        "bh_label": "trimming costs"
+      },
+      {
+        "unit_id": "c9_fixedvol_ipm_n160_eps1",
+        "is_pooled": false,
+        "source_test_ids": [
+          "c9_fixedvol_ipm_n160_eps1"
+        ],
+        "attack_category": "standard",
+        "stats": {
+          "mean": -3.27991,
+          "sd": 3.0251339639588597,
+          "se": 0.47831567766218586,
+          "n": 40,
+          "df": 39,
+          "t_stat": -6.8572078089325395,
+          "ci95": [
+            -4.247394778118532,
+            -2.3124252218814676
+          ],
+          "p_val": 3.367619427763202e-08
+        },
+        "holm_p": 1.1786667997171207e-06,
+        "holm_label": "trimming costs",
+        "bh_q": 1.2175239469605424e-07,
+        "bh_label": "trimming costs"
+      },
+      {
+        "unit_id": "c9_fixedvol_ipm_n320_eps1",
+        "is_pooled": false,
+        "source_test_ids": [
+          "c9_fixedvol_ipm_n320_eps1"
+        ],
+        "attack_category": "standard",
+        "stats": {
+          "mean": -0.30448499999999934,
+          "sd": 3.961582214705609,
+          "se": 0.6263811468241959,
+          "n": 40,
+          "df": 39,
+          "t_stat": -0.4861017952787427,
+          "ci95": [
+            -1.571460458163512,
+            0.9624904581635135
+          ],
+          "p_val": 0.6296152705246714
+        },
+        "holm_p": 1.0,
+        "holm_label": "unresolved",
+        "bh_q": 0.6433025590143382,
+        "bh_label": "unresolved"
+      },
+      {
+        "unit_id": "c10_signflip_repeat_n80_eps1",
+        "is_pooled": false,
+        "source_test_ids": [
+          "c10_signflip_repeat_n80_eps1"
+        ],
+        "attack_category": "standard",
+        "stats": {
+          "mean": -1.6720050000000004,
+          "sd": 2.4154627374215067,
+          "se": 0.3819181926758595,
+          "n": 40,
+          "df": 39,
+          "t_stat": -4.377913993269914,
+          "ci95": [
+            -2.4445074605223107,
+            -0.8995025394776901
+          ],
+          "p_val": 8.708077621610855e-05
+        },
+        "holm_p": 0.002264100181618822,
+        "holm_label": "trimming costs",
+        "bh_q": 0.0001860362037344137,
+        "bh_label": "trimming costs"
+      },
+      {
+        "unit_id": "c10_cifar_repeat_n80_eps1",
+        "is_pooled": false,
+        "source_test_ids": [
+          "c10_cifar_repeat_n80_eps1"
+        ],
+        "attack_category": "standard",
+        "stats": {
+          "mean": -1.4929999999999999,
+          "sd": 0.31148280604479367,
+          "se": 0.04924975595410056,
+          "n": 40,
+          "df": 39,
+          "t_stat": -30.31487102984704,
+          "ci95": [
+            -1.5926170341823853,
+            -1.3933829658176144
+          ],
+          "p_val": 0.0
+        },
+        "holm_p": 0.0,
+        "holm_label": "trimming costs",
+        "bh_q": 0.0,
+        "bh_label": "trimming costs"
+      },
+      {
+        "unit_id": "c11_ipm_T16_n80_eps1",
+        "is_pooled": false,
+        "source_test_ids": [
+          "c11_ipm_T16_n80_eps1"
+        ],
+        "attack_category": "standard",
+        "stats": {
+          "mean": -0.33654000000000056,
+          "sd": 2.8334279114048773,
+          "se": 0.44800428929665964,
+          "n": 40,
+          "df": 39,
+          "t_stat": -0.7511981649290648,
+          "ci95": [
+            -1.2427142080978753,
+            0.569634208097874
+          ],
+          "p_val": 0.4570425559583162
+        },
+        "holm_p": 1.0,
+        "holm_label": "unresolved",
+        "bh_q": 0.47735555844535255,
+        "bh_label": "unresolved"
+      },
+      {
+        "unit_id": "c11_ipm_T32_n80_eps1",
+        "is_pooled": false,
+        "source_test_ids": [
+          "c11_ipm_T32_n80_eps1"
+        ],
+        "attack_category": "standard",
+        "stats": {
+          "mean": -0.7745775000000005,
+          "sd": 1.969495083086342,
+          "se": 0.31140451515277023,
+          "n": 40,
+          "df": 39,
+          "t_stat": -2.4873675952322167,
+          "ci95": [
+            -1.4044525852579581,
+            -0.14470241474204293
+          ],
+          "p_val": 0.017253339908924303
+        },
+        "holm_p": 0.17253339908924303,
+        "holm_label": "unresolved",
+        "bh_q": 0.0213396572557748,
+        "bh_label": "trimming costs"
+      },
+      {
+        "unit_id": "c13_n160_eps1",
+        "is_pooled": false,
+        "source_test_ids": [
+          "c13_n160_eps1"
+        ],
+        "attack_category": "standard",
+        "stats": {
+          "mean": -1.8375975000000004,
+          "sd": 2.1982257657422437,
+          "se": 0.3475700115506613,
+          "n": 40,
+          "df": 39,
+          "t_stat": -5.286985179767601,
+          "ci95": [
+            -2.5406242064405946,
+            -1.1345707935594065
+          ],
+          "p_val": 5.045458825847504e-06
+        },
+        "holm_p": 0.00015640922360127263,
+        "holm_label": "trimming costs",
+        "bh_q": 1.3949209694990159e-05,
+        "bh_label": "trimming costs"
+      },
+      {
+        "unit_id": "c15d_ipm10_n80_eps1",
+        "is_pooled": false,
+        "source_test_ids": [
+          "c15d_ipm10_n80_eps1"
+        ],
+        "attack_category": "standard",
+        "stats": {
+          "mean": -1.5544724999999988,
+          "sd": 2.203099980620257,
+          "se": 0.34834069259164135,
+          "n": 40,
+          "df": 39,
+          "t_stat": -4.462506198844537,
+          "ci95": [
+            -2.2590580559844273,
+            -0.8498869440155701
+          ],
+          "p_val": 6.712198267710967e-05
+        },
+        "holm_p": 0.001812293532281961,
+        "holm_label": "trimming costs",
+        "bh_q": 0.0001502253898011502,
+        "bh_label": "trimming costs"
+      },
+      {
+        "unit_id": "c15d_signflip10_n80_eps1",
+        "is_pooled": false,
+        "source_test_ids": [
+          "c15d_signflip10_n80_eps1"
+        ],
+        "attack_category": "standard",
+        "stats": {
+          "mean": -2.4038549999999996,
+          "sd": 2.772816543623062,
+          "se": 0.43842079058222544,
+          "n": 40,
+          "df": 39,
+          "t_stat": -5.48298587028153,
+          "ci95": [
+            -3.2906447522660045,
+            -1.517065247733995
+          ],
+          "p_val": 2.703029530648493e-06
+        },
+        "holm_p": 8.919997451140027e-05,
+        "holm_label": "trimming costs",
+        "bh_q": 8.469492529365277e-06,
+        "bh_label": "trimming costs"
+      },
+      {
+        "unit_id": "c18_pgd_frac0.2_n160_eps1",
+        "is_pooled": false,
+        "source_test_ids": [
+          "c18_pgd_frac0.2_n160_eps1"
+        ],
+        "attack_category": "adaptive",
+        "stats": {
+          "mean": 2.930017500000001,
+          "sd": 8.167425941821138,
+          "se": 0.9131459803553653,
+          "n": 80,
+          "df": 79,
+          "t_stat": 3.2087065628430382,
+          "ci95": [
+            1.1124458914308604,
+            4.747589108569141
+          ],
+          "p_val": 0.0019272283731248674
+        },
+        "holm_p": 0.030835653969997878,
+        "holm_label": "trimming pays",
+        "bh_q": 0.002830616673027149,
+        "bh_label": "trimming pays"
+      },
+      {
+        "unit_id": "c18_pgd_frac0.2_n320_eps1",
+        "is_pooled": false,
+        "source_test_ids": [
+          "c18_pgd_frac0.2_n320_eps1"
+        ],
+        "attack_category": "adaptive",
+        "stats": {
+          "mean": 2.3798049999999997,
+          "sd": 5.167131900404442,
+          "se": 0.5777029089006003,
+          "n": 80,
+          "df": 79,
+          "t_stat": 4.119427067675488,
+          "ci95": [
+            1.2299161235282388,
+            3.529693876471761
+          ],
+          "p_val": 9.285159601279958e-05
+        },
+        "holm_p": 0.0023212899003199894,
+        "holm_label": "trimming pays",
+        "bh_q": 0.00018974021793919914,
+        "bh_label": "trimming pays"
+      },
+      {
+        "unit_id": "c18_pgd_frac0.2_n640_eps1",
+        "is_pooled": false,
+        "source_test_ids": [
+          "c18_pgd_frac0.2_n640_eps1"
+        ],
+        "attack_category": "adaptive",
+        "stats": {
+          "mean": -1.2606812499999993,
+          "sd": 2.797275014067714,
+          "se": 0.31274485416085446,
+          "n": 80,
+          "df": 79,
+          "t_stat": -4.031021560315079,
+          "ci95": [
+            -1.8831843107128652,
+            -0.6381781892871333
+          ],
+          "p_val": 0.00012705146926794697
+        },
+        "holm_p": 0.0029221837931627803,
+        "holm_label": "trimming costs",
+        "bh_q": 0.00023885676222374028,
+        "bh_label": "trimming costs"
+      },
+      {
+        "unit_id": "c19_ipm_n640_eps1",
+        "is_pooled": false,
+        "source_test_ids": [
+          "c19_ipm_n640_eps1"
+        ],
+        "attack_category": "standard",
+        "stats": {
+          "mean": -0.5074800000000007,
+          "sd": 2.996807699587628,
+          "se": 0.47383690201132733,
+          "n": 40,
+          "df": 39,
+          "t_stat": -1.0710014307578541,
+          "ci95": [
+            -1.4659055992766599,
+            0.45094559927665845
+          ],
+          "p_val": 0.2907521929496819
+        },
+        "holm_p": 1.0,
+        "holm_label": "unresolved",
+        "bh_q": 0.31057620610534203,
+        "bh_label": "unresolved"
+      },
+      {
+        "unit_id": "c19_signflip_n160_eps1",
+        "is_pooled": false,
+        "source_test_ids": [
+          "c19_signflip_n160_eps1"
+        ],
+        "attack_category": "standard",
+        "stats": {
+          "mean": -2.3611025,
+          "sd": 3.8812854957780645,
+          "se": 0.6136851208017262,
+          "n": 40,
+          "df": 39,
+          "t_stat": -3.847416891769227,
+          "ci95": [
+            -3.6023978216073127,
+            -1.1198071783926868
+          ],
+          "p_val": 0.0004309166489866456
+        },
+        "holm_p": 0.009480166277706203,
+        "holm_label": "trimming costs",
+        "bh_q": 0.0007789647116297055,
+        "bh_label": "trimming costs"
+      },
+      {
+        "unit_id": "c19_signflip_n320_eps1",
+        "is_pooled": false,
+        "source_test_ids": [
+          "c19_signflip_n320_eps1"
+        ],
+        "attack_category": "standard",
+        "stats": {
+          "mean": -1.1698600000000001,
+          "sd": 3.1448397016586083,
+          "se": 0.49724281666828035,
+          "n": 40,
+          "df": 39,
+          "t_stat": -2.3526936152411726,
+          "ci95": [
+            -2.1756285303284333,
+            -0.16409146967156674
+          ],
+          "p_val": 0.023777515981145303
+        },
+        "holm_p": 0.21399764383030773,
+        "holm_label": "unresolved",
+        "bh_q": 0.02865495515676485,
+        "bh_label": "trimming costs"
+      },
+      {
+        "unit_id": "c19_signflip_n640_eps1",
+        "is_pooled": false,
+        "source_test_ids": [
+          "c19_signflip_n640_eps1"
+        ],
+        "attack_category": "standard",
+        "stats": {
+          "mean": -0.8066300000000004,
+          "sd": 1.3969784812321344,
+          "se": 0.2208816921468165,
+          "n": 40,
+          "df": 39,
+          "t_stat": -3.6518644535910494,
+          "ci95": [
+            -1.2534053931077207,
+            -0.35985460689228005
+          ],
+          "p_val": 0.0007633201768788567
+        },
+        "holm_p": 0.014503083360698277,
+        "holm_label": "trimming costs",
+        "bh_q": 0.0012298105595783518,
+        "bh_label": "trimming costs"
+      },
+      {
+        "unit_id": "c19_alie_n160_eps1",
+        "is_pooled": false,
+        "source_test_ids": [
+          "c19_alie_n160_eps1"
+        ],
+        "attack_category": "standard",
+        "stats": {
+          "mean": -2.2809900000000005,
+          "sd": 3.1501935200466007,
+          "se": 0.4980893296825277,
+          "n": 40,
+          "df": 39,
+          "t_stat": -4.579479752063467,
+          "ci95": [
+            -3.288470764516045,
+            -1.2735092354839561
+          ],
+          "p_val": 4.6738034239490744e-05
+        },
+        "holm_p": 0.0013554029929452316,
+        "holm_label": "trimming costs",
+        "bh_q": 0.00011561513732926658,
+        "bh_label": "trimming costs"
+      },
+      {
+        "unit_id": "c19_alie_n320_eps1",
+        "is_pooled": false,
+        "source_test_ids": [
+          "c19_alie_n320_eps1"
+        ],
+        "attack_category": "standard",
+        "stats": {
+          "mean": -0.8279975,
+          "sd": 1.7727321565063172,
+          "se": 0.28029356479910206,
+          "n": 40,
+          "df": 39,
+          "t_stat": -2.9540367813776243,
+          "ci95": [
+            -1.3949447484638786,
+            -0.2610502515361215
+          ],
+          "p_val": 0.005293503752222817
+        },
+        "holm_p": 0.06881554877889662,
+        "holm_label": "unresolved",
+        "bh_q": 0.007014494396049675,
+        "bh_label": "trimming costs"
+      },
+      {
+        "unit_id": "c19_alie_n640_eps1",
+        "is_pooled": false,
+        "source_test_ids": [
+          "c19_alie_n640_eps1"
+        ],
+        "attack_category": "standard",
+        "stats": {
+          "mean": -0.6516999999999995,
+          "sd": 1.1316567346718729,
+          "se": 0.17893064055159794,
+          "n": 40,
+          "df": 39,
+          "t_stat": -3.6421934107594605,
+          "ci95": [
+            -1.0136213819600777,
+            -0.28977861803992133
+          ],
+          "p_val": 0.0007849854635606501
+        },
+        "holm_p": 0.014503083360698277,
+        "holm_label": "trimming costs",
+        "bh_q": 0.0012298105595783518,
+        "bh_label": "trimming costs"
+      },
+      {
+        "unit_id": "c19_minmax_n160_eps1",
+        "is_pooled": false,
+        "source_test_ids": [
+          "c19_minmax_n160_eps1"
+        ],
+        "attack_category": "standard",
+        "stats": {
+          "mean": -3.167737500000002,
+          "sd": 3.5322888179158114,
+          "se": 0.558503900907887,
+          "n": 40,
+          "df": 39,
+          "t_stat": -5.671826991450953,
+          "ci95": [
+            -4.297418269171494,
+            -2.0380567308285094
+          ],
+          "p_val": 1.4791662454882726e-06
+        },
+        "holm_p": 5.029165234660127e-05,
+        "holm_label": "trimming costs",
+        "bh_q": 4.965772395567772e-06,
+        "bh_label": "trimming costs"
+      },
+      {
+        "unit_id": "c19_minmax_n320_eps1",
+        "is_pooled": false,
+        "source_test_ids": [
+          "c19_minmax_n320_eps1"
+        ],
+        "attack_category": "standard",
+        "stats": {
+          "mean": -1.4369575,
+          "sd": 2.4734571011489885,
+          "se": 0.3910879067174143,
+          "n": 40,
+          "df": 39,
+          "t_stat": -3.674257054024155,
+          "ci95": [
+            -2.2280074578534967,
+            -0.6459075421465034
+          ],
+          "p_val": 0.000715345799208178
+        },
+        "holm_p": 0.01430691598416356,
+        "holm_label": "trimming costs",
+        "bh_q": 0.0012007590200994417,
+        "bh_label": "trimming costs"
+      },
+      {
+        "unit_id": "c19_minmax_n640_eps1",
+        "is_pooled": false,
+        "source_test_ids": [
+          "c19_minmax_n640_eps1"
+        ],
+        "attack_category": "standard",
+        "stats": {
+          "mean": -0.6623950000000003,
+          "sd": 1.2181838265873397,
+          "se": 0.19261177503977875,
+          "n": 40,
+          "df": 39,
+          "t_stat": -3.43901612382317,
+          "ci95": [
+            -1.0519890884651235,
+            -0.272800911534877
+          ],
+          "p_val": 0.0014036489836803945
+        },
+        "holm_p": 0.023862032722566706,
+        "holm_label": "trimming costs",
+        "bh_q": 0.0021281129752573724,
+        "bh_label": "trimming costs"
+      },
+      {
+        "unit_id": "c19_fangtrim_n160_eps1",
+        "is_pooled": false,
+        "source_test_ids": [
+          "c19_fangtrim_n160_eps1"
+        ],
+        "attack_category": "standard",
+        "stats": {
+          "mean": -4.2307775,
+          "sd": 3.439011187751615,
+          "se": 0.5437554126048028,
+          "n": 40,
+          "df": 39,
+          "t_stat": -7.7806627794892345,
+          "ci95": [
+            -5.330626635796576,
+            -3.1309283642034247
+          ],
+          "p_val": 1.8617956065725139e-09
+        },
+        "holm_p": 7.074823304975553e-08,
+        "holm_label": "trimming costs",
+        "bh_q": 8.750439350890815e-09,
+        "bh_label": "trimming costs"
+      },
+      {
+        "unit_id": "c19_fangtrim_n320_eps1",
+        "is_pooled": false,
+        "source_test_ids": [
+          "c19_fangtrim_n320_eps1"
+        ],
+        "attack_category": "standard",
+        "stats": {
+          "mean": -3.5309824999999995,
+          "sd": 3.2005522527380212,
+          "se": 0.5060517444517513,
+          "n": 40,
+          "df": 39,
+          "t_stat": -6.977512751834127,
+          "ci95": [
+            -4.554568768571319,
+            -2.5073962314286797
+          ],
+          "p_val": 2.3009849359212353e-08
+        },
+        "holm_p": 8.283545769316447e-07,
+        "holm_label": "trimming costs",
+        "bh_q": 9.012190999024838e-08,
+        "bh_label": "trimming costs"
+      },
+      {
+        "unit_id": "c19_fangtrim_n640_eps1",
+        "is_pooled": false,
+        "source_test_ids": [
+          "c19_fangtrim_n640_eps1"
+        ],
+        "attack_category": "standard",
+        "stats": {
+          "mean": -2.1474374999999997,
+          "sd": 3.0252895251730525,
+          "se": 0.47834027404980733,
+          "n": 40,
+          "df": 39,
+          "t_stat": -4.489351234883469,
+          "ci95": [
+            -3.11497202900844,
+            -1.1799029709915596
+          ],
+          "p_val": 6.178378589138944e-05
+        },
+        "holm_p": 0.0017299460049589044,
+        "holm_label": "trimming costs",
+        "bh_q": 0.0001451918968447652,
+        "bh_label": "trimming costs"
+      }
+    ]
+  },
+  "random_effects_standard": {
+    "k": 48,
+    "mu_re": -1.9721053908690214,
+    "se_re": 0.15179005192141085,
+    "z_stat": -12.992323053490205,
+    "ci95": [
+      -2.2696084258464513,
+      -1.6746023558915912
+    ],
+    "p_val": 0.0,
+    "Q": 511.9067713684512,
+    "df_Q": 47,
+    "I2": 90.81864069225777,
+    "tau2": 0.9146515849168346
+  },
+  "random_effects_adaptive": {
+    "k": 7,
+    "mu_re": 0.8630470802823995,
+    "se_re": 0.7934253634481492,
+    "z_stat": 1.0877482874150646,
+    "ci95": [
+      -0.6920380564965756,
+      2.4181322170613746
+    ],
+    "p_val": 0.27670624428928603,
+    "Q": 58.215831952277746,
+    "df_Q": 6,
+    "I2": 89.69352528549538,
+    "tau2": 3.771536773406002
+  },
+  "predictions": {
+    "prediction_1_c18_n320_pays_joint_holm": {
+      "prediction": "C18 N = 320 resolves as 'trimming pays' under joint Holm across 55",
+      "observed_mean": 2.3798049999999997,
+      "observed_holm_p": 0.002878399476396787,
+      "observed_label": "trimming pays",
+      "confirmed": true
+    },
+    "prediction_2_c18_n160_not_paying_joint_holm": {
+      "prediction": "C18 N = 160 does not resolve as 'trimming pays' under joint Holm across 55",
+      "observed_mean": 2.930017500000001,
+      "observed_holm_p": 0.04239902420874708,
+      "observed_label": "trimming pays",
+      "confirmed": false
+    },
+    "prediction_3_standard_attacks_pooled_d_strictly_negative": {
+      "prediction": "Pooled standard-attack D is below 0 with 95% CI excluding 0",
+      "observed_pooled_mean": -1.9721053908690214,
+      "observed_ci95": [
+        -2.2696084258464513,
+        -1.6746023558915912
+      ],
+      "confirmed": true
+    },
+    "prediction_4_adaptive_attack_pooled_d_no_direction": {
+      "prediction": "No directional prediction for pooled adaptive-attack D",
+      "observed_pooled_mean": 0.8630470802823995,
+      "observed_ci95": [
+        -0.6920380564965756,
+        2.4181322170613746
+      ],
+      "confirmed": true
+    }
+  },
+  "statistical_assumptions": {
+    "holm_fwer": {
+      "validity": "Valid under arbitrary dependence (Bonferroni inequality holds for arbitrary joint distributions).",
+      "notes": "Shared seed streams across arms within studies do not compromise the nominal FWER <= 0.05 guarantee."
+    },
+    "benjamini_hochberg_fdr": {
+      "validity": "Controls FDR <= 0.05 under independence and Positive Regression Dependency on each test from the subset of true nulls (PRDS; Benjamini & Yekutieli 2001).",
+      "notes": "Shared seed streams can correlate test statistics. PRDS has not been established for these two-sided tests, so this is a sensitivity analysis."
+    },
+    "dersimonian_laird_meta_analysis": {
+      "validity": "Standard DerSimonian-Laird model assumes independent effect estimates (Cov(y_i, y_j) = 0 for i != j).",
+      "violation": "Multi-arm studies share random seeds across settings (C19, C18, C15 arm D, and within C16 and C17).",
+      "consequence": "The standard errors omit cross-test covariance, so the nominal intervals and heterogeneity statistics can be miscalibrated.",
+      "role": "Treated strictly as exploratory descriptive summaries of central tendency and heterogeneity across the benchmark suite, not confirmatory inferential statistics."
+    },
+    "hc3_covariance": {
+      "validity": "HC3 heteroskedasticity-consistent estimators assume independent residuals (Cov(e_i, e_j) = 0).",
+      "violation": "Common random numbers induce clustering across seeds and cohort sizes.",
+      "role": "Not applied for primary inference; cluster-robust variance or linear mixed models would be required if fitting meta-regressions."
+    },
+    "shared_seed_families": [
+      {
+        "study": "c19",
+        "shared_seeds": "All 15 tests across all 3 cohort sizes N in {160, 320, 640} and all 5 attack types share identical seed_base 270000 and identical first seed vector {'partition': 270000, 'init': 270000, 'client': 270000, 'attack': 271000, 'noise': 272000}."
+      },
+      {
+        "study": "c18",
+        "shared_seeds": "Cohort sizes N in {160, 320, 640} share seed base 260000 and first seed vector {'partition': 260000, 'init': 260000, 'client': 260000, 'attack': 261000, 'noise': 262000}."
+      },
+      {
+        "study": "c15",
+        "shared_seeds": "Arm D tests (ipm4, ipm10, signflip10) share seed base 234000 and first seed vector {'partition': 234000, 'init': 234000, 'client': 234000, 'attack': 235000, 'noise': 236000}."
+      },
+      {
+        "study": "c16_c17",
+        "shared_seeds": "C16 frac 0.2 and frac 0.3 share seed base 240000; C17 frac 0.2 and frac 0.3 share seed base 250000."
+      }
+    ]
+  },
+  "decision_text": "The paper's '2 of 55' tally is replaced by the joint-Holm count: 2 pay, 33 cost, 20 unresolved (across 55 registered tests at epsilon = 1.0).",
+  "tests": [
+    {
+      "test_id": "c1_main_n80_eps1",
+      "study": "c1",
+      "config_name": "main_n80_eps1",
+      "attack_category": "standard",
+      "attack_name": "ipm",
+      "cohort_size": 80,
+      "relative_path": "results/capstone/2026-10-05-final/main_n80_eps1.json",
+      "repeat_key": null,
+      "stats": {
+        "mean": -0.7264949999999998,
+        "sd": 2.199273001046386,
+        "se": 0.49177239314196847,
+        "n": 20,
+        "df": 19,
+        "t_stat": -1.4772992752976069,
+        "ci95": [
+          -1.7557864481400784,
+          0.302796448140079
+        ],
+        "p_val": 0.155980029575288
+      },
+      "holm_p": 1.0,
+      "holm_label": "unresolved",
+      "bh_q": 0.17872711722168416,
+      "bh_label": "unresolved"
+    },
+    {
+      "test_id": "c4_ipm_n80_eps1",
+      "study": "c4",
+      "config_name": "c4_ipm_n80_eps1",
+      "attack_category": "standard",
+      "attack_name": "ipm",
+      "cohort_size": 80,
+      "relative_path": "results/capstone/2026-11-16-c4-price-map/c4_ipm_n80_eps1.json",
+      "repeat_key": "ipm_kermany_n80_clip0.4_eps1",
+      "stats": {
+        "mean": -1.0202974999999992,
+        "sd": 2.065708807697425,
+        "se": 0.32661724074973125,
+        "n": 40,
+        "df": 39,
+        "t_stat": -3.1238323416668528,
+        "ci95": [
+          -1.6809432271919404,
+          -0.3596517728080578
+        ],
+        "p_val": 0.0033608843443100334
+      },
+      "holm_p": 0.06721768688620067,
+      "holm_label": "unresolved",
+      "bh_q": 0.005134684414918106,
+      "bh_label": "trimming costs"
+    },
+    {
+      "test_id": "c4_ipm_n160_eps1",
+      "study": "c4",
+      "config_name": "c4_ipm_n160_eps1",
+      "attack_category": "standard",
+      "attack_name": "ipm",
+      "cohort_size": 160,
+      "relative_path": "results/capstone/2026-11-16-c4-price-map/c4_ipm_n160_eps1.json",
+      "repeat_key": "ipm_kermany_n160_clip0.4_eps1",
+      "stats": {
+        "mean": -2.3504250000000004,
+        "sd": 4.557208798846291,
+        "se": 0.7205579788657198,
+        "n": 40,
+        "df": 39,
+        "t_stat": -3.261951250196365,
+        "ci95": [
+          -3.8078910812117304,
+          -0.8929589187882703
+        ],
+        "p_val": 0.002302802187893249
+      },
+      "holm_p": 0.04835884594575823,
+      "holm_label": "trimming costs",
+      "bh_q": 0.0036186891524036774,
+      "bh_label": "trimming costs"
+    },
+    {
+      "test_id": "c4_ipm_n320_eps1",
+      "study": "c4",
+      "config_name": "c4_ipm_n320_eps1",
+      "attack_category": "standard",
+      "attack_name": "ipm",
+      "cohort_size": 320,
+      "relative_path": "results/capstone/2026-11-16-c4-price-map/c4_ipm_n320_eps1.json",
+      "repeat_key": "ipm_kermany_n320_clip0.4_eps1",
+      "stats": {
+        "mean": -1.2873974999999995,
+        "sd": 4.312368225529643,
+        "se": 0.6818452851006173,
+        "n": 40,
+        "df": 39,
+        "t_stat": -1.88810794491308,
+        "ci95": [
+          -2.666559767042893,
+          0.09176476704289405
+        ],
+        "p_val": 0.06646715865027009
+      },
+      "holm_p": 0.6646715865027009,
+      "holm_label": "unresolved",
+      "bh_q": 0.07947160273401858,
+      "bh_label": "unresolved"
+    },
+    {
+      "test_id": "c5_alie_n80_eps1",
+      "study": "c5",
+      "config_name": "c5_alie_n80_eps1",
+      "attack_category": "standard",
+      "attack_name": "alie",
+      "cohort_size": 80,
+      "relative_path": "results/capstone/2026-11-16-c5-attacks/c5_alie_n80_eps1.json",
+      "repeat_key": null,
+      "stats": {
+        "mean": -4.87713,
+        "sd": 3.2896268589894233,
+        "se": 0.5201356763236064,
+        "n": 40,
+        "df": 39,
+        "t_stat": -9.376649635864734,
+        "ci95": [
+          -5.929203709686937,
+          -3.8250562903130634
+        ],
+        "p_val": 1.5331291791653712e-11
+      },
+      "holm_p": 7.97227173165993e-10,
+      "holm_label": "trimming costs",
+      "bh_q": 2.1080526213523854e-10,
+      "bh_label": "trimming costs"
+    },
+    {
+      "test_id": "c5_minmax_n80_eps1",
+      "study": "c5",
+      "config_name": "c5_minmax_n80_eps1",
+      "attack_category": "standard",
+      "attack_name": "minmax",
+      "cohort_size": 80,
+      "relative_path": "results/capstone/2026-11-16-c5-attacks/c5_minmax_n80_eps1.json",
+      "repeat_key": null,
+      "stats": {
+        "mean": -6.447642499999999,
+        "sd": 4.610296995766442,
+        "se": 0.7289519598226806,
+        "n": 40,
+        "df": 39,
+        "t_stat": -8.84508562343176,
+        "ci95": [
+          -7.922087010276335,
+          -4.973197989723663
+        ],
+        "p_val": 7.335310137079887e-11
+      },
+      "holm_p": 3.4475957644275468e-09,
+      "holm_label": "trimming costs",
+      "bh_q": 4.482689528215486e-10,
+      "bh_label": "trimming costs"
+    },
+    {
+      "test_id": "c5_fangtrim_n80_eps1",
+      "study": "c5",
+      "config_name": "c5_fangtrim_n80_eps1",
+      "attack_category": "standard",
+      "attack_name": "fang",
+      "cohort_size": 80,
+      "relative_path": "results/capstone/2026-11-16-c5-attacks/c5_fangtrim_n80_eps1.json",
+      "repeat_key": "fang_kermany_n80_clip0.4_eps1",
+      "stats": {
+        "mean": -4.401702500000001,
+        "sd": 2.5160754198152953,
+        "se": 0.3978264545690342,
+        "n": 40,
+        "df": 39,
+        "t_stat": -11.064378573738566,
+        "ci95": [
+          -5.206382457407202,
+          -3.597022542592799
+        ],
+        "p_val": 1.3522516439934407e-13
+      },
+      "holm_p": 7.30215887756458e-12,
+      "holm_label": "trimming costs",
+      "bh_q": 3.718692020981962e-12,
+      "bh_label": "trimming costs"
+    },
+    {
+      "test_id": "c6_clip0.4_fang_n80_eps1",
+      "study": "c6",
+      "config_name": "c6_clip0.4_fang_n80_eps1",
+      "attack_category": "standard",
+      "attack_name": "fang",
+      "cohort_size": 80,
+      "relative_path": "results/capstone/2026-11-18-c6-clip-sweep/c6_clip0.4_fang_n80_eps1.json",
+      "repeat_key": "fang_kermany_n80_clip0.4_eps1",
+      "stats": {
+        "mean": -4.845072500000001,
+        "sd": 3.4543560410668612,
+        "se": 0.5461816469466709,
+        "n": 40,
+        "df": 39,
+        "t_stat": -8.870807957545802,
+        "ci95": [
+          -5.949829157969754,
+          -3.7403158420302467
+        ],
+        "p_val": 6.79476475085039e-11
+      },
+      "holm_p": 3.2614870804081875e-09,
+      "holm_label": "trimming costs",
+      "bh_q": 4.482689528215486e-10,
+      "bh_label": "trimming costs"
+    },
+    {
+      "test_id": "c6_clip0.4_ipm_n80_eps1",
+      "study": "c6",
+      "config_name": "c6_clip0.4_ipm_n80_eps1",
+      "attack_category": "standard",
+      "attack_name": "ipm",
+      "cohort_size": 80,
+      "relative_path": "results/capstone/2026-11-18-c6-clip-sweep/c6_clip0.4_ipm_n80_eps1.json",
+      "repeat_key": "ipm_kermany_n80_clip0.4_eps1",
+      "stats": {
+        "mean": -1.0576949999999998,
+        "sd": 2.272144123718545,
+        "se": 0.3592575301559007,
+        "n": 40,
+        "df": 39,
+        "t_stat": -2.9441136544612174,
+        "ci95": [
+          -1.784361944201172,
+          -0.33102805579882755
+        ],
+        "p_val": 0.0054338748358597755
+      },
+      "holm_p": 0.10057657129223352,
+      "holm_label": "unresolved",
+      "bh_q": 0.007663156819802248,
+      "bh_label": "trimming costs"
+    },
+    {
+      "test_id": "c6_clip2_fang_n80_eps1",
+      "study": "c6",
+      "config_name": "c6_clip2_fang_n80_eps1",
+      "attack_category": "standard",
+      "attack_name": "fang",
+      "cohort_size": 80,
+      "relative_path": "results/capstone/2026-11-18-c6-clip-sweep/c6_clip2_fang_n80_eps1.json",
+      "repeat_key": null,
+      "stats": {
+        "mean": -4.866457500000001,
+        "sd": 2.9625455241238754,
+        "se": 0.4684195764084377,
+        "n": 40,
+        "df": 39,
+        "t_stat": -10.389099314151425,
+        "ci95": [
+          -5.813925523968813,
+          -3.9189894760311894
+        ],
+        "p_val": 8.586464872450961e-13
+      },
+      "holm_p": 4.550826382399009e-11,
+      "holm_label": "trimming costs",
+      "bh_q": 1.5741852266160095e-11,
+      "bh_label": "trimming costs"
+    },
+    {
+      "test_id": "c6_clip2_ipm_n80_eps1",
+      "study": "c6",
+      "config_name": "c6_clip2_ipm_n80_eps1",
+      "attack_category": "standard",
+      "attack_name": "ipm",
+      "cohort_size": 80,
+      "relative_path": "results/capstone/2026-11-18-c6-clip-sweep/c6_clip2_ipm_n80_eps1.json",
+      "repeat_key": null,
+      "stats": {
+        "mean": -1.7307725,
+        "sd": 2.2864453830645464,
+        "se": 0.36151875780300735,
+        "n": 40,
+        "df": 39,
+        "t_stat": -4.787504002608637,
+        "ci95": [
+          -2.4620132088311113,
+          -0.999531791168889
+        ],
+        "p_val": 2.443097455517851e-05
+      },
+      "holm_p": 0.0009283770330967833,
+      "holm_label": "trimming costs",
+      "bh_q": 7.46502000297121e-05,
+      "bh_label": "trimming costs"
+    },
+    {
+      "test_id": "c6_clip8_fang_n80_eps1",
+      "study": "c6",
+      "config_name": "c6_clip8_fang_n80_eps1",
+      "attack_category": "standard",
+      "attack_name": "fang",
+      "cohort_size": 80,
+      "relative_path": "results/capstone/2026-11-18-c6-clip-sweep/c6_clip8_fang_n80_eps1.json",
+      "repeat_key": null,
+      "stats": {
+        "mean": -3.8888825,
+        "sd": 2.7235974364505013,
+        "se": 0.43063856642896436,
+        "n": 40,
+        "df": 39,
+        "t_stat": -9.03050214997752,
+        "ci95": [
+          -4.759931218133513,
+          -3.017833781866487
+        ],
+        "p_val": 4.232170169871097e-11
+      },
+      "holm_p": 2.1160850849355484e-09,
+      "holm_label": "trimming costs",
+      "bh_q": 3.8794893223818383e-10,
+      "bh_label": "trimming costs"
+    },
+    {
+      "test_id": "c6_clip8_ipm_n80_eps1",
+      "study": "c6",
+      "config_name": "c6_clip8_ipm_n80_eps1",
+      "attack_category": "standard",
+      "attack_name": "ipm",
+      "cohort_size": 80,
+      "relative_path": "results/capstone/2026-11-18-c6-clip-sweep/c6_clip8_ipm_n80_eps1.json",
+      "repeat_key": null,
+      "stats": {
+        "mean": -1.0523500000000001,
+        "sd": 2.257374711518921,
+        "se": 0.3569222810432662,
+        "n": 40,
+        "df": 39,
+        "t_stat": -2.9484009710013988,
+        "ci95": [
+          -1.7742934570250228,
+          -0.3304065429749775
+        ],
+        "p_val": 0.005372804218250815
+      },
+      "holm_p": 0.10057657129223352,
+      "holm_label": "unresolved",
+      "bh_q": 0.007663156819802248,
+      "bh_label": "trimming costs"
+    },
+    {
+      "test_id": "c7_ipm_frac0.1_n80_eps1",
+      "study": "c7",
+      "config_name": "c7_ipm_frac0.1_n80_eps1",
+      "attack_category": "standard",
+      "attack_name": "ipm",
+      "cohort_size": 80,
+      "relative_path": "results/capstone/2026-11-18-c7-attacker-count/c7_ipm_frac0.1_n80_eps1.json",
+      "repeat_key": null,
+      "stats": {
+        "mean": -3.9957275,
+        "sd": 2.8310847687213276,
+        "se": 0.44763380590852087,
+        "n": 40,
+        "df": 39,
+        "t_stat": -8.926330959053109,
+        "ci95": [
+          -4.901152334712662,
+          -3.0903026652873384
+        ],
+        "p_val": 5.7614801818317574e-11
+      },
+      "holm_p": 2.823125289097561e-09,
+      "holm_label": "trimming costs",
+      "bh_q": 4.482689528215486e-10,
+      "bh_label": "trimming costs"
+    },
+    {
+      "test_id": "c7_ipm_frac0.3_n80_eps1",
+      "study": "c7",
+      "config_name": "c7_ipm_frac0.3_n80_eps1",
+      "attack_category": "standard",
+      "attack_name": "ipm",
+      "cohort_size": 80,
+      "relative_path": "results/capstone/2026-11-18-c7-attacker-count/c7_ipm_frac0.3_n80_eps1.json",
+      "repeat_key": null,
+      "stats": {
+        "mean": -1.714739999999999,
+        "sd": 2.9111273502959336,
+        "se": 0.46028964928729993,
+        "n": 40,
+        "df": 39,
+        "t_stat": -3.72534990229534,
+        "ci95": [
+          -2.645763694200325,
+          -0.7837163057996733
+        ],
+        "p_val": 0.0006165269447193644
+      },
+      "holm_p": 0.01664622750742284,
+      "holm_label": "trimming costs",
+      "bh_q": 0.0011692752399850015,
+      "bh_label": "trimming costs"
+    },
+    {
+      "test_id": "c7_signflip_frac0.1_n80_eps1",
+      "study": "c7",
+      "config_name": "c7_signflip_frac0.1_n80_eps1",
+      "attack_category": "standard",
+      "attack_name": "signflip",
+      "cohort_size": 80,
+      "relative_path": "results/capstone/2026-11-18-c7-attacker-count/c7_signflip_frac0.1_n80_eps1.json",
+      "repeat_key": null,
+      "stats": {
+        "mean": -3.664532500000001,
+        "sd": 2.4930593259613416,
+        "se": 0.39418729059809937,
+        "n": 40,
+        "df": 39,
+        "t_stat": -9.296424789444163,
+        "ci95": [
+          -4.461851553486667,
+          -2.8672134465133343
+        ],
+        "p_val": 1.9373391779708982e-11
+      },
+      "holm_p": 9.88042980765158e-10,
+      "holm_label": "trimming costs",
+      "bh_q": 2.131073095767988e-10,
+      "bh_label": "trimming costs"
+    },
+    {
+      "test_id": "c7_signflip_frac0.3_n80_eps1",
+      "study": "c7",
+      "config_name": "c7_signflip_frac0.3_n80_eps1",
+      "attack_category": "standard",
+      "attack_name": "signflip",
+      "cohort_size": 80,
+      "relative_path": "results/capstone/2026-11-18-c7-attacker-count/c7_signflip_frac0.3_n80_eps1.json",
+      "repeat_key": null,
+      "stats": {
+        "mean": -1.6292750000000011,
+        "sd": 1.9371404033873996,
+        "se": 0.3062887911120768,
+        "n": 40,
+        "df": 39,
+        "t_stat": -5.319407850624931,
+        "ci95": [
+          -2.2488025566914343,
+          -1.009747443308568
+        ],
+        "p_val": 4.551213332648629e-06
+      },
+      "holm_p": 0.00018204853330594517,
+      "holm_label": "trimming costs",
+      "bh_q": 1.5644795830979663e-05,
+      "bh_label": "trimming costs"
+    },
+    {
+      "test_id": "c8_dirichlet_a0.1_ipm_n80_eps1",
+      "study": "c8",
+      "config_name": "c8_dirichlet_a0.1_ipm_n80_eps1",
+      "attack_category": "standard",
+      "attack_name": "ipm",
+      "cohort_size": 80,
+      "relative_path": "results/capstone/2026-11-18-c8-noniid/c8_dirichlet_a0.1_ipm_n80_eps1.json",
+      "repeat_key": null,
+      "stats": {
+        "mean": -0.7104650000000012,
+        "sd": 2.5910782258723377,
+        "se": 0.40968543947124053,
+        "n": 40,
+        "df": 39,
+        "t_stat": -1.734171956213433,
+        "ci95": [
+          -1.5391320184897486,
+          0.1182020184897461
+        ],
+        "p_val": 0.09078678780069649
+      },
+      "holm_p": 0.8170810902062684,
+      "holm_label": "unresolved",
+      "bh_q": 0.10623985806464482,
+      "bh_label": "unresolved"
+    },
+    {
+      "test_id": "c8_dirichlet_a0.5_ipm_n80_eps1",
+      "study": "c8",
+      "config_name": "c8_dirichlet_a0.5_ipm_n80_eps1",
+      "attack_category": "standard",
+      "attack_name": "ipm",
+      "cohort_size": 80,
+      "relative_path": "results/capstone/2026-11-18-c8-noniid/c8_dirichlet_a0.5_ipm_n80_eps1.json",
+      "repeat_key": null,
+      "stats": {
+        "mean": -0.11751999999999914,
+        "sd": 3.235830874728492,
+        "se": 0.5116297843618507,
+        "n": 40,
+        "df": 39,
+        "t_stat": -0.22969733895883396,
+        "ci95": [
+          -1.1523889192490795,
+          0.9173489192490811
+        ],
+        "p_val": 0.819527435881215
+      },
+      "holm_p": 1.0,
+      "holm_label": "unresolved",
+      "bh_q": 0.8347038698790153,
+      "bh_label": "unresolved"
+    },
+    {
+      "test_id": "c8_dirichlet_a1_ipm_n80_eps1",
+      "study": "c8",
+      "config_name": "c8_dirichlet_a1_ipm_n80_eps1",
+      "attack_category": "standard",
+      "attack_name": "ipm",
+      "cohort_size": 80,
+      "relative_path": "results/capstone/2026-11-18-c8-noniid/c8_dirichlet_a1_ipm_n80_eps1.json",
+      "repeat_key": null,
+      "stats": {
+        "mean": -1.2233049999999999,
+        "sd": 1.797523167562265,
+        "se": 0.28421336782086265,
+        "n": 40,
+        "df": 39,
+        "t_stat": -4.304178263603135,
+        "ci95": [
+          -1.798180798444326,
+          -0.6484292015556735
+        ],
+        "p_val": 0.00010914660859406844
+      },
+      "holm_p": 0.003274398257822053,
+      "holm_label": "trimming costs",
+      "bh_q": 0.00023088705664129863,
+      "bh_label": "trimming costs"
+    },
+    {
+      "test_id": "c9_fixedvol_ipm_n80_eps1",
+      "study": "c9",
+      "config_name": "c9_fixedvol_ipm_n80_eps1",
+      "attack_category": "standard",
+      "attack_name": "ipm",
+      "cohort_size": 80,
+      "relative_path": "results/capstone/2026-11-18-c9-fixed-volume/c9_fixedvol_ipm_n80_eps1.json",
+      "repeat_key": null,
+      "stats": {
+        "mean": -1.0950799999999996,
+        "sd": 2.489590525408773,
+        "se": 0.393638825073351,
+        "n": 40,
+        "df": 39,
+        "t_stat": -2.781941033880338,
+        "ci95": [
+          -1.8912896772498047,
+          -0.29887032275019454
+        ],
+        "p_val": 0.00828282883472653
+      },
+      "holm_p": 0.13252526135562448,
+      "holm_label": "unresolved",
+      "bh_q": 0.011388889647748979,
+      "bh_label": "trimming costs"
+    },
+    {
+      "test_id": "c9_fixedvol_ipm_n160_eps1",
+      "study": "c9",
+      "config_name": "c9_fixedvol_ipm_n160_eps1",
+      "attack_category": "standard",
+      "attack_name": "ipm",
+      "cohort_size": 160,
+      "relative_path": "results/capstone/2026-11-18-c9-fixed-volume/c9_fixedvol_ipm_n160_eps1.json",
+      "repeat_key": null,
+      "stats": {
+        "mean": -3.27991,
+        "sd": 3.0251339639588597,
+        "se": 0.47831567766218586,
+        "n": 40,
+        "df": 39,
+        "t_stat": -6.8572078089325395,
+        "ci95": [
+          -4.247394778118532,
+          -2.3124252218814676
+        ],
+        "p_val": 3.367619427763202e-08
+      },
+      "holm_p": 1.448076353938177e-06,
+      "holm_label": "trimming costs",
+      "bh_q": 1.424762065592124e-07,
+      "bh_label": "trimming costs"
+    },
+    {
+      "test_id": "c9_fixedvol_ipm_n320_eps1",
+      "study": "c9",
+      "config_name": "c9_fixedvol_ipm_n320_eps1",
+      "attack_category": "standard",
+      "attack_name": "ipm",
+      "cohort_size": 320,
+      "relative_path": "results/capstone/2026-11-18-c9-fixed-volume/c9_fixedvol_ipm_n320_eps1.json",
+      "repeat_key": null,
+      "stats": {
+        "mean": -0.30448499999999934,
+        "sd": 3.961582214705609,
+        "se": 0.6263811468241959,
+        "n": 40,
+        "df": 39,
+        "t_stat": -0.4861017952787427,
+        "ci95": [
+          -1.571460458163512,
+          0.9624904581635135
+        ],
+        "p_val": 0.6296152705246714
+      },
+      "holm_p": 1.0,
+      "holm_label": "unresolved",
+      "bh_q": 0.6533743373369231,
+      "bh_label": "unresolved"
+    },
+    {
+      "test_id": "c10_signflip_repeat_n80_eps1",
+      "study": "c10",
+      "config_name": "c10_signflip_repeat_n80_eps1",
+      "attack_category": "standard",
+      "attack_name": "signflip",
+      "cohort_size": 80,
+      "relative_path": "results/capstone/2026-11-18-c10-repeats/c10_signflip_repeat_n80_eps1.json",
+      "repeat_key": null,
+      "stats": {
+        "mean": -1.6720050000000004,
+        "sd": 2.4154627374215067,
+        "se": 0.3819181926758595,
+        "n": 40,
+        "df": 39,
+        "t_stat": -4.377913993269914,
+        "ci95": [
+          -2.4445074605223107,
+          -0.8995025394776901
+        ],
+        "p_val": 8.708077621610855e-05
+      },
+      "holm_p": 0.0027865848389154735,
+      "holm_label": "trimming costs",
+      "bh_q": 0.0001995601121619154,
+      "bh_label": "trimming costs"
+    },
+    {
+      "test_id": "c10_cifar_repeat_n80_eps1",
+      "study": "c10",
+      "config_name": "c10_cifar_repeat_n80_eps1",
+      "attack_category": "standard",
+      "attack_name": "ipm",
+      "cohort_size": 80,
+      "relative_path": "results/capstone/2026-11-18-c10-repeats-cifar/c10_cifar_repeat_n80_eps1.json",
+      "repeat_key": null,
+      "stats": {
+        "mean": -1.4929999999999999,
+        "sd": 0.31148280604479367,
+        "se": 0.04924975595410056,
+        "n": 40,
+        "df": 39,
+        "t_stat": -30.31487102984704,
+        "ci95": [
+          -1.5926170341823853,
+          -1.3933829658176144
+        ],
+        "p_val": 0.0
+      },
+      "holm_p": 0.0,
+      "holm_label": "trimming costs",
+      "bh_q": 0.0,
+      "bh_label": "trimming costs"
+    },
+    {
+      "test_id": "c11_ipm_T16_n80_eps1",
+      "study": "c11",
+      "config_name": "c11_ipm_T16_n80_eps1",
+      "attack_category": "standard",
+      "attack_name": "ipm",
+      "cohort_size": 80,
+      "relative_path": "results/capstone/2026-11-18-c11-rounds/c11_ipm_T16_n80_eps1.json",
+      "repeat_key": null,
+      "stats": {
+        "mean": -0.33654000000000056,
+        "sd": 2.8334279114048773,
+        "se": 0.44800428929665964,
+        "n": 40,
+        "df": 39,
+        "t_stat": -0.7511981649290648,
+        "ci95": [
+          -1.2427142080978753,
+          0.569634208097874
+        ],
+        "p_val": 0.4570425559583162
+      },
+      "holm_p": 1.0,
+      "holm_label": "unresolved",
+      "bh_q": 0.48341039572514216,
+      "bh_label": "unresolved"
+    },
+    {
+      "test_id": "c11_ipm_T32_n80_eps1",
+      "study": "c11",
+      "config_name": "c11_ipm_T32_n80_eps1",
+      "attack_category": "standard",
+      "attack_name": "ipm",
+      "cohort_size": 80,
+      "relative_path": "results/capstone/2026-11-18-c11-rounds/c11_ipm_T32_n80_eps1.json",
+      "repeat_key": null,
+      "stats": {
+        "mean": -0.7745775000000005,
+        "sd": 1.969495083086342,
+        "se": 0.31140451515277023,
+        "n": 40,
+        "df": 39,
+        "t_stat": -2.4873675952322167,
+        "ci95": [
+          -1.4044525852579581,
+          -0.14470241474204293
+        ],
+        "p_val": 0.017253339908924303
+      },
+      "holm_p": 0.25880009863386455,
+      "holm_label": "unresolved",
+      "bh_q": 0.02314472426806919,
+      "bh_label": "trimming costs"
+    },
+    {
+      "test_id": "c13_n80_eps1",
+      "study": "c13",
+      "config_name": "c13b_n80_eps1_C0p8_lr0p125",
+      "attack_category": "standard",
+      "attack_name": "ipm",
+      "cohort_size": 80,
+      "relative_path": "results/capstone/2026-11-19-c13b-eval/n80_eps1/c13b_n80_eps1_C0p8_lr0p125.json",
+      "repeat_key": "tuned_ipm_kermany_n80_clip0.8_eps1",
+      "stats": {
+        "mean": -2.040595,
+        "sd": 2.7359267450597664,
+        "se": 0.43258800128798436,
+        "n": 40,
+        "df": 39,
+        "t_stat": -4.717178918334183,
+        "ci95": [
+          -2.915586822322056,
+          -1.1656031776779445
+        ],
+        "p_val": 3.044177173938678e-05
+      },
+      "holm_p": 0.0011263455543573109,
+      "holm_label": "trimming costs",
+      "bh_q": 8.812091819296173e-05,
+      "bh_label": "trimming costs"
+    },
+    {
+      "test_id": "c13_n160_eps1",
+      "study": "c13",
+      "config_name": "c13b_n160_eps1_C0p8_lr0p125",
+      "attack_category": "standard",
+      "attack_name": "ipm",
+      "cohort_size": 160,
+      "relative_path": "results/capstone/2026-11-19-c13b-eval/n160_eps1/c13b_n160_eps1_C0p8_lr0p125.json",
+      "repeat_key": null,
+      "stats": {
+        "mean": -1.8375975000000004,
+        "sd": 2.1982257657422437,
+        "se": 0.3475700115506613,
+        "n": 40,
+        "df": 39,
+        "t_stat": -5.286985179767601,
+        "ci95": [
+          -2.5406242064405946,
+          -1.1345707935594065
+        ],
+        "p_val": 5.045458825847504e-06
+      },
+      "holm_p": 0.00019677289420805266,
+      "holm_label": "trimming costs",
+      "bh_q": 1.6323543260094868e-05,
+      "bh_label": "trimming costs"
+    },
+    {
+      "test_id": "c14_n80_eps1",
+      "study": "c14",
+      "config_name": "c14b_n80_eps1_C0p8_lr0p125",
+      "attack_category": "standard",
+      "attack_name": "ipm",
+      "cohort_size": 80,
+      "relative_path": "results/capstone/2026-11-19-c14b-eval/n80_eps1/c14b_n80_eps1_C0p8_lr0p125.json",
+      "repeat_key": "tuned_ipm_kermany_n80_clip0.8_eps1",
+      "stats": {
+        "mean": -2.3664549999999993,
+        "sd": 2.1369557235913312,
+        "se": 0.33788236727409104,
+        "n": 40,
+        "df": 39,
+        "t_stat": -7.0037836513685985,
+        "ci95": [
+          -3.0498865963258286,
+          -1.68302340367417
+        ],
+        "p_val": 2.1176180586834903e-08
+      },
+      "holm_p": 9.529281264075706e-07,
+      "holm_label": "trimming costs",
+      "bh_q": 1.054618095630566e-07,
+      "bh_label": "trimming costs"
+    },
+    {
+      "test_id": "c15d_ipm4_n80_eps1",
+      "study": "c15",
+      "config_name": "c15d_ipm4_n80_eps1",
+      "attack_category": "standard",
+      "attack_name": "ipm",
+      "cohort_size": 80,
+      "relative_path": "results/capstone/2026-11-20-c15-unclipped-attacks/arm_d/c15d_ipm4_n80_eps1.json",
+      "repeat_key": "ipm_kermany_n80_clip0.4_eps1",
+      "stats": {
+        "mean": -1.5544724999999988,
+        "sd": 2.203099980620257,
+        "se": 0.34834069259164135,
+        "n": 40,
+        "df": 39,
+        "t_stat": -4.462506198844537,
+        "ci95": [
+          -2.2590580559844273,
+          -0.8498869440155701
+        ],
+        "p_val": 6.712198267710967e-05
+      },
+      "holm_p": 0.002282147411021729,
+      "holm_label": "trimming costs",
+      "bh_q": 0.00016050908901047966,
+      "bh_label": "trimming costs"
+    },
+    {
+      "test_id": "c15d_ipm10_n80_eps1",
+      "study": "c15",
+      "config_name": "c15d_ipm10_n80_eps1",
+      "attack_category": "standard",
+      "attack_name": "ipm",
+      "cohort_size": 80,
+      "relative_path": "results/capstone/2026-11-20-c15-unclipped-attacks/arm_d/c15d_ipm10_n80_eps1.json",
+      "repeat_key": null,
+      "stats": {
+        "mean": -1.5544724999999988,
+        "sd": 2.203099980620257,
+        "se": 0.34834069259164135,
+        "n": 40,
+        "df": 39,
+        "t_stat": -4.462506198844537,
+        "ci95": [
+          -2.2590580559844273,
+          -0.8498869440155701
+        ],
+        "p_val": 6.712198267710967e-05
+      },
+      "holm_p": 0.002282147411021729,
+      "holm_label": "trimming costs",
+      "bh_q": 0.00016050908901047966,
+      "bh_label": "trimming costs"
+    },
+    {
+      "test_id": "c15d_signflip10_n80_eps1",
+      "study": "c15",
+      "config_name": "c15d_signflip10_n80_eps1",
+      "attack_category": "standard",
+      "attack_name": "signflip",
+      "cohort_size": 80,
+      "relative_path": "results/capstone/2026-11-20-c15-unclipped-attacks/arm_d/c15d_signflip10_n80_eps1.json",
+      "repeat_key": null,
+      "stats": {
+        "mean": -2.4038549999999996,
+        "sd": 2.772816543623062,
+        "se": 0.43842079058222544,
+        "n": 40,
+        "df": 39,
+        "t_stat": -5.48298587028153,
+        "ci95": [
+          -3.2906447522660045,
+          -1.517065247733995
+        ],
+        "p_val": 2.703029530648493e-06
+      },
+      "holm_p": 0.00011082421075658822,
+      "holm_label": "trimming costs",
+      "bh_q": 9.911108279044473e-06,
+      "bh_label": "trimming costs"
+    },
+    {
+      "test_id": "c16_pgd_frac0.2_n80_eps1",
+      "study": "c16",
+      "config_name": "c16_pgd_frac0.2_n80_eps1",
+      "attack_category": "adaptive",
+      "attack_name": "owned_pgd",
+      "cohort_size": 80,
+      "relative_path": "results/capstone/2026-11-20-c16-adaptive-attack/c16_pgd_frac0.2_n80_eps1/c16_pgd_frac0.2_n80_eps1.json",
+      "repeat_key": "adaptive_pgd_frac0.2_n80_eps1",
+      "stats": {
+        "mean": -2.0138975,
+        "sd": 6.131896417764958,
+        "se": 0.9695379528182319,
+        "n": 40,
+        "df": 39,
+        "t_stat": -2.0771724243966383,
+        "ci95": [
+          -3.974973113796465,
+          -0.05282188620353523
+        ],
+        "p_val": 0.04441877149372986
+      },
+      "holm_p": 0.48860648643102844,
+      "holm_label": "unresolved",
+      "bh_q": 0.05428960960344761,
+      "bh_label": "unresolved"
+    },
+    {
+      "test_id": "c16_pgd_frac0.3_n80_eps1",
+      "study": "c16",
+      "config_name": "c16_pgd_frac0.3_n80_eps1",
+      "attack_category": "adaptive",
+      "attack_name": "owned_pgd",
+      "cohort_size": 80,
+      "relative_path": "results/capstone/2026-11-20-c16-adaptive-attack/c16_pgd_frac0.3_n80_eps1/c16_pgd_frac0.3_n80_eps1.json",
+      "repeat_key": "adaptive_pgd_frac0.3_n80_eps1",
+      "stats": {
+        "mean": 2.900645000000001,
+        "sd": 7.602281692341974,
+        "se": 1.2020262781000042,
+        "n": 40,
+        "df": 39,
+        "t_stat": 2.4131294405517796,
+        "ci95": [
+          0.4693173616415427,
+          5.331972638358459
+        ],
+        "p_val": 0.020614705350224805
+      },
+      "holm_p": 0.28860587490314726,
+      "holm_label": "unresolved",
+      "bh_q": 0.026995447482437245,
+      "bh_label": "trimming pays"
+    },
+    {
+      "test_id": "c17_pgd_frac0.2_n80_eps1",
+      "study": "c17",
+      "config_name": "c17_pgd_frac0.2_n80_eps1",
+      "attack_category": "adaptive",
+      "attack_name": "owned_pgd",
+      "cohort_size": 80,
+      "relative_path": "results/capstone/2026-11-20-c17-adaptive-attack-repeat/c17_pgd_frac0.2_n80_eps1/c17_pgd_frac0.2_n80_eps1.json",
+      "repeat_key": "adaptive_pgd_frac0.2_n80_eps1",
+      "stats": {
+        "mean": 0.04274000000000085,
+        "sd": 6.919634550140179,
+        "se": 0.7736386616784808,
+        "n": 80,
+        "df": 79,
+        "t_stat": 0.055245429316151874,
+        "ci95": [
+          -1.4971492367800923,
+          1.582629236780094
+        ],
+        "p_val": 0.9560824162247452
+      },
+      "holm_p": 1.0,
+      "holm_label": "unresolved",
+      "bh_q": 0.9560824162247452,
+      "bh_label": "unresolved"
+    },
+    {
+      "test_id": "c17_pgd_frac0.3_n80_eps1",
+      "study": "c17",
+      "config_name": "c17_pgd_frac0.3_n80_eps1",
+      "attack_category": "adaptive",
+      "attack_name": "owned_pgd",
+      "cohort_size": 80,
+      "relative_path": "results/capstone/2026-11-20-c17-adaptive-attack-repeat/c17_pgd_frac0.3_n80_eps1/c17_pgd_frac0.3_n80_eps1.json",
+      "repeat_key": "adaptive_pgd_frac0.3_n80_eps1",
+      "stats": {
+        "mean": 1.44764875,
+        "sd": 6.038469496863869,
+        "se": 0.6751214137523283,
+        "n": 80,
+        "df": 79,
+        "t_stat": 2.1442791185572987,
+        "ci95": [
+          0.10385319006581151,
+          2.7914443099341884
+        ],
+        "p_val": 0.0350848211380963
+      },
+      "holm_p": 0.4210178536571556,
+      "holm_label": "unresolved",
+      "bh_q": 0.043856026422620376,
+      "bh_label": "trimming pays"
+    },
+    {
+      "test_id": "c18_pgd_frac0.2_n160_eps1",
+      "study": "c18",
+      "config_name": "c18_pgd_frac0.2_n160_eps1",
+      "attack_category": "adaptive",
+      "attack_name": "owned_pgd",
+      "cohort_size": 160,
+      "relative_path": "results/capstone/2026-11-20-c18-adaptive-attack-large-n/c18_pgd_frac0.2_n160_eps1/c18_pgd_frac0.2_n160_eps1.json",
+      "repeat_key": null,
+      "stats": {
+        "mean": 2.930017500000001,
+        "sd": 8.167425941821138,
+        "se": 0.9131459803553653,
+        "n": 80,
+        "df": 79,
+        "t_stat": 3.2087065628430382,
+        "ci95": [
+          1.1124458914308604,
+          4.747589108569141
+        ],
+        "p_val": 0.0019272283731248674
+      },
+      "holm_p": 0.04239902420874708,
+      "holm_label": "trimming pays",
+      "bh_q": 0.003117575309466697,
+      "bh_label": "trimming pays"
+    },
+    {
+      "test_id": "c18_pgd_frac0.2_n320_eps1",
+      "study": "c18",
+      "config_name": "c18_pgd_frac0.2_n320_eps1",
+      "attack_category": "adaptive",
+      "attack_name": "owned_pgd",
+      "cohort_size": 320,
+      "relative_path": "results/capstone/2026-11-20-c18-adaptive-attack-large-n/c18_pgd_frac0.2_n320_eps1/c18_pgd_frac0.2_n320_eps1.json",
+      "repeat_key": null,
+      "stats": {
+        "mean": 2.3798049999999997,
+        "sd": 5.167131900404442,
+        "se": 0.5777029089006003,
+        "n": 80,
+        "df": 79,
+        "t_stat": 4.119427067675488,
+        "ci95": [
+          1.2299161235282388,
+          3.529693876471761
+        ],
+        "p_val": 9.285159601279958e-05
+      },
+      "holm_p": 0.002878399476396787,
+      "holm_label": "trimming pays",
+      "bh_q": 0.00020427351122815908,
+      "bh_label": "trimming pays"
+    },
+    {
+      "test_id": "c18_pgd_frac0.2_n640_eps1",
+      "study": "c18",
+      "config_name": "c18_pgd_frac0.2_n640_eps1",
+      "attack_category": "adaptive",
+      "attack_name": "owned_pgd",
+      "cohort_size": 640,
+      "relative_path": "results/capstone/2026-11-20-c18-adaptive-attack-large-n/c18_pgd_frac0.2_n640_eps1/c18_pgd_frac0.2_n640_eps1.json",
+      "repeat_key": null,
+      "stats": {
+        "mean": -1.2606812499999993,
+        "sd": 2.797275014067714,
+        "se": 0.31274485416085446,
+        "n": 80,
+        "df": 79,
+        "t_stat": -4.031021560315079,
+        "ci95": [
+          -1.8831843107128652,
+          -0.6381781892871333
+        ],
+        "p_val": 0.00012705146926794697
+      },
+      "holm_p": 0.003684492608770462,
+      "holm_label": "trimming costs",
+      "bh_q": 0.0002588085485087809,
+      "bh_label": "trimming costs"
+    },
+    {
+      "test_id": "c19_ipm_n160_eps1",
+      "study": "c19",
+      "config_name": "c19_ipm_n160_eps1",
+      "attack_category": "standard",
+      "attack_name": "ipm",
+      "cohort_size": 160,
+      "relative_path": "results/capstone/2026-11-20-c19-all-attacks-large-n/c19_ipm_n160_eps1/c19_ipm_n160_eps1.json",
+      "repeat_key": "ipm_kermany_n160_clip0.4_eps1",
+      "stats": {
+        "mean": -0.657045,
+        "sd": 2.981017506631948,
+        "se": 0.4713402532896526,
+        "n": 40,
+        "df": 39,
+        "t_stat": -1.3939929709254564,
+        "ci95": [
+          -1.6104206505768062,
+          0.2963306505768063
+        ],
+        "p_val": 0.1712119655084019
+      },
+      "holm_p": 1.0,
+      "holm_label": "unresolved",
+      "bh_q": 0.19217669597881845,
+      "bh_label": "unresolved"
+    },
+    {
+      "test_id": "c19_ipm_n320_eps1",
+      "study": "c19",
+      "config_name": "c19_ipm_n320_eps1",
+      "attack_category": "standard",
+      "attack_name": "ipm",
+      "cohort_size": 320,
+      "relative_path": "results/capstone/2026-11-20-c19-all-attacks-large-n/c19_ipm_n320_eps1/c19_ipm_n320_eps1.json",
+      "repeat_key": "ipm_kermany_n320_clip0.4_eps1",
+      "stats": {
+        "mean": -0.4914574999999993,
+        "sd": 3.6065020347434955,
+        "se": 0.570238040791058,
+        "n": 40,
+        "df": 39,
+        "t_stat": -0.8618462200771961,
+        "ci95": [
+          -1.6448728073676233,
+          0.6619578073676246
+        ],
+        "p_val": 0.39404056694059175
+      },
+      "holm_p": 1.0,
+      "holm_label": "unresolved",
+      "bh_q": 0.4249457094457362,
+      "bh_label": "unresolved"
+    },
+    {
+      "test_id": "c19_ipm_n640_eps1",
+      "study": "c19",
+      "config_name": "c19_ipm_n640_eps1",
+      "attack_category": "standard",
+      "attack_name": "ipm",
+      "cohort_size": 640,
+      "relative_path": "results/capstone/2026-11-20-c19-all-attacks-large-n/c19_ipm_n640_eps1/c19_ipm_n640_eps1.json",
+      "repeat_key": null,
+      "stats": {
+        "mean": -0.5074800000000007,
+        "sd": 2.996807699587628,
+        "se": 0.47383690201132733,
+        "n": 40,
+        "df": 39,
+        "t_stat": -1.0710014307578541,
+        "ci95": [
+          -1.4659055992766599,
+          0.45094559927665845
+        ],
+        "p_val": 0.2907521929496819
+      },
+      "holm_p": 1.0,
+      "holm_label": "unresolved",
+      "bh_q": 0.3198274122446501,
+      "bh_label": "unresolved"
+    },
+    {
+      "test_id": "c19_signflip_n160_eps1",
+      "study": "c19",
+      "config_name": "c19_signflip_n160_eps1",
+      "attack_category": "standard",
+      "attack_name": "signflip",
+      "cohort_size": 160,
+      "relative_path": "results/capstone/2026-11-20-c19-all-attacks-large-n/c19_signflip_n160_eps1/c19_signflip_n160_eps1.json",
+      "repeat_key": null,
+      "stats": {
+        "mean": -2.3611025,
+        "sd": 3.8812854957780645,
+        "se": 0.6136851208017262,
+        "n": 40,
+        "df": 39,
+        "t_stat": -3.847416891769227,
+        "ci95": [
+          -3.6023978216073127,
+          -1.1198071783926868
+        ],
+        "p_val": 0.0004309166489866456
+      },
+      "holm_p": 0.012065666171626077,
+      "holm_label": "trimming costs",
+      "bh_q": 0.0008464434176523396,
+      "bh_label": "trimming costs"
+    },
+    {
+      "test_id": "c19_signflip_n320_eps1",
+      "study": "c19",
+      "config_name": "c19_signflip_n320_eps1",
+      "attack_category": "standard",
+      "attack_name": "signflip",
+      "cohort_size": 320,
+      "relative_path": "results/capstone/2026-11-20-c19-all-attacks-large-n/c19_signflip_n320_eps1/c19_signflip_n320_eps1.json",
+      "repeat_key": null,
+      "stats": {
+        "mean": -1.1698600000000001,
+        "sd": 3.1448397016586083,
+        "se": 0.49724281666828035,
+        "n": 40,
+        "df": 39,
+        "t_stat": -2.3526936152411726,
+        "ci95": [
+          -2.1756285303284333,
+          -0.16409146967156674
+        ],
+        "p_val": 0.023777515981145303
+      },
+      "holm_p": 0.30910770775488894,
+      "holm_label": "unresolved",
+      "bh_q": 0.030413101836348645,
+      "bh_label": "trimming costs"
+    },
+    {
+      "test_id": "c19_signflip_n640_eps1",
+      "study": "c19",
+      "config_name": "c19_signflip_n640_eps1",
+      "attack_category": "standard",
+      "attack_name": "signflip",
+      "cohort_size": 640,
+      "relative_path": "results/capstone/2026-11-20-c19-all-attacks-large-n/c19_signflip_n640_eps1/c19_signflip_n640_eps1.json",
+      "repeat_key": null,
+      "stats": {
+        "mean": -0.8066300000000004,
+        "sd": 1.3969784812321344,
+        "se": 0.2208816921468165,
+        "n": 40,
+        "df": 39,
+        "t_stat": -3.6518644535910494,
+        "ci95": [
+          -1.2534053931077207,
+          -0.35985460689228005
+        ],
+        "p_val": 0.0007633201768788567
+      },
+      "holm_p": 0.019083004421971417,
+      "holm_label": "trimming costs",
+      "bh_q": 0.0013491937654948674,
+      "bh_label": "trimming costs"
+    },
+    {
+      "test_id": "c19_alie_n160_eps1",
+      "study": "c19",
+      "config_name": "c19_alie_n160_eps1",
+      "attack_category": "standard",
+      "attack_name": "alie",
+      "cohort_size": 160,
+      "relative_path": "results/capstone/2026-11-20-c19-all-attacks-large-n/c19_alie_n160_eps1/c19_alie_n160_eps1.json",
+      "repeat_key": null,
+      "stats": {
+        "mean": -2.2809900000000005,
+        "sd": 3.1501935200466007,
+        "se": 0.4980893296825277,
+        "n": 40,
+        "df": 39,
+        "t_stat": -4.579479752063467,
+        "ci95": [
+          -3.288470764516045,
+          -1.2735092354839561
+        ],
+        "p_val": 4.6738034239490744e-05
+      },
+      "holm_p": 0.0016825692326216668,
+      "holm_label": "trimming costs",
+      "bh_q": 0.00012852959415859955,
+      "bh_label": "trimming costs"
+    },
+    {
+      "test_id": "c19_alie_n320_eps1",
+      "study": "c19",
+      "config_name": "c19_alie_n320_eps1",
+      "attack_category": "standard",
+      "attack_name": "alie",
+      "cohort_size": 320,
+      "relative_path": "results/capstone/2026-11-20-c19-all-attacks-large-n/c19_alie_n320_eps1/c19_alie_n320_eps1.json",
+      "repeat_key": null,
+      "stats": {
+        "mean": -0.8279975,
+        "sd": 1.7727321565063172,
+        "se": 0.28029356479910206,
+        "n": 40,
+        "df": 39,
+        "t_stat": -2.9540367813776243,
+        "ci95": [
+          -1.3949447484638786,
+          -0.2610502515361215
+        ],
+        "p_val": 0.005293503752222817
+      },
+      "holm_p": 0.10057657129223352,
+      "holm_label": "unresolved",
+      "bh_q": 0.007663156819802248,
+      "bh_label": "trimming costs"
+    },
+    {
+      "test_id": "c19_alie_n640_eps1",
+      "study": "c19",
+      "config_name": "c19_alie_n640_eps1",
+      "attack_category": "standard",
+      "attack_name": "alie",
+      "cohort_size": 640,
+      "relative_path": "results/capstone/2026-11-20-c19-all-attacks-large-n/c19_alie_n640_eps1/c19_alie_n640_eps1.json",
+      "repeat_key": null,
+      "stats": {
+        "mean": -0.6516999999999995,
+        "sd": 1.1316567346718729,
+        "se": 0.17893064055159794,
+        "n": 40,
+        "df": 39,
+        "t_stat": -3.6421934107594605,
+        "ci95": [
+          -1.0136213819600777,
+          -0.28977861803992133
+        ],
+        "p_val": 0.0007849854635606501
+      },
+      "holm_p": 0.019083004421971417,
+      "holm_label": "trimming costs",
+      "bh_q": 0.0013491937654948674,
+      "bh_label": "trimming costs"
+    },
+    {
+      "test_id": "c19_minmax_n160_eps1",
+      "study": "c19",
+      "config_name": "c19_minmax_n160_eps1",
+      "attack_category": "standard",
+      "attack_name": "minmax",
+      "cohort_size": 160,
+      "relative_path": "results/capstone/2026-11-20-c19-all-attacks-large-n/c19_minmax_n160_eps1/c19_minmax_n160_eps1.json",
+      "repeat_key": null,
+      "stats": {
+        "mean": -3.167737500000002,
+        "sd": 3.5322888179158114,
+        "se": 0.558503900907887,
+        "n": 40,
+        "df": 39,
+        "t_stat": -5.671826991450953,
+        "ci95": [
+          -4.297418269171494,
+          -2.0380567308285094
+        ],
+        "p_val": 1.4791662454882726e-06
+      },
+      "holm_p": 6.212498231050745e-05,
+      "holm_label": "trimming costs",
+      "bh_q": 5.811010250132499e-06,
+      "bh_label": "trimming costs"
+    },
+    {
+      "test_id": "c19_minmax_n320_eps1",
+      "study": "c19",
+      "config_name": "c19_minmax_n320_eps1",
+      "attack_category": "standard",
+      "attack_name": "minmax",
+      "cohort_size": 320,
+      "relative_path": "results/capstone/2026-11-20-c19-all-attacks-large-n/c19_minmax_n320_eps1/c19_minmax_n320_eps1.json",
+      "repeat_key": null,
+      "stats": {
+        "mean": -1.4369575,
+        "sd": 2.4734571011489885,
+        "se": 0.3910879067174143,
+        "n": 40,
+        "df": 39,
+        "t_stat": -3.674257054024155,
+        "ci95": [
+          -2.2280074578534967,
+          -0.6459075421465034
+        ],
+        "p_val": 0.000715345799208178
+      },
+      "holm_p": 0.018598990779412627,
+      "holm_label": "trimming costs",
+      "bh_q": 0.0013114672985483262,
+      "bh_label": "trimming costs"
+    },
+    {
+      "test_id": "c19_minmax_n640_eps1",
+      "study": "c19",
+      "config_name": "c19_minmax_n640_eps1",
+      "attack_category": "standard",
+      "attack_name": "minmax",
+      "cohort_size": 640,
+      "relative_path": "results/capstone/2026-11-20-c19-all-attacks-large-n/c19_minmax_n640_eps1/c19_minmax_n640_eps1.json",
+      "repeat_key": null,
+      "stats": {
+        "mean": -0.6623950000000003,
+        "sd": 1.2181838265873397,
+        "se": 0.19261177503977875,
+        "n": 40,
+        "df": 39,
+        "t_stat": -3.43901612382317,
+        "ci95": [
+          -1.0519890884651235,
+          -0.272800911534877
+        ],
+        "p_val": 0.0014036489836803945
+      },
+      "holm_p": 0.03228392662464907,
+      "holm_label": "trimming costs",
+      "bh_q": 0.0023394149728006575,
+      "bh_label": "trimming costs"
+    },
+    {
+      "test_id": "c19_fangtrim_n160_eps1",
+      "study": "c19",
+      "config_name": "c19_fangtrim_n160_eps1",
+      "attack_category": "standard",
+      "attack_name": "fangtrim",
+      "cohort_size": 160,
+      "relative_path": "results/capstone/2026-11-20-c19-all-attacks-large-n/c19_fangtrim_n160_eps1/c19_fangtrim_n160_eps1.json",
+      "repeat_key": null,
+      "stats": {
+        "mean": -4.2307775,
+        "sd": 3.439011187751615,
+        "se": 0.5437554126048028,
+        "n": 40,
+        "df": 39,
+        "t_stat": -7.7806627794892345,
+        "ci95": [
+          -5.330626635796576,
+          -3.1309283642034247
+        ],
+        "p_val": 1.8617956065725139e-09
+      },
+      "holm_p": 8.564259790233564e-08,
+      "holm_label": "trimming costs",
+      "bh_q": 1.0239875836148826e-08,
+      "bh_label": "trimming costs"
+    },
+    {
+      "test_id": "c19_fangtrim_n320_eps1",
+      "study": "c19",
+      "config_name": "c19_fangtrim_n320_eps1",
+      "attack_category": "standard",
+      "attack_name": "fangtrim",
+      "cohort_size": 320,
+      "relative_path": "results/capstone/2026-11-20-c19-all-attacks-large-n/c19_fangtrim_n320_eps1/c19_fangtrim_n320_eps1.json",
+      "repeat_key": null,
+      "stats": {
+        "mean": -3.5309824999999995,
+        "sd": 3.2005522527380212,
+        "se": 0.5060517444517513,
+        "n": 40,
+        "df": 39,
+        "t_stat": -6.977512751834127,
+        "ci95": [
+          -4.554568768571319,
+          -2.5073962314286797
+        ],
+        "p_val": 2.3009849359212353e-08
+      },
+      "holm_p": 1.0124333718053435e-06,
+      "holm_label": "trimming costs",
+      "bh_q": 1.054618095630566e-07,
+      "bh_label": "trimming costs"
+    },
+    {
+      "test_id": "c19_fangtrim_n640_eps1",
+      "study": "c19",
+      "config_name": "c19_fangtrim_n640_eps1",
+      "attack_category": "standard",
+      "attack_name": "fangtrim",
+      "cohort_size": 640,
+      "relative_path": "results/capstone/2026-11-20-c19-all-attacks-large-n/c19_fangtrim_n640_eps1/c19_fangtrim_n640_eps1.json",
+      "repeat_key": null,
+      "stats": {
+        "mean": -2.1474374999999997,
+        "sd": 3.0252895251730525,
+        "se": 0.47834027404980733,
+        "n": 40,
+        "df": 39,
+        "t_stat": -4.489351234883469,
+        "ci95": [
+          -3.11497202900844,
+          -1.1799029709915596
+        ],
+        "p_val": 6.178378589138944e-05
+      },
+      "holm_p": 0.0021624325061986305,
+      "holm_label": "trimming costs",
+      "bh_q": 0.00016050908901047966,
+      "bh_label": "trimming costs"
+    }
+  ]
+}

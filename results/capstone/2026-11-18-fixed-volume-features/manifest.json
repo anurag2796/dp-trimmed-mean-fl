@@ -1,0 +1,35 @@
+{
+  "seed": 424242,
+  "torch_version": "2.9.1",
+  "source_sha256": "31ff0447c90a68e59e1c1f5de8ef9d7d25bf7729320cc4f5fb4a9d4071d46dcd",
+  "script_sha256": "745e0e828922760d813d96f93e981ddd294e49ae49bc5cc7654ffc892f673f60",
+  "files": {
+    "n320": {
+      "path": "[REDACTED_HOME]/features/features/kermany_resnet18_fixedvol_m8_n320.pt",
+      "sha256": "ca19bf70ffeabea83322d3f36e2af6091eca42e984e9ac622ec0167061c1abf6",
+      "per_class_counts": [
+        1280,
+        1280
+      ],
+      "indices_digest": "9aa8efb025c258a1af1683649a606125ae15adc7c0fbe4cedc4d26012a936718"
+    },
+    "n160": {
+      "path": "[REDACTED_HOME]/features/features/kermany_resnet18_fixedvol_m8_n160.pt",
+      "sha256": "a98222d42304f2c91ce727f00ace9f9a36ba5abe68464706841fbbf1f3d43d36",
+      "per_class_counts": [
+        640,
+        640
+      ],
+      "indices_digest": "f5c3e40d9696897b1ad6524588586b38f0d9611444ef4b1763f6fa3c410dfbbf"
+    },
+    "n80": {
+      "path": "[REDACTED_HOME]/features/features/kermany_resnet18_fixedvol_m8_n80.pt",
+      "sha256": "30d121abeb131c8cdaaf9567744a9a22cd58dcf4c48f78e2e4e243138ca31beb",
+      "per_class_counts": [
+        320,
+        320
+      ],
+      "indices_digest": "44bdb30e8bb0f8b935445988dfb20741ebcf5f6b9f12dd0f6dc5a4edcd07548e"
+    }
+  }
+}

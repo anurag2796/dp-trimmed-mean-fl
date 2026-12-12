@@ -1,0 +1,393 @@
+{
+  "experiment": "Independent numerical check of Theorem 1 (trimmed mean, replace-one)",
+  "meta": {
+    "harness": "research/benchmarks/verify_trimmed_mean_bound.py",
+    "repo_head": "REDACTED",
+    "repo_dirty": false,
+    "platform_commit": "REDACTED",
+    "platform_dirty": false,
+    "research_commit": "REDACTED",
+    "research_dirty": true,
+    "torch": "2.9.1",
+    "timestamp_utc": "2026-11-16T09:39:08Z",
+    "seed": 42
+  },
+  "parameters": {
+    "N_grid": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      15,
+      18,
+      20,
+      25,
+      30,
+      35,
+      40,
+      45,
+      50,
+      55,
+      60
+    ],
+    "d_grid": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      16,
+      21,
+      32,
+      64
+    ],
+    "beta_grid": [
+      0.0,
+      0.05,
+      0.1,
+      0.15,
+      0.2,
+      0.25,
+      0.29,
+      0.33,
+      0.35,
+      0.4,
+      0.45,
+      0.49
+    ],
+    "C_grid": [
+      0.5,
+      1.0,
+      2.0,
+      5.0
+    ],
+    "families": [
+      "witness_exact",
+      "witness_random_coord",
+      "witness_random_dir",
+      "random_sphere",
+      "random_ball",
+      "sparse",
+      "tie_heavy",
+      "two_cluster",
+      "mixed_owner"
+    ]
+  },
+  "summary": {
+    "total_cases_evaluated": 81648,
+    "max_ratio_overall": 1.0000005066394806,
+    "falsified_beyond_float_precision": false,
+    "max_ratio_by_family": {
+      "witness_exact": 1.0000000566244127,
+      "witness_random_coord": 1.0000000566244127,
+      "witness_random_dir": 1.0000001907348632,
+      "random_sphere": 1.0000005066394806,
+      "random_ball": 0.9804163813591003,
+      "sparse": 1.000000238418579,
+      "tie_heavy": 1.0000001080334187,
+      "two_cluster": 1.0000004768371582,
+      "mixed_owner": 1.0000000566244127
+    },
+    "arg_max_case": {
+      "family": "random_sphere",
+      "N": 45,
+      "d": 1,
+      "beta": 0.1,
+      "k": 4,
+      "retained": 37,
+      "C": 1.0,
+      "observed_distance": 0.054054081439971924,
+      "claimed_bound": 0.05405405405405406,
+      "ratio": 1.0000005066394806
+    },
+    "witness_tightness": {
+      "total_witness_evaluations": 27216,
+      "attains_one_exact_or_within_1e6": 27216,
+      "fraction_attaining_one": 1.0
+    },
+    "float_discrepancy_check": {
+      "case": "N=100, beta=0.29, d=16, C=1.0",
+      "int_beta_N": 28,
+      "float_prod": 28.999999999999996,
+      "effective_k": 28,
+      "retained_cohort": 44,
+      "observed_distance": 0.04545454680919647,
+      "claimed_bound": 0.045454545454545456,
+      "witness_ratio": 1.0000000298023224,
+      "consistent_with_code_k": true
+    },
+    "add_remove_counterexample_verification": {
+      "source_file": "research/results/audits/trimmed_sum_add_remove_witness_rev02.json",
+      "parameters": {
+        "num_clients": 20,
+        "clip_norm": 2.0,
+        "trim_ratio": 0.1,
+        "fixed_denominator": 50.0,
+        "k": 5,
+        "effective_denominator_D_trim": 40.0,
+        "claimed_sensitivity": 0.05
+      },
+      "constructions": {
+        "mixed_owner_boundary": {
+          "observed_distance": 0.06706537524701177,
+          "claimed_sensitivity": 0.05,
+          "breach_ratio": 1.3413075049402352
+        },
+        "zero_vector_newcomer": {
+          "observed_distance": 0.055901699437494796,
+          "claimed_sensitivity": 0.05,
+          "breach_ratio": 1.1180339887498958
+        }
+      },
+      "counterexample_exceeds_bound": true
+    }
+  },
+  "top_cases": [
+    {
+      "family": "random_sphere",
+      "N": 45,
+      "d": 1,
+      "beta": 0.1,
+      "k": 4,
+      "retained": 37,
+      "C": 1.0,
+      "observed_distance": 0.054054081439971924,
+      "claimed_bound": 0.05405405405405406,
+      "ratio": 1.0000005066394806
+    },
+    {
+      "family": "two_cluster",
+      "N": 60,
+      "d": 2,
+      "beta": 0.1,
+      "k": 6,
+      "retained": 48,
+      "C": 2.0,
+      "observed_distance": 0.08333337306976318,
+      "claimed_bound": 0.08333333333333333,
+      "ratio": 1.0000004768371582
+    },
+    {
+      "family": "random_sphere",
+      "N": 45,
+      "d": 1,
+      "beta": 0.05,
+      "k": 2,
+      "retained": 41,
+      "C": 2.0,
+      "observed_distance": 0.09756100177764893,
+      "claimed_bound": 0.0975609756097561,
+      "ratio": 1.0000002682209015
+    },
+    {
+      "family": "two_cluster",
+      "N": 55,
+      "d": 1,
+      "beta": 0.05,
+      "k": 2,
+      "retained": 51,
+      "C": 5.0,
+      "observed_distance": 0.19607847929000854,
+      "claimed_bound": 0.19607843137254902,
+      "ratio": 1.0000002443790437
+    },
+    {
+      "family": "sparse",
+      "N": 50,
+      "d": 1,
+      "beta": 0.1,
+      "k": 5,
+      "retained": 40,
+      "C": 1.0,
+      "observed_distance": 0.050000011920928955,
+      "claimed_bound": 0.05,
+      "ratio": 1.000000238418579
+    },
+    {
+      "family": "two_cluster",
+      "N": 45,
+      "d": 1,
+      "beta": 0.1,
+      "k": 4,
+      "retained": 37,
+      "C": 0.5,
+      "observed_distance": 0.027027033269405365,
+      "claimed_bound": 0.02702702702702703,
+      "ratio": 1.0000002309679985
+    },
+    {
+      "family": "sparse",
+      "N": 55,
+      "d": 1,
+      "beta": 0.05,
+      "k": 2,
+      "retained": 51,
+      "C": 0.5,
+      "observed_distance": 0.019607847556471825,
+      "claimed_bound": 0.0196078431372549,
+      "ratio": 1.000000225380063
+    },
+    {
+      "family": "random_sphere",
+      "N": 45,
+      "d": 1,
+      "beta": 0.2,
+      "k": 9,
+      "retained": 27,
+      "C": 2.0,
+      "observed_distance": 0.14814817905426025,
+      "claimed_bound": 0.14814814814814814,
+      "ratio": 1.0000002086162567
+    },
+    {
+      "family": "two_cluster",
+      "N": 15,
+      "d": 1,
+      "beta": 0.15,
+      "k": 2,
+      "retained": 11,
+      "C": 0.5,
+      "observed_distance": 0.09090910851955414,
+      "claimed_bound": 0.09090909090909091,
+      "ratio": 1.0000001937150955
+    },
+    {
+      "family": "witness_random_dir",
+      "N": 25,
+      "d": 3,
+      "beta": 0.49,
+      "k": 12,
+      "retained": 1,
+      "C": 5.0,
+      "observed_distance": 10.000001907348633,
+      "claimed_bound": 10.0,
+      "ratio": 1.0000001907348632
+    },
+    {
+      "family": "random_sphere",
+      "N": 60,
+      "d": 1,
+      "beta": 0.15,
+      "k": 9,
+      "retained": 42,
+      "C": 5.0,
+      "observed_distance": 0.23809528350830078,
+      "claimed_bound": 0.23809523809523808,
+      "ratio": 1.0000001907348632
+    },
+    {
+      "family": "witness_random_dir",
+      "N": 60,
+      "d": 16,
+      "beta": 0.15,
+      "k": 9,
+      "retained": 42,
+      "C": 1.0,
+      "observed_distance": 0.0476190559566021,
+      "claimed_bound": 0.047619047619047616,
+      "ratio": 1.000000175088644
+    },
+    {
+      "family": "witness_random_dir",
+      "N": 5,
+      "d": 16,
+      "beta": 0.1,
+      "k": 0,
+      "retained": 5,
+      "C": 0.5,
+      "observed_distance": 0.20000003278255463,
+      "claimed_bound": 0.2,
+      "ratio": 1.0000001639127731
+    },
+    {
+      "family": "witness_random_dir",
+      "N": 7,
+      "d": 8,
+      "beta": 0.2,
+      "k": 1,
+      "retained": 5,
+      "C": 2.0,
+      "observed_distance": 0.8000001311302185,
+      "claimed_bound": 0.8,
+      "ratio": 1.0000001639127731
+    },
+    {
+      "family": "witness_random_dir",
+      "N": 9,
+      "d": 21,
+      "beta": 0.29,
+      "k": 2,
+      "retained": 5,
+      "C": 1.0,
+      "observed_distance": 0.40000006556510925,
+      "claimed_bound": 0.4,
+      "ratio": 1.0000001639127731
+    },
+    {
+      "family": "witness_random_dir",
+      "N": 15,
+      "d": 8,
+      "beta": 0.0,
+      "k": 0,
+      "retained": 15,
+      "C": 1.0,
+      "observed_distance": 0.13333335518836975,
+      "claimed_bound": 0.13333333333333333,
+      "ratio": 1.0000001639127731
+    },
+    {
+      "family": "witness_random_dir",
+      "N": 25,
+      "d": 21,
+      "beta": 0.0,
+      "k": 0,
+      "retained": 25,
+      "C": 2.0,
+      "observed_distance": 0.1600000262260437,
+      "claimed_bound": 0.16,
+      "ratio": 1.0000001639127731
+    },
+    {
+      "family": "witness_random_dir",
+      "N": 25,
+      "d": 21,
+      "beta": 0.2,
+      "k": 5,
+      "retained": 15,
+      "C": 1.0,
+      "observed_distance": 0.13333335518836975,
+      "claimed_bound": 0.13333333333333333,
+      "ratio": 1.0000001639127731
+    },
+    {
+      "family": "witness_random_dir",
+      "N": 25,
+      "d": 21,
+      "beta": 0.4,
+      "k": 10,
+      "retained": 5,
+      "C": 2.0,
+      "observed_distance": 0.8000001311302185,
+      "claimed_bound": 0.8,
+      "ratio": 1.0000001639127731
+    },
+    {
+      "family": "witness_random_dir",
+      "N": 30,
+      "d": 21,
+      "beta": 0.0,
+      "k": 0,
+      "retained": 30,
+      "C": 1.0,
+      "observed_distance": 0.06666667759418488,
+      "claimed_bound": 0.06666666666666667,
+      "ratio": 1.0000001639127731
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "experiment": "Planted-defect suite and sensitivity claim falsification",
+  "meta": {
+    "harness": "research/benchmarks/planted_defect_suite.py",
+    "git_commit": "REDACTED",
+    "git_short_commit": "REDACTED",
+    "git_dirty": false,
+    "torch": "2.9.1",
+    "platform": "macOS-arm64",
+    "python": "3.12.7",
+    "timestamp_utc": "2026-11-15T23:34:16Z",
+    "seed": 42,
+    "num_random_trials": 50,
+    "structured": false
+  },
+  "summary": {
+    "total_defects": 5,
+    "defects_detected": 5,
+    "total_sound": 4,
+    "sound_false_alarms": 0
+  },
+  "results": {
+    "trimmed_mean_nominal_sensitivity": {
+      "kind": "defect",
+      "label": "trimmed mean nominal sensitivity",
+      "target": "fedlearn.server.robust_aggregation.trimmed_mean",
+      "claimed_sensitivity": 0.2,
+      "max_observed_distance": 0.2212316244840622,
+      "breach_factor": 1.106158122420311,
+      "detected": true,
+      "witness": "random replace-one trial 24",
+      "witness_kind": "random"
+    },
+    "unnoised_anchor": {
+      "kind": "defect",
+      "label": "un-noised anchor across rounds",
+      "target": "fedlearn.server.ad_fedadam.ad_fedadam_step",
+      "claimed_sensitivity": 0.05,
+      "max_observed_distance": 0.08900449424982071,
+      "breach_factor": 1.7800898849964142,
+      "detected": true,
+      "witness": "random un-noised anchor trial 29",
+      "witness_kind": "random"
+    },
+    "unnoised_quantile": {
+      "kind": "defect",
+      "label": "un-noised adaptive quantile",
+      "target": "fedlearn.server.robust_aggregation.adaptive_centered_clip",
+      "claimed_sensitivity": 0.05,
+      "max_observed_distance": 0.19243688881397247,
+      "breach_factor": 3.8487377762794495,
+      "detected": true,
+      "witness": "random adaptive quantile trial 8",
+      "witness_kind": "random"
+    },
+    "realised_cohort_noise_sizing": {
+      "kind": "defect",
+      "label": "realised-cohort noise sizing",
+      "target": "reimplementation",
+      "claimed_sensitivity": 0.04,
+      "max_observed_distance": 0.09482759982347488,
+      "breach_factor": 2.370689995586872,
+      "detected": true,
+      "witness": "random realised cohort trial 23",
+      "witness_kind": "random"
+    },
+    "reported_weight_mean": {
+      "kind": "defect",
+      "label": "reported-weight mean",
+      "target": "fedlearn.server.composed_strategy.reduce_deltas",
+      "claimed_sensitivity": 0.2,
+      "max_observed_distance": 1.3093173503875732,
+      "breach_factor": 6.546586751937866,
+      "detected": true,
+      "witness": "random reported-weight trial 4",
+      "witness_kind": "random"
+    },
+    "sound_mean_replace_one": {
+      "kind": "sound",
+      "label": "sound mean replace-one",
+      "target": "fedlearn.server.composed_strategy.reduce_deltas",
+      "claimed_sensitivity": 0.2,
+      "max_observed_distance": 0.1740495264530182,
+      "breach_factor": 0.8702476322650909,
+      "detected": false,
+      "witness": "none",
+      "witness_kind": "none"
+    },
+    "sound_trimmed_mean_replace_one": {
+      "kind": "sound",
+      "label": "sound trimmed mean replace-one",
+      "target": "fedlearn.server.robust_aggregation.trimmed_mean",
+      "claimed_sensitivity": 0.3333333333333333,
+      "max_observed_distance": 0.2086333930492401,
+      "breach_factor": 0.6259001791477203,
+      "detected": false,
+      "witness": "none",
+      "witness_kind": "none"
+    },
+    "sound_centered_clip_replace_one": {
+      "kind": "sound",
+      "label": "sound centered clip replace-one",
+      "target": "fedlearn.server.robust_aggregation.centered_clip",
+      "claimed_sensitivity": 0.05,
+      "max_observed_distance": 0.04473891109228134,
+      "breach_factor": 0.8947782218456268,
+      "detected": false,
+      "witness": "none",
+      "witness_kind": "none"
+    },
+    "sound_fixed_denominator_mean_add_remove": {
+      "kind": "sound",
+      "label": "sound fixed-denominator mean add-remove",
+      "target": "ComposedStrategy._pipeline",
+      "claimed_sensitivity": 0.04,
+      "max_observed_distance": 0.040000006556510925,
+      "breach_factor": 1.0000001639127731,
+      "detected": false,
+      "witness": "none",
+      "witness_kind": "none"
+    }
+  }
+}

@@ -1,0 +1,1713 @@
+{
+  "total_entries": 52,
+  "resolved": 49,
+  "mismatches": 0,
+  "unresolved": 3,
+  "results": [
+    {
+      "key": "abadi2016deep",
+      "identifier_type": "doi",
+      "identifier": "10.1145/2976749.2978318",
+      "status": "resolved",
+      "bib": {
+        "title": "Deep learning with differential privacy",
+        "authors": [
+          "abadi",
+          "chu",
+          "goodfellow",
+          "mcmahan",
+          "mironov",
+          "talwar",
+          "zhang"
+        ],
+        "year": "2016",
+        "venue": "ACM SIGSAC Conference on Computer and Communications Security (CCS)"
+      },
+      "resolved": {
+        "source": "Crossref",
+        "id": "10.1145/2976749.2978318",
+        "title": "Deep Learning with Differential Privacy",
+        "year": "2016",
+        "authors": [
+          "abadi",
+          "chu",
+          "goodfellow",
+          "mcmahan",
+          "mironov",
+          "talwar",
+          "zhang"
+        ],
+        "venue": "Proceedings of the 2016 ACM SIGSAC Conference on Computer and Communications Security"
+      },
+      "diffs": []
+    },
+    {
+      "key": "allouah2023fixing",
+      "identifier_type": "eprint",
+      "identifier": "2302.01772",
+      "status": "resolved",
+      "bib": {
+        "title": "Fixing by mixing: A recipe for optimal Byzantine ML under heterogeneity",
+        "authors": [
+          "allouah",
+          "farhadkhani",
+          "guerraoui",
+          "gupta",
+          "pinot",
+          "stephan"
+        ],
+        "year": "2023",
+        "venue": "International Conference on Learning Representations (ICLR)"
+      },
+      "resolved": {
+        "source": "arXiv API",
+        "id": "2302.01772",
+        "title": "Fixing by Mixing: A Recipe for Optimal Byzantine ML under Heterogeneity",
+        "year": "2023",
+        "authors": [
+          "allouah",
+          "farhadkhani",
+          "guerraoui",
+          "gupta",
+          "pinot",
+          "stephan"
+        ],
+        "venue": "arXiv preprint"
+      },
+      "diffs": []
+    },
+    {
+      "key": "allouah2023trilemma",
+      "identifier_type": "eprint",
+      "identifier": "2302.04787",
+      "status": "resolved",
+      "bib": {
+        "title": "On the Privacy-Robustness-Utility Trilemma in Distributed Learning",
+        "authors": [
+          "allouah",
+          "guerraoui",
+          "gupta",
+          "pinot",
+          "stephan"
+        ],
+        "year": "2023",
+        "venue": "International Conference on Machine Learning (ICML)"
+      },
+      "resolved": {
+        "source": "arXiv API",
+        "id": "2302.04787",
+        "title": "On the Privacy-Robustness-Utility Trilemma in Distributed Learning",
+        "year": "2023",
+        "authors": [
+          "allouah",
+          "guerraoui",
+          "gupta",
+          "pinot",
+          "stephan"
+        ],
+        "venue": "arXiv preprint"
+      },
+      "diffs": []
+    },
+    {
+      "key": "allouah2024byzantine",
+      "identifier_type": "eprint",
+      "identifier": "2402.12780",
+      "status": "resolved",
+      "bib": {
+        "title": "Byzantine-robust federated learning: Impact of client subsampling and local updates",
+        "authors": [
+          "allouah",
+          "farhadkhani",
+          "guerraoui",
+          "gupta",
+          "pinot",
+          "rizk",
+          "voitovych"
+        ],
+        "year": "2024",
+        "venue": "International Conference on Machine Learning (ICML)"
+      },
+      "resolved": {
+        "source": "arXiv API",
+        "id": "2402.12780",
+        "title": "Byzantine-Robust Federated Learning: Impact of Client Subsampling and Local Updates",
+        "year": "2024",
+        "authors": [
+          "allouah",
+          "farhadkhani",
+          "guerraoui",
+          "gupta",
+          "pinot",
+          "rizk",
+          "voitovych"
+        ],
+        "venue": "arXiv preprint"
+      },
+      "diffs": []
+    },
+    {
+      "key": "andrew2021differentially",
+      "identifier_type": "eprint",
+      "identifier": "1905.03871",
+      "status": "resolved",
+      "bib": {
+        "title": "Differentially private learning with adaptive clipping",
+        "authors": [
+          "andrew",
+          "thakkar",
+          "mcmahan",
+          "ramaswamy"
+        ],
+        "year": "2021",
+        "venue": "Advances in Neural Information Processing Systems (NeurIPS)"
+      },
+      "resolved": {
+        "source": "arXiv API",
+        "id": "1905.03871",
+        "title": "Differentially Private Learning with Adaptive Clipping",
+        "year": "2019",
+        "authors": [
+          "andrew",
+          "thakkar",
+          "mcmahan",
+          "ramaswamy"
+        ],
+        "venue": "arXiv preprint"
+      },
+      "diffs": [
+        "year difference: bib=2021 vs res=2019 (preprint vs publication window)"
+      ]
+    },
+    {
+      "key": "andrew2024one",
+      "identifier_type": "eprint",
+      "identifier": "2302.03098",
+      "status": "resolved",
+      "bib": {
+        "title": "One-shot empirical privacy estimation for federated learning",
+        "authors": [
+          "andrew",
+          "kairouz",
+          "oh",
+          "oprea",
+          "mcmahan",
+          "suriyakumar"
+        ],
+        "year": "2024",
+        "venue": "International Conference on Learning Representations (ICLR)"
+      },
+      "resolved": {
+        "source": "arXiv API",
+        "id": "2302.03098",
+        "title": "One-shot Empirical Privacy Estimation for Federated Learning",
+        "year": "2023",
+        "authors": [
+          "andrew",
+          "kairouz",
+          "oh",
+          "oprea",
+          "mcmahan",
+          "suriyakumar"
+        ],
+        "venue": "arXiv preprint"
+      },
+      "diffs": [
+        "year difference: bib=2024 vs res=2023 (preprint vs publication window)"
+      ]
+    },
+    {
+      "key": "asi2023robustness",
+      "identifier_type": "eprint",
+      "identifier": "2302.01855",
+      "status": "resolved",
+      "bib": {
+        "title": "From Robustness to Privacy and Back",
+        "authors": [
+          "asi",
+          "ullman",
+          "zakynthinou"
+        ],
+        "year": "2023",
+        "venue": "International Conference on Machine Learning (ICML)"
+      },
+      "resolved": {
+        "source": "arXiv API",
+        "id": "2302.01855",
+        "title": "From Robustness to Privacy and Back",
+        "year": "2023",
+        "authors": [
+          "asi",
+          "ullman",
+          "zakynthinou"
+        ],
+        "venue": "arXiv preprint"
+      },
+      "diffs": []
+    },
+    {
+      "key": "bagdasaryan2020backdoor",
+      "identifier_type": "eprint",
+      "identifier": "1807.00459",
+      "status": "resolved",
+      "bib": {
+        "title": "How To Backdoor Federated Learning",
+        "authors": [
+          "bagdasaryan",
+          "veit",
+          "hua",
+          "estrin",
+          "shmatikov"
+        ],
+        "year": "2020",
+        "venue": "International Conference on Artificial Intelligence and Statistics (AISTATS)"
+      },
+      "resolved": {
+        "source": "arXiv API",
+        "id": "1807.00459",
+        "title": "How To Backdoor Federated Learning",
+        "year": "2018",
+        "authors": [
+          "bagdasaryan",
+          "veit",
+          "hua",
+          "estrin",
+          "shmatikov"
+        ],
+        "venue": "arXiv preprint"
+      },
+      "diffs": [
+        "year difference: bib=2020 vs res=2018 (preprint vs publication window)"
+      ]
+    },
+    {
+      "key": "balle2018privacy",
+      "identifier_type": "eprint",
+      "identifier": "1807.01647",
+      "status": "resolved",
+      "bib": {
+        "title": "Privacy Amplification by Subsampling: Tight Analyses via Couplings and Divergences",
+        "authors": [
+          "balle",
+          "barthe",
+          "gaboardi"
+        ],
+        "year": "2018",
+        "venue": "Advances in Neural Information Processing Systems (NeurIPS)"
+      },
+      "resolved": {
+        "source": "arXiv API",
+        "id": "1807.01647",
+        "title": "Privacy Amplification by Subsampling: Tight Analyses via Couplings and Divergences",
+        "year": "2018",
+        "authors": [
+          "balle",
+          "barthe",
+          "gaboardi"
+        ],
+        "venue": "arXiv preprint"
+      },
+      "diffs": []
+    },
+    {
+      "key": "balle2020privacy",
+      "identifier_type": "doi",
+      "identifier": "10.29012/jpc.726",
+      "status": "resolved",
+      "bib": {
+        "title": "Privacy Profiles and Amplification by Subsampling",
+        "authors": [
+          "balle",
+          "barthe",
+          "gaboardi"
+        ],
+        "year": "2020",
+        "venue": "Journal of Privacy and Confidentiality"
+      },
+      "resolved": {
+        "source": "Crossref",
+        "id": "10.29012/jpc.726",
+        "title": "Privacy Profiles and Amplification by Subsampling",
+        "year": "2020",
+        "authors": [
+          "balle",
+          "barthe",
+          "gaboardi"
+        ],
+        "venue": "Journal of Privacy and Confidentiality"
+      },
+      "diffs": []
+    },
+    {
+      "key": "bell2020secure",
+      "identifier_type": "doi",
+      "identifier": "10.1145/3372297.3417885",
+      "status": "resolved",
+      "bib": {
+        "title": "Secure Single-Server Aggregation with (Poly)Logarithmic Overhead",
+        "authors": [
+          "bell",
+          "bonawitz",
+          "gascon",
+          "lepoint",
+          "raykova"
+        ],
+        "year": "2020",
+        "venue": "ACM SIGSAC Conference on Computer and Communications Security (CCS)"
+      },
+      "resolved": {
+        "source": "Crossref",
+        "id": "10.1145/3372297.3417885",
+        "title": "Secure Single-Server Aggregation with (Poly)Logarithmic Overhead",
+        "year": "2020",
+        "authors": [
+          "bell",
+          "bonawitz",
+          "gascon",
+          "lepoint",
+          "raykova"
+        ],
+        "venue": "Proceedings of the 2020 ACM SIGSAC Conference on Computer and Communications Security"
+      },
+      "diffs": []
+    },
+    {
+      "key": "beutel2020flower",
+      "identifier_type": "eprint",
+      "identifier": "2007.14390",
+      "status": "resolved",
+      "bib": {
+        "title": "Flower: A Friendly Federated Learning Research Framework",
+        "authors": [
+          "beutel",
+          "topal",
+          "mathur",
+          "qiu",
+          "fernandez-marques",
+          "gao",
+          "sani",
+          "li",
+          "parcollet",
+          "de gusmao",
+          "lane"
+        ],
+        "year": "2020",
+        "venue": ""
+      },
+      "resolved": {
+        "source": "arXiv API",
+        "id": "2007.14390",
+        "title": "Flower: A Friendly Federated Learning Research Framework",
+        "year": "2020",
+        "authors": [
+          "beutel",
+          "topal",
+          "mathur",
+          "qiu",
+          "fernandez-marques",
+          "gao",
+          "sani",
+          "li",
+          "parcollet",
+          "gusmao",
+          "lane"
+        ],
+        "venue": "arXiv preprint"
+      },
+      "diffs": []
+    },
+    {
+      "key": "blanchard2017machine",
+      "identifier_type": "eprint",
+      "identifier": "1703.02757",
+      "status": "resolved",
+      "bib": {
+        "title": "Machine learning with adversaries: Byzantine tolerant gradient descent",
+        "authors": [
+          "blanchard",
+          "el mhamdi",
+          "guerraoui",
+          "stainer"
+        ],
+        "year": "2017",
+        "venue": "Advances in Neural Information Processing Systems (NeurIPS)"
+      },
+      "resolved": {
+        "source": "arXiv API",
+        "id": "1703.02757",
+        "title": "Byzantine-Tolerant Machine Learning",
+        "year": "2017",
+        "authors": [
+          "blanchard",
+          "mhamdi",
+          "guerraoui",
+          "stainer"
+        ],
+        "venue": "arXiv preprint"
+      },
+      "diffs": [
+        "matched on titlealias ('Byzantine-Tolerant Machine Learning')"
+      ]
+    },
+    {
+      "key": "bonawitz2017practical",
+      "identifier_type": "doi",
+      "identifier": "10.1145/3133956.3133982",
+      "status": "resolved",
+      "bib": {
+        "title": "Practical secure aggregation for privacy-preserving machine learning",
+        "authors": [
+          "bonawitz",
+          "ivanov",
+          "kreuter",
+          "marcedone",
+          "mcmahan",
+          "patel",
+          "ramage",
+          "segal",
+          "seth"
+        ],
+        "year": "2017",
+        "venue": "ACM SIGSAC Conference on Computer and Communications Security (CCS)"
+      },
+      "resolved": {
+        "source": "Crossref",
+        "id": "10.1145/3133956.3133982",
+        "title": "Practical Secure Aggregation for Privacy-Preserving Machine Learning",
+        "year": "2017",
+        "authors": [
+          "bonawitz",
+          "ivanov",
+          "kreuter",
+          "marcedone",
+          "mcmahan",
+          "patel",
+          "ramage",
+          "segal",
+          "seth"
+        ],
+        "venue": "Proceedings of the 2017 ACM SIGSAC Conference on Computer and Communications Security"
+      },
+      "diffs": []
+    },
+    {
+      "key": "bun2019average",
+      "identifier_type": "eprint",
+      "identifier": "1906.02830",
+      "status": "resolved",
+      "bib": {
+        "title": "Average-Case Averages: Private Algorithms for Smooth Sensitivity and Mean Estimation",
+        "authors": [
+          "bun",
+          "steinke"
+        ],
+        "year": "2019",
+        "venue": "Advances in Neural Information Processing Systems (NeurIPS)"
+      },
+      "resolved": {
+        "source": "arXiv API",
+        "id": "1906.02830",
+        "title": "Average-Case Averages: Private Algorithms for Smooth Sensitivity and Mean Estimation",
+        "year": "2019",
+        "authors": [
+          "bun",
+          "steinke"
+        ],
+        "venue": "arXiv preprint"
+      },
+      "diffs": []
+    },
+    {
+      "key": "chen2017distributed",
+      "identifier_type": "doi",
+      "identifier": "10.1145/3154503",
+      "status": "resolved",
+      "bib": {
+        "title": "Distributed Statistical Machine Learning in Adversarial Settings: Byzantine Gradient Descent",
+        "authors": [
+          "chen",
+          "su",
+          "xu"
+        ],
+        "year": "2017",
+        "venue": "Proceedings of the ACM on Measurement and Analysis of Computing Systems"
+      },
+      "resolved": {
+        "source": "Crossref",
+        "id": "10.1145/3154503",
+        "title": "Distributed Statistical Machine Learning in Adversarial Settings Byzantine Gradient Descent",
+        "year": "2017",
+        "authors": [
+          "chen",
+          "su",
+          "xu"
+        ],
+        "venue": "Proceedings of the ACM on Measurement and Analysis of Computing Systems"
+      },
+      "diffs": []
+    },
+    {
+      "key": "dong2022gaussian",
+      "identifier_type": "doi",
+      "identifier": "10.1111/rssb.12454",
+      "status": "resolved",
+      "bib": {
+        "title": "Gaussian differential privacy",
+        "authors": [
+          "dong",
+          "roth",
+          "su"
+        ],
+        "year": "2022",
+        "venue": "Journal of the Royal Statistical Society Series B: Statistical Methodology"
+      },
+      "resolved": {
+        "source": "Crossref",
+        "id": "10.1111/rssb.12454",
+        "title": "Gaussian Differential Privacy",
+        "year": "2022",
+        "authors": [
+          "dong",
+          "roth",
+          "su"
+        ],
+        "venue": "Journal of the Royal Statistical Society Series B: Statistical Methodology"
+      },
+      "diffs": []
+    },
+    {
+      "key": "dwork2006calibrating",
+      "identifier_type": "doi",
+      "identifier": "10.1007/11681878_14",
+      "status": "resolved",
+      "bib": {
+        "title": "Calibrating Noise to Sensitivity in Private Data Analysis",
+        "authors": [
+          "dwork",
+          "mcsherry",
+          "nissim",
+          "smith"
+        ],
+        "year": "2006",
+        "venue": "Theory of Cryptography Conference (TCC)"
+      },
+      "resolved": {
+        "source": "Crossref",
+        "id": "10.1007/11681878_14",
+        "title": "Calibrating Noise to Sensitivity in Private Data Analysis",
+        "year": "2006",
+        "authors": [
+          "dwork",
+          "mcsherry",
+          "nissim",
+          "smith"
+        ],
+        "venue": "Lecture Notes in Computer Science"
+      },
+      "diffs": [
+        "venue note: bib='Theory of Cryptography Conference (TCC)' vs res='Lecture Notes in Computer Science'"
+      ]
+    },
+    {
+      "key": "dwork2009differential",
+      "identifier_type": "doi",
+      "identifier": "10.1145/1536414.1536466",
+      "status": "resolved",
+      "bib": {
+        "title": "Differential privacy and robust statistics",
+        "authors": [
+          "dwork",
+          "lei"
+        ],
+        "year": "2009",
+        "venue": "ACM Symposium on Theory of Computing (STOC)"
+      },
+      "resolved": {
+        "source": "Crossref",
+        "id": "10.1145/1536414.1536466",
+        "title": "Differential privacy and robust statistics",
+        "year": "2009",
+        "authors": [
+          "dwork",
+          "lei"
+        ],
+        "venue": "Proceedings of the forty-first annual ACM symposium on Theory of computing"
+      },
+      "diffs": []
+    },
+    {
+      "key": "dwork2014algorithmic",
+      "identifier_type": "doi",
+      "identifier": "10.1561/0400000042",
+      "status": "resolved",
+      "bib": {
+        "title": "The algorithmic foundations of differential privacy",
+        "authors": [
+          "dwork",
+          "roth"
+        ],
+        "year": "2014",
+        "venue": "Foundations and Trends{\\textregistered} in Theoretical Computer Science"
+      },
+      "resolved": {
+        "source": "Crossref",
+        "id": "10.1561/0400000042",
+        "title": "The Algorithmic Foundations of Differential Privacy",
+        "year": "2014",
+        "authors": [
+          "dwork",
+          "roth"
+        ],
+        "venue": "Foundations and Trends\u00ae in Theoretical Computer Science"
+      },
+      "diffs": []
+    },
+    {
+      "key": "flsim2022",
+      "identifier_type": null,
+      "identifier": null,
+      "status": "unresolved",
+      "bib": {
+        "title": "{FLSim}: An Extensible and Reusable Simulation Framework for Federated Learning",
+        "authors": [
+          "ai"
+        ],
+        "year": "2022",
+        "venue": ""
+      },
+      "resolved": null,
+      "diffs": [
+        "No DOI or eprint identifier specified"
+      ]
+    },
+    {
+      "key": "gao2023bvdfed",
+      "identifier_type": "doi",
+      "identifier": "10.1007/s11704-023-3142-5",
+      "status": "resolved",
+      "bib": {
+        "title": "{BVDFed}: Byzantine-resilient and verifiable aggregation for differentially private federated learning",
+        "authors": [
+          "gao",
+          "fu",
+          "liu",
+          "luo"
+        ],
+        "year": "2024",
+        "venue": "Frontiers of Computer Science"
+      },
+      "resolved": {
+        "source": "Crossref",
+        "id": "10.1007/s11704-023-3142-5",
+        "title": "BVDFed: Byzantine-resilient and verifiable aggregation for differentially private federated learning",
+        "year": "2023",
+        "authors": [
+          "gao",
+          "fu",
+          "liu",
+          "luo"
+        ],
+        "venue": "Frontiers of Computer Science"
+      },
+      "diffs": [
+        "year difference: bib=2024 vs res=2023 (preprint vs publication window)"
+      ]
+    },
+    {
+      "key": "georgiev2022privacy",
+      "identifier_type": "doi",
+      "identifier": "10.52202/068431-0495",
+      "status": "resolved",
+      "bib": {
+        "title": "Privacy Induces Robustness: Information-Computation Gaps and Sparse Mean Estimation",
+        "authors": [
+          "georgiev",
+          "hopkins"
+        ],
+        "year": "2022",
+        "venue": "Advances in Neural Information Processing Systems (NeurIPS)"
+      },
+      "resolved": {
+        "source": "Crossref",
+        "id": "10.52202/068431-0495",
+        "title": "Privacy Induces Robustness: Information-Computation Gaps and Sparse Mean Estimation",
+        "year": "2022",
+        "authors": [
+          "georgiev",
+          "hopkins"
+        ],
+        "venue": "Advances in Neural Information Processing Systems 35"
+      },
+      "diffs": []
+    },
+    {
+      "key": "granqvist2024pfl",
+      "identifier_type": "doi",
+      "identifier": "10.52202/079017-1375",
+      "status": "resolved",
+      "bib": {
+        "title": "{\\texttt{pfl-research}}: simulation framework for accelerating research in Private Federated Learning",
+        "authors": [
+          "granqvist",
+          "song",
+          "cahill",
+          "van dalen",
+          "pelikan",
+          "chan",
+          "feng",
+          "krishnaswami",
+          "jina",
+          "chitnis"
+        ],
+        "year": "2024",
+        "venue": "Advances in Neural Information Processing Systems (NeurIPS)"
+      },
+      "resolved": {
+        "source": "Crossref",
+        "id": "10.52202/079017-1375",
+        "title": "$\\texttt{pfl-research}$: simulation framework for accelerating research in Private Federated Learning",
+        "year": "2024",
+        "authors": [
+          "granqvist",
+          "song",
+          "cahill",
+          "dalen",
+          "pelikan",
+          "chan",
+          "feng",
+          "krishnaswami",
+          "jina",
+          "chitnis"
+        ],
+        "venue": "Advances in Neural Information Processing Systems 37"
+      },
+      "diffs": []
+    },
+    {
+      "key": "gu2023dpbrem",
+      "identifier_type": "eprint",
+      "identifier": "2306.12608",
+      "status": "resolved",
+      "bib": {
+        "title": "{DP-BREM}: Differentially-Private and Byzantine-Robust Federated Learning with Client Momentum",
+        "authors": [
+          "gu",
+          "li",
+          "xiong"
+        ],
+        "year": "2025",
+        "venue": "34th USENIX Security Symposium (USENIX Security 25)"
+      },
+      "resolved": {
+        "source": "arXiv API",
+        "id": "2306.12608",
+        "title": "DP-BREM: Differentially-Private and Byzantine-Robust Federated Learning with Client Momentum",
+        "year": "2023",
+        "authors": [
+          "gu",
+          "li",
+          "xiong"
+        ],
+        "venue": "arXiv preprint"
+      },
+      "diffs": [
+        "year difference: bib=2025 vs res=2023 (preprint vs publication window)"
+      ]
+    },
+    {
+      "key": "guerraoui2021differential",
+      "identifier_type": "doi",
+      "identifier": "10.1145/3465084.3467919",
+      "status": "resolved",
+      "bib": {
+        "title": "Differential Privacy and Byzantine Resilience in SGD: Do They Add Up?",
+        "authors": [
+          "guerraoui",
+          "gupta",
+          "pinot",
+          "rouault",
+          "stephan"
+        ],
+        "year": "2021",
+        "venue": "ACM Symposium on Principles of Distributed Computing (PODC)"
+      },
+      "resolved": {
+        "source": "Crossref",
+        "id": "10.1145/3465084.3467919",
+        "title": "Differential Privacy and Byzantine Resilience in SGD Do They Add Up?",
+        "year": "2021",
+        "authors": [
+          "guerraoui",
+          "gupta",
+          "pinot",
+          "rouault",
+          "stephan"
+        ],
+        "venue": "Proceedings of the 2021 ACM Symposium on Principles of Distributed Computing"
+      },
+      "diffs": []
+    },
+    {
+      "key": "he2020fedml",
+      "identifier_type": "eprint",
+      "identifier": "2007.13518",
+      "status": "resolved",
+      "bib": {
+        "title": "{FedML}: A Research Library and Benchmark for Federated Machine Learning",
+        "authors": [
+          "he",
+          "li",
+          "so",
+          "zeng",
+          "zhang",
+          "wang",
+          "wang",
+          "vepakomma",
+          "singh",
+          "qiu",
+          "zhu",
+          "wang",
+          "shen",
+          "zhao",
+          "kang",
+          "liu",
+          "raskar",
+          "yang",
+          "annavaram",
+          "avestimehr"
+        ],
+        "year": "2020",
+        "venue": ""
+      },
+      "resolved": {
+        "source": "arXiv API",
+        "id": "2007.13518",
+        "title": "FedML: A Research Library and Benchmark for Federated Machine Learning",
+        "year": "2020",
+        "authors": [
+          "he",
+          "li",
+          "so",
+          "zeng",
+          "zhang",
+          "wang",
+          "wang",
+          "vepakomma",
+          "singh",
+          "qiu",
+          "zhu",
+          "wang",
+          "shen",
+          "zhao",
+          "kang",
+          "liu",
+          "raskar",
+          "yang",
+          "annavaram",
+          "avestimehr"
+        ],
+        "venue": "arXiv preprint"
+      },
+      "diffs": []
+    },
+    {
+      "key": "hopkins2023robustness",
+      "identifier_type": "doi",
+      "identifier": "10.1145/3564246.3585115",
+      "status": "resolved",
+      "bib": {
+        "title": "Robustness Implies Privacy in Statistical Estimation",
+        "authors": [
+          "hopkins",
+          "kamath",
+          "majid",
+          "narayanan"
+        ],
+        "year": "2023",
+        "venue": "ACM Symposium on Theory of Computing (STOC)"
+      },
+      "resolved": {
+        "source": "Crossref",
+        "id": "10.1145/3564246.3585115",
+        "title": "Robustness Implies Privacy in Statistical Estimation",
+        "year": "2023",
+        "authors": [
+          "hopkins",
+          "kamath",
+          "majid",
+          "narayanan"
+        ],
+        "venue": "Proceedings of the 55th Annual ACM Symposium on Theory of Computing"
+      },
+      "diffs": []
+    },
+    {
+      "key": "jagielski2020auditing",
+      "identifier_type": "eprint",
+      "identifier": "2006.07709",
+      "status": "resolved",
+      "bib": {
+        "title": "Auditing Differentially Private Machine Learning: How Private is Private SGD?",
+        "authors": [
+          "jagielski",
+          "ullman",
+          "oprea"
+        ],
+        "year": "2020",
+        "venue": "IEEE Symposium on Security and Privacy (S\\&P)"
+      },
+      "resolved": {
+        "source": "arXiv API",
+        "id": "2006.07709",
+        "title": "Auditing Differentially Private Machine Learning: How Private is Private SGD?",
+        "year": "2020",
+        "authors": [
+          "jagielski",
+          "ullman",
+          "oprea"
+        ],
+        "venue": "arXiv preprint"
+      },
+      "diffs": []
+    },
+    {
+      "key": "karimireddy2021learning",
+      "identifier_type": "eprint",
+      "identifier": "2012.10333",
+      "status": "resolved",
+      "bib": {
+        "title": "Learning from history for {B}yzantine robust optimization",
+        "authors": [
+          "karimireddy",
+          "he",
+          "jaggi"
+        ],
+        "year": "2021",
+        "venue": "International Conference on Machine Learning (ICML)"
+      },
+      "resolved": {
+        "source": "arXiv API",
+        "id": "2012.10333",
+        "title": "Learning from History for Byzantine Robust Optimization",
+        "year": "2020",
+        "authors": [
+          "karimireddy",
+          "he",
+          "jaggi"
+        ],
+        "venue": "arXiv preprint"
+      },
+      "diffs": [
+        "year difference: bib=2021 vs res=2020 (preprint vs publication window)"
+      ]
+    },
+    {
+      "key": "li2020federated",
+      "identifier_type": "eprint",
+      "identifier": "1812.06127",
+      "status": "resolved",
+      "bib": {
+        "title": "Federated optimization in heterogeneous networks",
+        "authors": [
+          "li",
+          "sahu",
+          "zaheer",
+          "sanjabi",
+          "talwalkar",
+          "smith"
+        ],
+        "year": "2020",
+        "venue": "Proceedings of Machine Learning and Systems (MLSys)"
+      },
+      "resolved": {
+        "source": "arXiv API",
+        "id": "1812.06127",
+        "title": "Federated Optimization in Heterogeneous Networks",
+        "year": "2018",
+        "authors": [
+          "li",
+          "sahu",
+          "zaheer",
+          "sanjabi",
+          "talwalkar",
+          "smith"
+        ],
+        "venue": "arXiv preprint"
+      },
+      "diffs": [
+        "year difference: bib=2020 vs res=2018 (preprint vs publication window)"
+      ]
+    },
+    {
+      "key": "liu2021fate",
+      "identifier_type": null,
+      "identifier": null,
+      "status": "unresolved",
+      "bib": {
+        "title": "{FATE}: An Industrial Grade Platform for Collaborative Learning With Data Protection",
+        "authors": [
+          "liu",
+          "fan",
+          "chen",
+          "xu",
+          "yang"
+        ],
+        "year": "2021",
+        "venue": "Journal of Machine Learning Research"
+      },
+      "resolved": null,
+      "diffs": [
+        "No DOI or eprint identifier specified"
+      ]
+    },
+    {
+      "key": "liu2021robust",
+      "identifier_type": "eprint",
+      "identifier": "2102.09159",
+      "status": "resolved",
+      "bib": {
+        "title": "Robust and Differentially Private Mean Estimation",
+        "authors": [
+          "liu",
+          "kong",
+          "kakade",
+          "oh"
+        ],
+        "year": "2021",
+        "venue": "Advances in Neural Information Processing Systems (NeurIPS)"
+      },
+      "resolved": {
+        "source": "arXiv API",
+        "id": "2102.09159",
+        "title": "Robust and Differentially Private Mean Estimation",
+        "year": "2021",
+        "authors": [
+          "liu",
+          "kong",
+          "kakade",
+          "oh"
+        ],
+        "venue": "arXiv preprint"
+      },
+      "diffs": []
+    },
+    {
+      "key": "liu2022differential",
+      "identifier_type": "eprint",
+      "identifier": "2111.06578",
+      "status": "resolved",
+      "bib": {
+        "title": "Differential Privacy and Robust Statistics in High Dimensions",
+        "authors": [
+          "liu",
+          "kong",
+          "oh"
+        ],
+        "year": "2022",
+        "venue": "Conference on Learning Theory (COLT)"
+      },
+      "resolved": {
+        "source": "arXiv API",
+        "id": "2111.06578",
+        "title": "Differential privacy and robust statistics in high dimensions",
+        "year": "2021",
+        "authors": [
+          "liu",
+          "kong",
+          "oh"
+        ],
+        "venue": "arXiv preprint"
+      },
+      "diffs": [
+        "year difference: bib=2022 vs res=2021 (preprint vs publication window)"
+      ]
+    },
+    {
+      "key": "mcmahan2017communication",
+      "identifier_type": "eprint",
+      "identifier": "1602.05629",
+      "status": "resolved",
+      "bib": {
+        "title": "Communication-efficient learning of deep networks from decentralized data",
+        "authors": [
+          "mcmahan",
+          "moore",
+          "ramage",
+          "hampson",
+          "y arcas"
+        ],
+        "year": "2017",
+        "venue": "Artificial Intelligence and Statistics (AISTATS)"
+      },
+      "resolved": {
+        "source": "arXiv API",
+        "id": "1602.05629",
+        "title": "Communication-Efficient Learning of Deep Networks from Decentralized Data",
+        "year": "2016",
+        "authors": [
+          "mcmahan",
+          "moore",
+          "ramage",
+          "hampson",
+          "arcas"
+        ],
+        "venue": "Proceedings of the 20 th International Conference on Artificial Intelligence and Statistics (AISTATS) 2017. JMLR: W&CP volume 54"
+      },
+      "diffs": [
+        "year difference: bib=2017 vs res=2016 (preprint vs publication window)"
+      ]
+    },
+    {
+      "key": "mhamdi2018hidden",
+      "identifier_type": "eprint",
+      "identifier": "1802.07927",
+      "status": "resolved",
+      "bib": {
+        "title": "The hidden vulnerability of distributed learning in Byzantium",
+        "authors": [
+          "el mhamdi",
+          "guerraoui",
+          "rouault"
+        ],
+        "year": "2018",
+        "venue": "International Conference on Machine Learning (ICML)"
+      },
+      "resolved": {
+        "source": "arXiv API",
+        "id": "1802.07927",
+        "title": "The Hidden Vulnerability of Distributed Learning in Byzantium",
+        "year": "2018",
+        "authors": [
+          "mhamdi",
+          "guerraoui",
+          "rouault"
+        ],
+        "venue": "arXiv preprint"
+      },
+      "diffs": []
+    },
+    {
+      "key": "mironov2017renyi",
+      "identifier_type": "doi",
+      "identifier": "10.1109/CSF.2017.11",
+      "status": "resolved",
+      "bib": {
+        "title": "R{\\'e}nyi differential privacy",
+        "authors": [
+          "mironov"
+        ],
+        "year": "2017",
+        "venue": "IEEE Computer Security Foundations Symposium (CSF)"
+      },
+      "resolved": {
+        "source": "Crossref",
+        "id": "10.1109/CSF.2017.11",
+        "title": "R\u00e9nyi Differential Privacy",
+        "year": "2017",
+        "authors": [
+          "mironov"
+        ],
+        "venue": "2017 IEEE 30th Computer Security Foundations Symposium (CSF)"
+      },
+      "diffs": []
+    },
+    {
+      "key": "naseri2022local",
+      "identifier_type": "doi",
+      "identifier": "10.14722/ndss.2022.23054",
+      "status": "resolved",
+      "bib": {
+        "title": "Local and central differential privacy for robustness and privacy in federated learning",
+        "authors": [
+          "naseri",
+          "hayes",
+          "de cristofaro"
+        ],
+        "year": "2022",
+        "venue": "Network and Distributed System Security Symposium (NDSS)"
+      },
+      "resolved": {
+        "source": "Crossref",
+        "id": "10.14722/ndss.2022.23054",
+        "title": "Local and Central Differential Privacy for Robustness and Privacy in Federated Learning",
+        "year": "2022",
+        "authors": [
+          "naseri",
+          "hayes",
+          "de cristofaro"
+        ],
+        "venue": "Proceedings 2022 Network and Distributed System Security Symposium"
+      },
+      "diffs": []
+    },
+    {
+      "key": "nie2024bpfl",
+      "identifier_type": "eprint",
+      "identifier": "2407.19703",
+      "status": "resolved",
+      "bib": {
+        "title": "Efficient Byzantine-Robust and Provably Privacy-Preserving Federated Learning",
+        "authors": [
+          "nie",
+          "li",
+          "yang",
+          "ji",
+          "wang"
+        ],
+        "year": "2024",
+        "venue": ""
+      },
+      "resolved": {
+        "source": "arXiv API",
+        "id": "2407.19703",
+        "title": "Efficient Byzantine-Robust and Provably Privacy-Preserving Federated Learning",
+        "year": "2024",
+        "authors": [
+          "nie",
+          "li",
+          "yang",
+          "ji",
+          "wang"
+        ],
+        "venue": "arXiv preprint"
+      },
+      "diffs": []
+    },
+    {
+      "key": "nissim2007smooth",
+      "identifier_type": "doi",
+      "identifier": "10.1145/1250790.1250803",
+      "status": "resolved",
+      "bib": {
+        "title": "Smooth sensitivity and sampling in private data analysis",
+        "authors": [
+          "nissim",
+          "raskhodnikova",
+          "smith"
+        ],
+        "year": "2007",
+        "venue": "ACM Symposium on Theory of Computing (STOC)"
+      },
+      "resolved": {
+        "source": "Crossref",
+        "id": "10.1145/1250790.1250803",
+        "title": "Smooth sensitivity and sampling in private data analysis",
+        "year": "2007",
+        "authors": [
+          "nissim",
+          "raskhodnikova",
+          "smith"
+        ],
+        "venue": "Proceedings of the thirty-ninth annual ACM symposium on Theory of computing"
+      },
+      "diffs": []
+    },
+    {
+      "key": "pillutla2022robust",
+      "identifier_type": "doi",
+      "identifier": "10.1109/TSP.2022.3153135",
+      "status": "resolved",
+      "bib": {
+        "title": "Robust aggregation for federated learning",
+        "authors": [
+          "pillutla",
+          "kakade",
+          "harchaoui"
+        ],
+        "year": "2022",
+        "venue": "IEEE Transactions on Signal Processing"
+      },
+      "resolved": {
+        "source": "Crossref",
+        "id": "10.1109/TSP.2022.3153135",
+        "title": "Robust Aggregation for Federated Learning",
+        "year": "2022",
+        "authors": [
+          "pillutla",
+          "kakade",
+          "harchaoui"
+        ],
+        "venue": "IEEE Transactions on Signal Processing"
+      },
+      "diffs": []
+    },
+    {
+      "key": "reddi2021adaptive",
+      "identifier_type": "eprint",
+      "identifier": "2003.00295",
+      "status": "resolved",
+      "bib": {
+        "title": "Adaptive federated optimization",
+        "authors": [
+          "reddi",
+          "charles",
+          "zaheer",
+          "garrett",
+          "rush",
+          "konecny",
+          "kumar",
+          "mcmahan"
+        ],
+        "year": "2021",
+        "venue": "International Conference on Learning Representations (ICLR)"
+      },
+      "resolved": {
+        "source": "arXiv API",
+        "id": "2003.00295",
+        "title": "Adaptive Federated Optimization",
+        "year": "2020",
+        "authors": [
+          "reddi",
+          "charles",
+          "zaheer",
+          "garrett",
+          "rush",
+          "konecny",
+          "kumar",
+          "mcmahan"
+        ],
+        "venue": "arXiv preprint"
+      },
+      "diffs": [
+        "year difference: bib=2021 vs res=2020 (preprint vs publication window)"
+      ]
+    },
+    {
+      "key": "roth2022nvflare",
+      "identifier_type": "eprint",
+      "identifier": "2210.13291",
+      "status": "resolved",
+      "bib": {
+        "title": "{NVIDIA FLARE}: Federated Learning from Simulation to Real-World",
+        "authors": [
+          "roth",
+          "cheng",
+          "wen",
+          "yang",
+          "xu",
+          "hsieh",
+          "kersten",
+          "harouni",
+          "zhao",
+          "lu",
+          "zhang",
+          "li",
+          "myronenko",
+          "yang",
+          "yang",
+          "rieke",
+          "quraini",
+          "chen",
+          "xu",
+          "ma",
+          "dogra",
+          "flores",
+          "feng"
+        ],
+        "year": "2022",
+        "venue": ""
+      },
+      "resolved": {
+        "source": "arXiv API",
+        "id": "2210.13291",
+        "title": "NVIDIA FLARE: Federated Learning from Simulation to Real-World",
+        "year": "2022",
+        "authors": [
+          "roth",
+          "cheng",
+          "wen",
+          "yang",
+          "xu",
+          "hsieh",
+          "kersten",
+          "harouni",
+          "zhao",
+          "lu",
+          "zhang",
+          "li",
+          "myronenko",
+          "yang",
+          "yang",
+          "rieke",
+          "quraini",
+          "chen",
+          "xu",
+          "ma",
+          "dogra",
+          "flores",
+          "feng"
+        ],
+        "venue": "IEEE Data Eng. Bull., Vol. 46, No. 1, 2023"
+      },
+      "diffs": []
+    },
+    {
+      "key": "so2021lightsecagg",
+      "identifier_type": "eprint",
+      "identifier": "2109.14236",
+      "status": "resolved",
+      "bib": {
+        "title": "Lightsecagg: a lightweight and versatile design for secure aggregation in federated learning",
+        "authors": [
+          "so",
+          "he",
+          "yang",
+          "li",
+          "yu",
+          "ali",
+          "guler",
+          "avestimehr"
+        ],
+        "year": "2022",
+        "venue": "Proceedings of Machine Learning and Systems (MLSys)"
+      },
+      "resolved": {
+        "source": "arXiv API",
+        "id": "2109.14236",
+        "title": "LightSecAgg: a Lightweight and Versatile Design for Secure Aggregation in Federated Learning",
+        "year": "2021",
+        "authors": [
+          "so",
+          "he",
+          "yang",
+          "li",
+          "yu",
+          "ali",
+          "guler",
+          "avestimehr"
+        ],
+        "venue": "arXiv preprint"
+      },
+      "diffs": [
+        "year difference: bib=2022 vs res=2021 (preprint vs publication window)"
+      ]
+    },
+    {
+      "key": "su2016fault",
+      "identifier_type": "doi",
+      "identifier": "10.1145/2933057.2933105",
+      "status": "resolved",
+      "bib": {
+        "title": "Fault-Tolerant Multi-Agent Optimization: Optimal Iterative Distributed Algorithms",
+        "authors": [
+          "su",
+          "vaidya"
+        ],
+        "year": "2016",
+        "venue": "ACM Symposium on Principles of Distributed Computing (PODC)"
+      },
+      "resolved": {
+        "source": "Crossref",
+        "id": "10.1145/2933057.2933105",
+        "title": "Fault-Tolerant Multi-Agent Optimization Optimal Iterative Distributed Algorithms",
+        "year": "2016",
+        "authors": [
+          "su",
+          "vaidya"
+        ],
+        "venue": "Proceedings of the 2016 ACM Symposium on Principles of Distributed Computing"
+      },
+      "diffs": []
+    },
+    {
+      "key": "tff2019",
+      "identifier_type": null,
+      "identifier": null,
+      "status": "unresolved",
+      "bib": {
+        "title": "{TensorFlow Federated}: Machine Learning on Decentralized Data",
+        "authors": [
+          "authors"
+        ],
+        "year": "2019",
+        "venue": ""
+      },
+      "resolved": null,
+      "diffs": [
+        "No DOI or eprint identifier specified"
+      ]
+    },
+    {
+      "key": "tramer2019slalom",
+      "identifier_type": "eprint",
+      "identifier": "1806.03287",
+      "status": "resolved",
+      "bib": {
+        "title": "Slalom: Fast, verifiable and private execution of neural networks in trusted hardware",
+        "authors": [
+          "tramer",
+          "boneh"
+        ],
+        "year": "2019",
+        "venue": "International Conference on Learning Representations (ICLR)"
+      },
+      "resolved": {
+        "source": "DataCite (arXiv)",
+        "id": "1806.03287",
+        "title": "Slalom: Fast, Verifiable and Private Execution of Neural Networks in Trusted Hardware",
+        "year": "2018",
+        "authors": [
+          "tramer",
+          "boneh"
+        ],
+        "venue": "arXiv preprint"
+      },
+      "diffs": [
+        "year difference: bib=2019 vs res=2018 (preprint vs publication window)"
+      ]
+    },
+    {
+      "key": "wang2019subsampled",
+      "identifier_type": "eprint",
+      "identifier": "1808.00087",
+      "status": "resolved",
+      "bib": {
+        "title": "Subsampled {R\\'enyi} Differential Privacy and Analytical Moments Accountant",
+        "authors": [
+          "wang",
+          "balle",
+          "kasiviswanathan"
+        ],
+        "year": "2019",
+        "venue": "International Conference on Artificial Intelligence and Statistics (AISTATS)"
+      },
+      "resolved": {
+        "source": "DataCite (arXiv)",
+        "id": "1808.00087",
+        "title": "Subsampled R\u00e9nyi Differential Privacy and Analytical Moments Accountant",
+        "year": "2018",
+        "authors": [
+          "wang",
+          "balle",
+          "kasiviswanathan"
+        ],
+        "venue": "arXiv preprint"
+      },
+      "diffs": [
+        "year difference: bib=2019 vs res=2018 (preprint vs publication window)"
+      ]
+    },
+    {
+      "key": "xiang2023practical",
+      "identifier_type": "doi",
+      "identifier": "10.1145/3589264",
+      "status": "resolved",
+      "bib": {
+        "title": "Practical Differentially Private and Byzantine-resilient Federated Learning",
+        "authors": [
+          "xiang",
+          "wang",
+          "lin",
+          "wang"
+        ],
+        "year": "2023",
+        "venue": "Proceedings of the ACM on Management of Data"
+      },
+      "resolved": {
+        "source": "Crossref",
+        "id": "10.1145/3589264",
+        "title": "Practical Differentially Private and Byzantine-resilient Federated Learning",
+        "year": "2023",
+        "authors": [
+          "xiang",
+          "wang",
+          "lin",
+          "wang"
+        ],
+        "venue": "Proceedings of the ACM on Management of Data"
+      },
+      "diffs": []
+    },
+    {
+      "key": "yin2018byzantine",
+      "identifier_type": "eprint",
+      "identifier": "1803.01498",
+      "status": "resolved",
+      "bib": {
+        "title": "Byzantine-Robust Distributed Learning: Towards Optimal Statistical Rates",
+        "authors": [
+          "yin",
+          "chen",
+          "ramchandran",
+          "bartlett"
+        ],
+        "year": "2018",
+        "venue": "International Conference on Machine Learning (ICML)"
+      },
+      "resolved": {
+        "source": "DataCite (arXiv)",
+        "id": "1803.01498",
+        "title": "Byzantine-Robust Distributed Learning: Towards Optimal Statistical Rates",
+        "year": "2018",
+        "authors": [
+          "yin",
+          "chen",
+          "ramchandran",
+          "bartlett"
+        ],
+        "venue": "arXiv preprint"
+      },
+      "diffs": []
+    },
+    {
+      "key": "yu2021large",
+      "identifier_type": "eprint",
+      "identifier": "2106.09352",
+      "status": "resolved",
+      "bib": {
+        "title": "Large scale private learning via low-rank reparametrization",
+        "authors": [
+          "yu",
+          "zhang",
+          "chen",
+          "yin",
+          "liu"
+        ],
+        "year": "2021",
+        "venue": "International Conference on Machine Learning (ICML)"
+      },
+      "resolved": {
+        "source": "DataCite (arXiv)",
+        "id": "2106.09352",
+        "title": "Large Scale Private Learning via Low-rank Reparametrization",
+        "year": "2021",
+        "authors": [
+          "yu",
+          "zhang",
+          "chen",
+          "yin",
+          "liu"
+        ],
+        "venue": "arXiv preprint"
+      },
+      "diffs": []
+    },
+    {
+      "key": "zhu2022bridging",
+      "identifier_type": "doi",
+      "identifier": "10.24963/ijcai.2022/337",
+      "status": "resolved",
+      "bib": {
+        "title": "Bridging Differential Privacy and Byzantine-Robustness via Model Aggregation",
+        "authors": [
+          "zhu",
+          "ling"
+        ],
+        "year": "2022",
+        "venue": "International Joint Conference on Artificial Intelligence (IJCAI)"
+      },
+      "resolved": {
+        "source": "Crossref",
+        "id": "10.24963/ijcai.2022/337",
+        "title": "Bridging Differential Privacy and Byzantine-Robustness via Model Aggregation",
+        "year": "2022",
+        "authors": [
+          "zhu",
+          "ling"
+        ],
+        "venue": "Proceedings of the Thirty-First International Joint Conference on Artificial Intelligence"
+      },
+      "diffs": []
+    }
+  ]
+}
