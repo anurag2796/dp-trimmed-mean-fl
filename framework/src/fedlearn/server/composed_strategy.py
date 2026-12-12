@@ -1,0 +1,531 @@
+"""Composable server pipeline: validate -> clip -> rule -> central noise -> server optimizer.
+
+One Strategy instead of a separate class per combination. Updates are aggregated as DELTAS from
+the current global, which is how ``dp_robust_aggregate`` works; for the mean and trimmed mean the
+staged code below performs the same per-key operations in the same order and draws noise from one
+generator persisting across rounds, so it is bit-identical to ``dp_robust_aggregate``. The other
+rules are translation-equivariant, so delta aggregation equals ``RobustAggregator``'s absolute
+aggregation in exact arithmetic (float32-close, not bit-identical).
+
+The server optimizer reuses ``FedOpt`` unchanged by handing it the pipeline's output as a single
+client of weight 1, which its weighted mean returns exactly.
+"""
+import logging
+import math
+import time
+from collections import OrderedDict
+from typing import Callable, Dict, List, Optional, Tuple
+
+import torch
+
+from fedlearn.privacy.dp_mechanism import clipped_deltas
+from fedlearn.server._update_normalize import normalize_updates
+from fedlearn.server.robust_aggregation import (
+    bulyan_aggregate, centered_clip, coordinate_wise_median, krum_select, multi_krum_select, trimmed_mean,
+)
+from fedlearn.server.strategy import FedOpt, Strategy
+
+log = logging.getLogger(__name__)
+
+RULES = ("mean", "weighted_mean", "trimmed_mean", "median", "krum", "multi_krum", "bulyan",
+         "centered_clip")
+CENTRAL_DP_RULES = ("mean", "trimmed_mean", "centered_clip")
+_MAX_SAMPLES = 100_000  # same cap as FedAvgAggregator
+_RULE_DEFAULTS = {"trim_ratio": 0.2, "byzantine_fraction": 0.0, "tau": 1.0, "iterations": 1,
+                  "multi_krum_m": None}
+
+
+def reduce_deltas(deltas: List["OrderedDict[str, torch.Tensor]"], weights: List[int], keys: List[str],
+                  rule: str, rule_params: Dict) -> Tuple["OrderedDict[str, torch.Tensor]", Optional[List[float]]]:
+    """Reduce per-client deltas with ``rule``; returns the reduced delta and, for the trimmed mean,
+    Krum and Multi-Krum, each client's share of coordinates kept (``None`` for other rules)."""
+    n = len(deltas)
+    out: "OrderedDict[str, torch.Tensor]" = OrderedDict()
+    kept: Optional[List[float]] = None
+    if rule in ("mean", "trimmed_mean", "median", "weighted_mean"):
+        k = int(rule_params["trim_ratio"] * n) if rule == "trimmed_mean" else 0
+        counts = [0] * n
+        total = 0
+        w = [min(int(x), _MAX_SAMPLES) for x in weights]
+        for key in keys:
+            stacked = torch.stack([d[key] for d in deltas], dim=0)
+            if rule == "mean":
+                out[key] = stacked.mean(dim=0)
+            elif rule == "median":
+                out[key] = coordinate_wise_median(stacked)
+            elif rule == "weighted_mean":
+                acc = torch.zeros_like(stacked[0])
+                for i in range(n):
+                    torch.add(acc, stacked[i], alpha=w[i] / sum(w), out=acc)
+                out[key] = acc
+            else:
+                out[key] = trimmed_mean(stacked, rule_params["trim_ratio"])
+                order = torch.argsort(stacked.reshape(n, -1), dim=0)[k:n - k]
+                for i, c in enumerate(torch.bincount(order.reshape(-1), minlength=n).tolist()):
+                    counts[i] += c
+                total += stacked[0].numel()
+        if rule == "trimmed_mean":
+            kept = [c / total for c in counts]
+        return out, kept
+    flat = torch.stack([torch.cat([d[key].reshape(-1) for key in keys]) for d in deltas], dim=0)
+    f = int(float(rule_params["byzantine_fraction"] or 0.0) * n)
+    if rule == "krum":
+        sel = krum_select(flat, f)
+        reduced, kept = flat[sel], [1.0 if i == sel else 0.0 for i in range(n)]
+    elif rule == "multi_krum":
+        m = rule_params["multi_krum_m"] or max(1, n - 2 * f)
+        chosen = multi_krum_select(flat, f, min(m, n))
+        reduced, kept = flat[chosen].mean(dim=0), [1.0 if i in chosen else 0.0 for i in range(n)]
+    elif rule == "bulyan":
+        reduced = bulyan_aggregate(flat, f)
+    else:  # centered_clip around the current global, i.e. the zero delta
+        reduced = centered_clip(flat, torch.zeros_like(flat[0]), tau=rule_params["tau"],
+                                iterations=int(rule_params["iterations"]))
+    offset = 0
+    for key in keys:
+        numel = deltas[0][key].numel()
+        out[key] = reduced[offset:offset + numel].reshape(deltas[0][key].shape).clone()
+        offset += numel
+    return out, kept
+
+
+def ks_statistic(values: "torch.Tensor", std: float) -> float:
+    """Kolmogorov-Smirnov distance between the empirical distribution of ``values`` and N(0, std^2)."""
+    x, _ = torch.sort(values.double().reshape(-1))
+    n = x.numel()
+    cdf = 0.5 * torch.erfc(-x / (std * math.sqrt(2.0)))
+    i = torch.arange(1, n + 1, dtype=torch.float64)
+    return float(torch.maximum(i / n - cdf, cdf - (i - 1) / n).max())
+
+
+def ks_critical(n: int, alpha: float) -> float:
+    """Asymptotic critical KS distance at level ``alpha`` for ``n`` values: sqrt(-ln(alpha/2) / 2) / sqrt(n)."""
+    return math.sqrt(-math.log(alpha / 2.0) / 2.0) / math.sqrt(n)
+
+
+class ComposedStrategy(Strategy):
+    def __init__(self, initial_parameters, rule: str = "mean", clip_norm: Optional[float] = None,
+                 rule_params: Optional[Dict] = None, central_noise_multiplier: float = 0.0,
+                 noise_seed: Optional[int] = None, optimizer: str = "none", optimizer_lr: float = 0.01,
+                 evaluate_fn: Optional[Callable] = None, min_fit_clients: int = 1,
+                 clients_per_round: Optional[int] = None,
+                 norm_band: Optional[Tuple[float, float]] = None,
+                 ks_reference_std: Optional[float] = None, ks_alpha: float = 1e-4,
+                 subspace_dim: Optional[int] = None, subspace_seed: int = 42,
+                 adjacency: str = "replace_one",
+                 public_cohort: Optional[int] = None,
+                 fixed_denominator: Optional[float] = None,
+                 strict_dp_ledger: bool = True):
+        if rule not in RULES:
+            raise ValueError(f"rule must be one of {RULES}, got {rule!r}")
+        if clip_norm is not None and (not math.isfinite(clip_norm) or clip_norm <= 0):
+            raise ValueError(f"clip_norm must be positive and finite or None, got {clip_norm}")
+        if not math.isfinite(central_noise_multiplier) or central_noise_multiplier < 0:
+            raise ValueError(f"central_noise_multiplier must be finite and >= 0, got {central_noise_multiplier}")
+        if adjacency not in ("replace_one", "add_remove"):
+            raise ValueError(f"adjacency must be 'replace_one' or 'add_remove', got {adjacency!r}")
+        if public_cohort is not None and (not math.isfinite(public_cohort) or public_cohort < 1):
+            raise ValueError(f"public_cohort must be >= 1, got {public_cohort}")
+        if fixed_denominator is not None and (not math.isfinite(fixed_denominator) or fixed_denominator <= 0):
+            raise ValueError(f"fixed_denominator must be positive and finite, got {fixed_denominator}")
+        if fixed_denominator is not None and rule not in ("mean", "centered_clip", "trimmed_mean"):
+            raise ValueError(
+                f"fixed_denominator is only implemented for rules in ('mean', 'centered_clip', 'trimmed_mean'), got {rule!r}: every other rule divides "
+                f"by the clients that reported, so noise sized to the fixed denominator would not cover it"
+            )
+        if central_noise_multiplier > 0:
+            from fedlearn.privacy.sensitivity import GLOBAL_SENSITIVITY_REGISTRY
+            if not GLOBAL_SENSITIVITY_REGISTRY.is_registered(rule, adjacency) or rule not in CENTRAL_DP_RULES:
+                raise ValueError(
+                    f"central DP needs a registered sensitivity claim: ({rule!r}, {adjacency!r}) "
+                    f"is not in GLOBAL_SENSITIVITY_REGISTRY (admitted: {CENTRAL_DP_RULES})"
+                )
+            if clip_norm is None:
+                raise ValueError("central DP needs a clip_norm")
+            if adjacency == "add_remove" and fixed_denominator is None:
+                raise ValueError(
+                    "central DP under add_remove adjacency requires fixed_denominator: a mean over the clients "
+                    "that reported moves by 2C/(n+1) when one client is added, twice the C/n the claim assumes"
+                )
+            if rule == "centered_clip" and int((rule_params or {}).get("iterations", 1)) != 1:
+                raise ValueError("central DP with centered_clip requires iterations=1 for valid sensitivity bound")
+            if fixed_denominator is not None and rule == "trimmed_mean":
+                raise ValueError(
+                    "central DP does not support fixed_denominator with rule='trimmed_mean': "
+                    "('trimmed_mean', 'add_remove') is not in GLOBAL_SENSITIVITY_REGISTRY"
+                )
+        if norm_band is not None and not (0.0 <= float(norm_band[0]) < float(norm_band[1])):
+            raise ValueError(f"norm_band must be (low, high) with 0 <= low < high, got {norm_band}")
+        if optimizer not in ("none", "adam", "yogi"):
+            raise ValueError(f"optimizer must be 'none', 'adam' or 'yogi', got {optimizer!r}")
+        self.initial_parameters = initial_parameters
+        self.rule = rule
+        self.clip_norm = None if clip_norm is None else float(clip_norm)
+        self.rule_params = {**_RULE_DEFAULTS, **(rule_params or {})}
+        if self.rule_params["byzantine_fraction"] is None:
+            self.rule_params["byzantine_fraction"] = 0.0
+        self.z = float(central_noise_multiplier)
+        self.dp_enabled = (self.z > 0.0)
+        if self.rule == "centered_clip":
+            tau = self.rule_params.get("tau", 1.0)
+            if tau is None or not math.isfinite(tau) or tau <= 0:
+                raise ValueError(f"tau (clipping radius) must be a positive finite float, got {tau}")
+        if self.rule == "trimmed_mean":
+            trim_ratio = self.rule_params.get("trim_ratio", 0.0)
+            if trim_ratio is None or not math.isfinite(trim_ratio) or not (0.0 <= trim_ratio < 0.5):
+                raise ValueError(f"trim_ratio must be finite and in [0, 0.5), got {trim_ratio}")
+        self.subspace_dim = None if subspace_dim is None else int(subspace_dim)
+        self.subspace_seed = int(subspace_seed)
+        # Noise-aware filtering (Xiang et al., SIGMOD'23): an upload whose delta norm falls outside the band
+        # an honest privatized update occupies is dropped before clipping. It reads only privatized uploads,
+        # so it is post-processing and costs no privacy.
+        self.norm_band = None if norm_band is None else (float(norm_band[0]), float(norm_band[1]))
+        # With ks_reference_std, an in-band upload is also dropped when its delta coordinates are not
+        # plausibly N(0, s^2): a noise-free update rescaled to the band's norm passes the norm test but not this.
+        if ks_reference_std is not None and not (float(ks_reference_std) > 0 and 0 < float(ks_alpha) < 1):
+            raise ValueError("ks_reference_std must be > 0 and ks_alpha in (0, 1)")
+        self.ks_reference_std = None if ks_reference_std is None else float(ks_reference_std)
+        self.ks_alpha = float(ks_alpha)
+        self.evaluate_fn = evaluate_fn
+        self.min_fit_clients = min_fit_clients
+        self.clients_per_round = clients_per_round if clients_per_round is not None else min_fit_clients
+        self.adjacency = adjacency
+        self.public_cohort = None if public_cohort is None else int(public_cohort)
+        self.fixed_denominator = None if fixed_denominator is None else float(fixed_denominator)
+        self.strict_dp_ledger = bool(strict_dp_ledger)
+        if not self.strict_dp_ledger and self.z > 0.0:
+            import warnings
+            warnings.warn(
+                "strict_dp_ledger is False while central_noise_multiplier > 0; "
+                "un-noised client statistics (clip_rate, mean_shrink, aggregate_delta_norm) "
+                "will leak in round stats.",
+                UserWarning,
+                stacklevel=2,
+            )
+        if noise_seed is None:
+            self._generator = torch.Generator()
+            self._generator.seed()
+        else:
+            self._generator = torch.Generator().manual_seed(int(noise_seed))
+        self._global = OrderedDict((k, v.detach().float().cpu().clone()) for k, v in initial_parameters.items())
+        self._fedopt = (FedOpt(initial_parameters, server_learning_rate=optimizer_lr, variant=optimizer)
+                        if optimizer != "none" else None)
+        self.last_round_stats: Dict = {}
+
+    def initialize_parameters(self):
+        return self.initial_parameters
+
+    def _reduce_deltas(self, deltas, weights, keys):
+        return reduce_deltas(deltas, weights, keys, self.rule, self.rule_params)
+
+    def _sensitivity(self, n):
+        if self.rule not in CENTRAL_DP_RULES or self.clip_norm is None:
+            return None
+        centered_tau = self.rule_params.get("tau", self.clip_norm) if self.rule == "centered_clip" else None
+        eff_n = float(self.fixed_denominator) if self.fixed_denominator is not None else (
+            self.public_cohort if self.public_cohort is not None else n
+        )
+
+        from fedlearn.privacy.sensitivity import GLOBAL_SENSITIVITY_REGISTRY
+        if not GLOBAL_SENSITIVITY_REGISTRY.is_registered(self.rule, self.adjacency):
+            return None
+        claim = GLOBAL_SENSITIVITY_REGISTRY.get_claim(self.rule, self.adjacency)
+        return claim.compute(
+            num_clients=eff_n,
+            clip_norm=self.clip_norm,
+            trim_ratio=self.rule_params.get("trim_ratio", 0.0),
+            tau=centered_tau,
+        )
+
+    def _reduction_diagnostics(self, deltas, keys):
+        return {}
+
+    def _valid(self, params) -> bool:
+        if set(params.keys()) != set(self._global.keys()):
+            return False
+        for k, ref in self._global.items():
+            v = params[k]
+            if tuple(v.shape) != tuple(ref.shape) or not torch.isfinite(v.float()).all():
+                return False
+        return True
+
+    def _pipeline(self, server_round, results, *, apply_noise: bool):
+        keys = list(self._global.keys())
+        stats = {"aggregated": 0, "dropped": [], "failed": False, "filtered": [],
+                 "message": None, "timings": {"clip": 0.0, "rule": 0.0, "noise": 0.0, "optimizer": 0.0}}
+        if not results:
+            if apply_noise and self.z > 0.0:
+                if self.fixed_denominator is None:
+                    stats.update(failed=True, message=f"round {server_round}: empty cohort without fixed_denominator cannot size DP noise")
+                    if self.strict_dp_ledger:
+                        stats.update(aggregated=None, dropped=[], filtered=[], timings=None)
+                    return None, stats
+                sens = self._sensitivity(0)
+                std = self.z * sens if (sens is not None and self.z > 0) else 0.0
+                t = time.perf_counter()
+                reduced = OrderedDict()
+                for k in keys:
+                    noise = torch.empty_like(self._global[k])
+                    noise.normal_(mean=0.0, std=std, generator=self._generator)
+                    reduced[k] = noise
+                stats["timings"]["noise"] = time.perf_counter() - t
+                out = OrderedDict()
+                for k in keys:
+                    val = self._global[k] + reduced[k]
+                    if "running_var" in k or k.endswith(".var"):
+                        val = torch.clamp(val, min=1e-6)
+                    out[k] = val
+                noisy_norm = math.sqrt(sum(float((reduced[k] ** 2).sum()) for k in keys))
+                stats.update(
+                    aggregated=None if (self.strict_dp_ledger and self.adjacency == "add_remove") else 0,
+                    dropped=[] if self.strict_dp_ledger else stats["dropped"],
+                    filtered=[] if self.strict_dp_ledger else stats["filtered"],
+                    timings=None if self.strict_dp_ledger else stats["timings"],
+                    expected_cohort=self.public_cohort or self.fixed_denominator,
+                    aggregate_delta_norm=None if self.strict_dp_ledger else 0.0,
+                    noisy_aggregate_delta_norm=noisy_norm,
+                    orig_norms=None,
+                    clip_rate=None if self.strict_dp_ledger else 0.0,
+                    mean_shrink=None if self.strict_dp_ledger else 1.0,
+                    sensitivity=sens,
+                    noise_std=std,
+                    subspace_dim=self.subspace_dim,
+                    snr_amplification=1.0,
+                    noise_reduction_factor=1.0,
+                    kept_share=None,
+                )
+                return out, stats
+            else:
+                out = OrderedDict((k, v.clone()) for k, v in self._global.items())
+                stats.update(
+                    aggregate_delta_norm=0.0,
+                    noisy_aggregate_delta_norm=None,
+                    orig_norms=None,
+                    clip_rate=0.0,
+                    mean_shrink=1.0,
+                    sensitivity=None,
+                    noise_std=0.0,
+                    subspace_dim=self.subspace_dim,
+                    snr_amplification=1.0,
+                    noise_reduction_factor=1.0,
+                    kept_share=None,
+                )
+                return out, stats
+
+        normalized = normalize_updates(results)
+        ok, dropped = [], []
+        for cid, params, n in normalized:
+            (ok if n > 0 and self._valid(params) else dropped).append((cid, params, n))
+        filtered = []
+        if self.norm_band is not None:
+            lo, hi = self.norm_band
+            keep = []
+            for cid, params, n in ok:
+                norm = math.sqrt(sum(float(((params[k].detach().float().cpu() - self._global[k]) ** 2).sum())
+                                     for k in self._global))
+                in_band = lo <= norm <= hi
+                if in_band and self.ks_reference_std is not None:
+                    delta = torch.cat([(params[k].detach().float().cpu() - self._global[k]).reshape(-1)
+                                       for k in self._global])
+                    in_band = ks_statistic(delta, self.ks_reference_std) <= ks_critical(delta.numel(), self.ks_alpha)
+                (keep if in_band else filtered).append((cid, params, n))
+            ok = keep
+        stats = {"aggregated": len(ok), "dropped": [str(c) for c, _, _ in dropped], "failed": False,
+                 "filtered": [str(c) for c, _, _ in filtered],
+                 "message": None, "timings": {"clip": 0.0, "rule": 0.0, "noise": 0.0, "optimizer": 0.0}}
+        if not ok:
+            stats.update(failed=True, message=f"round {server_round}: every client update was invalid or filtered")
+            if apply_noise and self.z > 0.0 and self.strict_dp_ledger:
+                stats.update(aggregated=None, dropped=[], filtered=[], timings=None)
+            return None, stats
+        if (apply_noise and self.z > 0.0 and self.public_cohort is not None
+                and self.fixed_denominator is None and len(ok) != self.public_cohort):
+            if self.strict_dp_ledger:
+                msg = (
+                    f"round {server_round}: reporting cohort does not match public_cohort={self.public_cohort}; noise "
+                    f"sized to the public cohort would not cover a {self.rule} over the clients that reported"
+                )
+                stats.update(failed=True, message=msg, aggregated=None, dropped=[], filtered=[], timings=None)
+            else:
+                msg = (
+                    f"round {server_round}: {len(ok)} clients reported but public_cohort={self.public_cohort}; noise "
+                    f"sized to the public cohort would not cover a {self.rule} over the clients that reported"
+                )
+                stats.update(failed=True, message=msg)
+            return None, stats
+        t = time.perf_counter()
+        raw = [OrderedDict((k, p[k].detach().float().cpu() - self._global[k]) for k in keys) for _, p, _ in ok]
+        norms = [math.sqrt(sum(float((d[k].double() * d[k].double()).sum()) for k in keys)) for d in raw]
+        effective_clip = self.clip_norm
+        if self.clip_norm is not None and self.rule == "centered_clip" and self.fixed_denominator is not None:
+            tau = float(self.rule_params.get("tau", self.clip_norm))
+            effective_clip = min(self.clip_norm, tau)
+
+        if effective_clip is not None:
+            _, deltas = clipped_deltas(ok, self._global, keys, effective_clip)
+            shrink = [min(1.0, effective_clip / (x + 1e-12)) for x in norms]
+        else:
+            deltas, shrink = raw, [1.0] * len(raw)
+        stats["timings"]["clip"] = time.perf_counter() - t
+        t = time.perf_counter()
+        try:
+            if self.fixed_denominator is not None:
+                if self.rule in ("mean", "centered_clip"):
+                    reduced = OrderedDict()
+                    for key in keys:
+                        stacked = torch.stack([d[key] for d in deltas], dim=0)
+                        reduced[key] = stacked.sum(dim=0) / float(self.fixed_denominator)
+                    kept = None
+                elif self.rule == "trimmed_mean":
+                    beta = float(self.rule_params.get("trim_ratio", 0.0))
+                    D = float(self.fixed_denominator)
+                    k = int(beta * D)
+                    D_trim = max(1.0, D - 2 * k)
+                    n_curr = len(deltas)
+                    reduced = OrderedDict()
+                    for key in keys:
+                        if n_curr <= 2 * k:
+                            reduced[key] = torch.zeros_like(deltas[0][key])
+                        else:
+                            stacked = torch.stack([d[key] for d in deltas], dim=0)
+                            s_stacked, _ = torch.sort(stacked, dim=0)
+                            retained = s_stacked[k : n_curr - k]
+                            reduced[key] = retained.sum(dim=0) / float(D_trim)
+                    kept = None
+                else:
+                    reduced, kept = self._reduce_deltas(deltas, [n for _, _, n in ok], keys)
+            else:
+                reduced, kept = self._reduce_deltas(deltas, [n for _, _, n in ok], keys)
+            stats.update(self._reduction_diagnostics(deltas, keys))
+        except ValueError as exc:  # the rule's own precondition, e.g. Krum's n >= 2f + 3
+            if apply_noise and self.z > 0.0 and self.strict_dp_ledger:
+                # Rule preconditions interpolate the reporting count into their message; withhold it.
+                stats.update(failed=True, message=f"round {server_round}: rule {self.rule!r} refused: precondition not met",
+                             aggregated=None, dropped=[], filtered=[], timings=None)
+            else:
+                stats.update(failed=True, message=f"round {server_round}: rule {self.rule!r} refused: {exc}")
+            return None, stats
+        stats["timings"]["rule"] = time.perf_counter() - t
+        raw_reduced_norm = math.sqrt(sum(float((reduced[k] ** 2).sum()) for k in keys))
+        sens = self._sensitivity(len(ok))
+        std = self.z * sens if (sens is not None and self.z > 0) else 0.0
+        if apply_noise and self.z > 0.0 and not std > 0.0:
+            # DP was requested but no positive noise scale could be sized: fail closed rather than
+            # release an un-noised aggregate.
+            stats.update(failed=True, message=f"round {server_round}: central DP noise scale is not positive; round refused")
+            if self.strict_dp_ledger:
+                stats.update(aggregated=None, dropped=[], filtered=[], timings=None)
+            return None, stats
+        t = time.perf_counter()
+        d_ambient = sum(reduced[k].numel() for k in keys)
+        if self.subspace_dim is not None and self.subspace_dim < d_ambient:
+            from fedlearn.privacy.subspace import SubspaceProjector
+            canonical_keys = sorted(keys)
+            projector = SubspaceProjector(
+                in_dim=d_ambient,
+                subspace_dim=self.subspace_dim,
+                base_seed=self.subspace_seed,
+            )
+            z = projector.project_dict(reduced, canonical_keys, server_round=server_round)
+            if apply_noise and std > 0.0:
+                noise_k = torch.empty_like(z)
+                noise_k.normal_(mean=0.0, std=std, generator=self._generator)
+                noisy_z = z + noise_k
+            else:
+                noisy_z = z
+            reduced = projector.reconstruct_dict(noisy_z, reduced, canonical_keys, server_round=server_round)
+        elif apply_noise and std > 0.0:
+            for k in keys:
+                noise = torch.empty_like(reduced[k])
+                noise.normal_(mean=0.0, std=std, generator=self._generator)
+                reduced[k] = reduced[k] + noise
+        stats["timings"]["noise"] = time.perf_counter() - t
+        out = OrderedDict()
+        for k in keys:
+            val = self._global[k] + reduced[k]
+            if "running_var" in k or k.endswith(".var"):
+                val = torch.clamp(val, min=1e-6)
+            out[k] = val
+
+        # --- Release Ledger Enforcement (WS2) ---
+        # When central DP noise is active, un-noised statistics derived from client inputs
+        # (aggregate_delta_norm, clip_rate, mean_shrink, orig_norms, kept_share) leak private
+        # information across the release boundary. Under strict_dp_ledger, these are censored (None).
+        # The norm of the post-perturbation release (noisy_aggregate_delta_norm) is safe by post-processing.
+        is_dp_active = apply_noise and std > 0.0
+        noisy_norm = (
+            math.sqrt(sum(float((reduced[k] ** 2).sum()) for k in keys))
+            if is_dp_active
+            else None
+        )
+        if is_dp_active and self.strict_dp_ledger:
+            agg_norm = None
+            c_rate = None
+            m_shrink = None
+            o_norms = None
+            k_share = None
+            if self.adjacency == "add_remove":
+                stats["aggregated"] = None
+            stats["dropped"] = []
+            stats["filtered"] = []
+            # Under central DP with strict_dp_ledger, per-stage execution timings (clip, rule, noise, optimizer)
+            # scale with the participant cohort size and leak composition/filtering details across the release
+            # boundary (Loophole L7). Therefore, timings is censored (None) under strict DP ledger.
+            # Consumers like simulation engine.py run with strict_dp_ledger=False when profiling timings.
+            stats["timings"] = None
+        else:
+            agg_norm = raw_reduced_norm
+            c_rate = sum(1 for s in shrink if s < 1.0) / len(shrink)
+            m_shrink = sum(shrink) / len(shrink)
+            o_norms = ({str(c): x for (c, _, _), x in zip(ok, norms)} if self.z == 0.0 else None)
+            k_share = ({str(c): s for (c, _, _), s in zip(ok, kept)} if kept is not None else None)
+
+        stats.update(
+            expected_cohort=self.public_cohort or self.fixed_denominator,
+            aggregate_delta_norm=agg_norm,
+            noisy_aggregate_delta_norm=noisy_norm,
+            orig_norms=o_norms,
+            clip_rate=c_rate,
+            mean_shrink=m_shrink,
+            sensitivity=sens,
+            noise_std=std,
+            subspace_dim=self.subspace_dim,
+            snr_amplification=(
+                math.sqrt(d_ambient / self.subspace_dim)
+                if (self.subspace_dim is not None and self.subspace_dim < d_ambient)
+                else 1.0
+            ),
+            noise_reduction_factor=(
+                float(self.subspace_dim) / float(d_ambient)
+                if (self.subspace_dim is not None and self.subspace_dim < d_ambient)
+                else 1.0
+            ),
+            kept_share=k_share,
+        )
+        return out, stats
+
+    def aggregate_fit(self, server_round, results):
+        out, stats = self._pipeline(server_round, results, apply_noise=True)
+        if out is None:
+            self.last_round_stats = stats
+            log.error(stats["message"])
+            return None
+        if results and self._fedopt is not None:
+            t = time.perf_counter()
+            out = self._fedopt.aggregate_fit(server_round, [(OrderedDict((k, v.clone()) for k, v in out.items()), 1)])
+            if stats.get("timings") is not None:
+                stats["timings"]["optimizer"] = time.perf_counter() - t
+        self._global = OrderedDict((k, v.detach().float().cpu().clone()) for k, v in out.items())
+        self.last_round_stats = stats
+        return out
+
+    def preview(self, results, server_round: int = 0):
+        """Noise-free aggregate of ``results`` with this strategy's rule and clip, without changing
+        any state (used to measure an attack's deviation from the honest-only aggregate)."""
+        out, _ = self._pipeline(server_round, results, apply_noise=False)
+        return out
+
+    def evaluate(self, server_round, parameters):
+        if self.evaluate_fn is None:
+            return None
+        return self.evaluate_fn(server_round, parameters)
