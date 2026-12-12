@@ -1,0 +1,27 @@
+name: Artifact or tooling bug
+description: Report a broken script, missing file, or incorrect setup step.
+title: '[Artifact] '
+labels:
+- bug
+body:
+- type: input
+  id: target
+  attributes:
+    label: Affected file or command
+    description: Include a path or link and the commit used.
+  validations:
+    required: true
+- type: textarea
+  id: steps
+  attributes:
+    label: Environment and steps to reproduce
+    description: Include tool versions and any inputs needed to reproduce the issue.
+  validations:
+    required: true
+- type: textarea
+  id: result
+  attributes:
+    label: Expected and actual behavior
+    description: Include relevant error output with private information removed.
+  validations:
+    required: true

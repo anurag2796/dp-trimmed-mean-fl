@@ -1,0 +1,35 @@
+name: Reproduction report
+description: Report a mismatch when checking a published result.
+title: '[Reproduction] '
+labels:
+- bug
+body:
+- type: input
+  id: target
+  attributes:
+    label: Claim, table, figure, or check
+    description: Identify the expected result and any matching artifact or paper section.
+  validations:
+    required: true
+- type: input
+  id: revision
+  attributes:
+    label: Revision and environment
+    description: Include the commit, Python version, and relevant dependency versions.
+  validations:
+    required: true
+- type: textarea
+  id: steps
+  attributes:
+    label: Command and inputs
+    description: List the exact commands and the archived or public inputs used.
+  validations:
+    required: true
+- type: textarea
+  id: result
+  attributes:
+    label: Expected and observed result
+    description: Include both values, the tolerance if specified, and relevant redacted
+      output.
+  validations:
+    required: true

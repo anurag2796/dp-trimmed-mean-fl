@@ -2,6 +2,8 @@
 
 The frozen benchmark records, analysis scripts, and LaTeX sources reproduce the paper's numerical claims and figures. The bundle also includes evaluation code and study protocols.
 
+To report a reproducibility problem or propose a change, see the [contribution guide](CONTRIBUTING.md).
+
 ## 1. System Requirements & Environment Setup
 
 - **Python**: Version 3.12 (with `torch`, `numpy`, `scipy`, `matplotlib`)

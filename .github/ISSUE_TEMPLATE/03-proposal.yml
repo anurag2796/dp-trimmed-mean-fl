@@ -1,0 +1,28 @@
+name: Research or documentation proposal
+description: Propose an extension or make the artifact easier to use.
+title: '[Proposal] '
+labels:
+- enhancement
+body:
+- type: textarea
+  id: goal
+  attributes:
+    label: Question or problem
+    description: Describe the proposed change and why it matters.
+  validations:
+    required: true
+- type: textarea
+  id: validation
+  attributes:
+    label: How to evaluate it
+    description: List the check, comparison, or evidence that would support the change.
+  validations:
+    required: true
+- type: textarea
+  id: scope
+  attributes:
+    label: Inputs and scope
+    description: List affected materials and any new inputs. Keep new results separate
+      from archived records.
+  validations:
+    required: false
