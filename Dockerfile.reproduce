@@ -1,0 +1,46 @@
+# FedLearn Research Artifact Reproduction Container
+# Reproduces all macros, figures, bibliography checks, manuscript compilation, and checksums.
+# Note: Docker daemon is not running in the evaluation environment; this Dockerfile documents
+# the containerized environment specification for external independent replication.
+
+FROM python:3.12-slim-bookworm
+
+ENV DEBIAN_FRONTEND=noninteractive
+ENV PYTHONUNBUFFERED=1
+ENV PYTHONDONTWRITEBYTECODE=1
+
+# Install system utilities, build tools, curl, and runtime libraries for tectonic
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    build-essential \
+    curl \
+    git \
+    libfontconfig1 \
+    libgraphite2-3 \
+    libharfbuzz0b \
+    libicu72 \
+    libssl3 \
+    ca-certificates \
+    && rm -rf /var/lib/apt/lists/*
+
+# Install Tectonic modern LaTeX engine (prebuilt binary)
+RUN curl --proto '=https' --tlsv1.2 -fsSL https://drop-sh.fullyjustified.net | sh -s -- --to /usr/local/bin
+
+WORKDIR /workspace
+
+# Install pinned Python dependencies matching research environment
+RUN pip install --no-cache-dir \
+    "torch==2.9.1" \
+    "torchvision==0.24.1" \
+    "numpy>=1.26.0" \
+    "scipy>=1.14.0" \
+    "matplotlib==3.9.4" \
+    "mpmath>=1.3.0"
+
+# Copy research repository into container workspace
+COPY . /workspace/research
+
+WORKDIR /workspace/research
+
+RUN chmod +x reproduce_all.sh scripts/build_artifact_map.py
+
+CMD ["/bin/bash", "./reproduce_all.sh"]
